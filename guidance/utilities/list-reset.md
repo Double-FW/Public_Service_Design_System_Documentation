@@ -1,6 +1,6 @@
 # List reset
 
-Reset default list styling
+Remove default list styling while retaining list semantics.
 
 ## Examples and usage
 
@@ -8,23 +8,38 @@ Utilities, values, and variants may be activated and deactivated in [advanced se
 
 ### List reset
 
-- responsive
-- active
-- hover
-- focus
-- visited
+Remove default markers and indentation when a design provides another clear visual grouping. Keep the list and list item elements so the relationship between the items is available to assistive technology. Keep visible numbering where the order matters.
 
-default
+#### Reference implementation
 
-- Red apples
-- Yellow bananas
-- Purple eggplants
+Paste this example into an HTML page. The CSS removes the bullets and indentation. The links still form a list, and the keyboard focus order follows the document order. The example uses `role="list"` to preserve list exposure in browsers that may suppress it when markers are removed.
 
-.add-list-reset
+```html
+<style>
+  .add-list-reset {
+    list-style: none;
+    margin-block: 0;
+    padding-inline-start: 0;
+  }
 
-- Red apples
-- Yellow bananas
-- Purple eggplants
+  .add-list-reset li + li {
+    margin-block-start: 0.5rem;
+  }
+</style>
+
+<section aria-labelledby="help-links-title">
+  <h2 id="help-links-title">Help with your application</h2>
+  <ul class="add-list-reset" role="list">
+    <li><a href="#eligibility">Check eligibility</a></li>
+    <li><a href="#documents">Get your documents ready</a></li>
+  </ul>
+</section>
+
+<h2 id="eligibility">Eligibility</h2>
+<p>Check whether you can apply before starting the form.</p>
+<h2 id="documents">Documents</h2>
+<p>Have your application reference ready.</p>
+```
 
 ## Utility mixins
 
@@ -60,7 +75,7 @@ Add a responsive breakpoint prefix separated with a `:` to target a utility at a
       }
     }
 
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
+Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your design system settings.
 
 | Breakpoint name | Width  | Default |
 |-----------------|--------|---------|
@@ -74,7 +89,7 @@ Set up which breakpoints are available to the design system utilities by setting
 | desktop-lg      | 1200px | false   |
 | widescreen      | 1400px | false   |
 
-Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
+Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your design system settings. When modifying settings stored as a map, undefined map elements will keep their default values.
 
 #### Example
 
@@ -101,7 +116,7 @@ Use a state prefix separated with a `:` to target a utility in a specific state.
 
     .hover\:bg-primary-vivid:hover { background-color: #0052de; }
 
-Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
+Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your design system settings. When modifying settings stored as a map, undefined map elements will keep their default values.
 
 #### Example
 
@@ -118,7 +133,7 @@ Set whether a utility outputs a specific state variant by setting the value of t
 
 ### Output control
 
-Control whether or not to output any the design system utility family by setting the value of the `$[utility_family]-settings.output` variable in your the design system settings configuration.
+Control whether or not to output a utility family by setting the value of the `$[utility_family]-settings.output` variable in your design system settings.
 
 A value of `true` will output the utility family and any variants. A value of `false` prevents the output of the family and any variants.
 
@@ -132,7 +147,6 @@ This utility does not support custom values.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. Use a screen reader to check that markers removed by visual styling leave the intended list structure and item count available.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+1. With CSS enabled, verify that the markers and indentation are removed and that the links still look like a group.
+2. With a screen reader, verify that the list and both items are available, including in Safari with VoiceOver if that pairing is supported.
+3. Tab through both links and activate them. Each link reaches its matching heading and keyboard focus remains visible.

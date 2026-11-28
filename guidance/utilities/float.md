@@ -1,6 +1,6 @@
 # Float
 
-Float an item within a layout flow.
+Allow surrounding content to wrap around an item.
 
 ## CSS properties
 
@@ -12,19 +12,53 @@ Utilities, values, and variants may be activated and deactivated in [advanced se
 
 ### Float
 
-CSS property: float
+Use a float when prose should wrap beside a small piece of supporting content. Keep the floated content in the reading order where it makes sense. For columns of equally important content, use [Flex](flex.md) or the [Layout grid](layout-grid.md).
 
-- responsive
-- active
-- hover
-- focus
-- visited
+| Example class | CSS | Result |
+| --- | --- | --- |
+| `.float-left` | `float: left` | Following text wraps to the right of the item. |
+| `.float-right` | `float: right` | Following text wraps to the left of the item. |
+| `.float-none` | `float: none` | The item stays in normal flow. |
 
-.float-none
+#### Reference implementation
 
-.float-left
+Paste this example into an HTML page. At container widths above 32 rem, the estimate sits beside the paragraph. At narrower widths, it stays above the paragraph. The text box gives the float a visible boundary without an image.
 
-.float-right
+```html
+<style>
+  .application-note {
+    container-type: inline-size;
+    display: flow-root;
+  }
+
+  .application-note strong {
+    display: block;
+    box-sizing: border-box;
+    max-inline-size: 100%;
+    border: 1px solid currentColor;
+    padding: 0.5rem;
+    overflow-wrap: anywhere;
+  }
+
+  @container (width > 32rem) {
+    .application-note strong {
+      float: inline-start;
+      inline-size: 10rem;
+      margin-inline-end: 1rem;
+      margin-block-end: 0.5rem;
+    }
+  }
+</style>
+
+<section class="application-note" aria-labelledby="application-note-title">
+  <h2 id="application-note-title">Before you apply</h2>
+  <strong>Allow 10 minutes</strong>
+  <p>Have your application reference ready. You can save your answers and
+    return later if you need to check any details.</p>
+</section>
+```
+
+The example uses the logical value `inline-start`, which follows the writing direction. Use physical left or right only when that position is intentional in each supported language.
 
 ## Utility mixins
 
@@ -60,7 +94,7 @@ Add a responsive breakpoint prefix separated with a `:` to target a utility at a
       }
     }
 
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
+Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your design system settings.
 
 | Breakpoint name | Width  | Default |
 |-----------------|--------|---------|
@@ -74,7 +108,7 @@ Set up which breakpoints are available to the design system utilities by setting
 | desktop-lg      | 1200px | false   |
 | widescreen      | 1400px | false   |
 
-Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
+Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your design system settings. When modifying settings stored as a map, undefined map elements will keep their default values.
 
 #### Example
 
@@ -101,7 +135,7 @@ Use a state prefix separated with a `:` to target a utility in a specific state.
 
     .hover\:bg-primary-vivid:hover { background-color: #0052de; }
 
-Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
+Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your design system settings. When modifying settings stored as a map, undefined map elements will keep their default values.
 
 #### Example
 
@@ -118,7 +152,7 @@ Set whether a utility outputs a specific state variant by setting the value of t
 
 ### Output control
 
-Control whether or not to output any the design system utility family by setting the value of the `$[utility_family]-settings.output` variable in your the design system settings configuration.
+Control whether or not to output a utility family by setting the value of the `$[utility_family]-settings.output` variable in your design system settings.
 
 A value of `true` will output the utility family and any variants. A value of `false` prevents the output of the family and any variants.
 
@@ -128,7 +162,7 @@ A value of `true` will output the utility family and any variants. A value of `f
 
 ### Custom values
 
-By default, the design system utilities output the standard values listed in the [standard output table](#examples-and-usage). Customise and refine any utility family’s specific values by editing the `$[utility_family]-manual-values` and `$[utility_family]-palettes` variables in your the design system settings configuration.
+By default, the design system utilities output the standard values listed in the [standard output table](#examples-and-usage). Customise and refine any utility family’s specific values by editing the `$[utility_family]-manual-values` and `$[utility_family]-palettes` variables in your design system settings.
 
 ### Manual values
 
@@ -146,13 +180,12 @@ Specify manual values as unique `key:value` pairs using the `$[utility_family]-m
 
 ### Palettes
 
-Palettes are predefined groups of values. Add palettes to the `$[utility_family]-palettes` list variable in your the design system settings configuration to add those values to the utility family.
+Palettes are predefined groups of values. Add palettes to the `$[utility_family]-palettes` list variable in your design system settings to add those values to the utility family.
 
 There are no custom palettes associated with this utility.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. At a narrow viewport and with text enlarged, wrapped text remains readable and follows the intended reading order.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+1. Render the example at a container width above and below 32 rem. The estimate sits beside the paragraph at the wider width and above it at the narrower width.
+2. Switch the writing direction to right-to-left and enlarge text. The estimate moves to the inline start edge at the wider width, and the text remains readable without clipping.
+3. Read the example using a screen reader. The heading, estimate and paragraph follow the same order as the markup.
