@@ -1,6 +1,6 @@
 # Typography
 
-public service websites need clear and consistent headings, highly legible body paragraphs, clear labels, and easy-to-use input fields. Our default typefaces are designed for legibility and can adapt to a variety of visual tones.
+Public-service websites need clear headings, readable body text and controls with legible labels. Use Verdana as the core typeface for headings, body text and interface labels, with the fallback and token settings in [Font size and family](../utilities/font-size-and-family.md#choose-the-family-and-fallback). Check readability with the intended audience, content and language.
 
 ## Typesetting with the design system
 
