@@ -1,1060 +1,246 @@
 # Display
 
-Control the position and display characteristics of an item
+Use these utilities to control how service content is laid out, shown, scrolled and positioned.
 
-## CSS properties
+- [Layout and visibility](#layout-and-visibility) explains display modes, hidden content and opacity.
+- [Overflow and scrolling](#overflow-and-scrolling) explains clipping and keyboard access.
+- [Positioning and layering](#positioning-and-layering) explains containing blocks, insets and overlap.
 
-bottom display left opacity overflow position right top z-index
+## Layout and visibility
 
-## Examples and usage
-
-Utilities, values, and variants may be activated and deactivated in [advanced settings](#advanced-settings).
+Use the HTML element that represents the content or action. Set its display mode to match the layout. Changes to layout should preserve a meaningful reading and keyboard order. Use native table elements for tabular information.
 
 ### Display
 
-CSS property: display
+| Example class | CSS produced | When to use it |
+|---|---|---|
+| `.display-block` | `display: block` | Give an item its own line in normal flow. |
+| `.display-inline` | `display: inline` | Keep content within a line of text. |
+| `.display-inline-block` | `display: inline-block` | Keep a box in line while allowing its width and height to be set. |
+| `.display-flex` | `display: flex` | Lay out a block of related items with [Flex](flex.md). |
+| `.display-inline-flex` | `display: inline-flex` | Lay out related children within an inline box. |
+| `.display-none` | `display: none` | Remove content from the visual layout and interaction while it is unavailable. |
+| `.display-table`, `.display-table-row`, `.display-table-cell` | `display: table`, `table-row`, `table-cell` respectively | Use table-like layout for boxes where that layout behaviour is required. |
 
-- [responsive](#responsive-variants)
-- active
-- hover
-- focus
-- visited
-
-.display-block
-
-block
-
-.display-flex
-
-flex
-
-.display-inline
-
-inline
-
-.display-inline-block
-
-inline-block
-
-.display-inline-flex
-
-inline-flex
-
-.display-none
-
-none
-
-.display-table-cell
-
-table-cell
-
-``` html
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-<div class="display-block border-1px ...">.display-block</div>
-<div class="display-flex border-1px ...">.display-flex</div>
-<div class="display-inline border-1px ...">.display-inline</div>
-<div class="display-inline-block border-1px ...">.display-inline-block</div>
-<div class="display-inline-flex border-1px ...">.display-inline-flex</div>
-<div class="display-none ...">.display-none</div>
-<div class="display-table">
-  <div class="display-table-row">
-    <div class="display-table-cell border-1px ...">.display-table-cell</div>
-    <div class="display-table-cell border-1px ...">.display-table-cell</div>
-  </div>
-</div>
-```
-
-    1
-    2
-    3
-    4
-    5
-    6
-    7
-    8
-    9
-    10
-    11
-    12
-
-``` html
-<div class="display-block border-1px ...">.display-block</div>
-<div class="display-flex border-1px ...">.display-flex</div>
-<div class="display-inline border-1px ...">.display-inline</div>
-<div class="display-inline-block border-1px ...">.display-inline-block</div>
-<div class="display-inline-flex border-1px ...">.display-inline-flex</div>
-<div class="display-none ...">.display-none</div>
-<div class="display-table">
-  <div class="display-table-row">
-    <div class="display-table-cell border-1px ...">.display-table-cell</div>
-    <div class="display-table-cell border-1px ...">.display-table-cell</div>
-  </div>
-</div>
-```
+When a user closes a panel with focus inside it, move focus to the control or another location that makes sense in the flow. When a breakpoint hides one version of a control, confirm the same action is available at that width.
 
 ### Opacity
 
-CSS property: opacity
+Opacity affects the entire element, including its children. Use it for a deliberate visual effect and check text and control contrast against the resulting background. At zero opacity, an otherwise interactive element can still receive focus or pointer input. Use a mechanism such as `display: none` for content that should be unavailable. See [CSS Color](https://www.w3.org/TR/css-color-4/#transparency).
 
-- responsive
-- active
-- hover
-- focus
-- visited
+| Example class | CSS produced | When to use it |
+|---|---|---|
+| `.opacity-0` | `opacity: 0` | Make a box transparent, for example during a visual transition. Manage interaction separately. |
+| `.opacity-10` through `.opacity-90` in steps of 10 | `opacity: 0.1` through `0.9` | Apply partial transparency where the resulting contrast still works. |
+| `.opacity-100` | `opacity: 1` | Restore full opacity. |
 
-.opacity-0
+## Overflow and scrolling
 
-0
+Let content reflow where possible. Use a bounded scrolling region where it helps users work with the content. Verify that a keyboard user can reach the region or a control inside it, scroll to the end and leave it. Add `tabindex="0"` to the region if the target browsers and its contents otherwise provide no usable keyboard route. Give a significant region a visible heading and an accessible name. See [Scrollable content can be reached with sequential focus navigation](https://www.w3.org/WAI/standards-guidelines/act/rules/0ssw9k/).
 
-.opacity-10
+| Example class | CSS produced | When to use it |
+|---|---|---|
+| `.overflow-visible` | `overflow: visible` | Let overflow paint outside the box where overlapping nearby content is safe. |
+| `.overflow-hidden` | `overflow: hidden` | Clip content where cutting it off is intentional. Check for clipped text, controls and focus indicators. |
+| `.overflow-scroll` | `overflow: scroll` | Create a scroll container where scrolling is intentional even if current content fits. |
+| `.overflow-auto` | `overflow: auto` | Allow scrolling when content exceeds the box. |
+| `.overflow-x-<value>`, `.overflow-y-<value>` | `overflow-x: <value>`, `overflow-y: <value>` | Apply any of the four values above to one physical axis. |
 
-0.1
+Inspect the two computed axis values together. For example, `visible` on one axis computes to `auto` when the other axis is set to `scroll` or `auto`. See [CSS Overflow](https://www.w3.org/TR/css-overflow-3/#overflow-properties).
 
-.opacity-20
+### Reference implementation for keyboard scrolling
 
-0.2
+The guidance panel has a limited height and contains text with no focusable children. Tab to the panel, check the focus indicator, use the arrow keys to reach the last paragraph and Tab again to reach **Continue to the next step**. The page also works with CSS disabled.
 
-.opacity-30
+```html
+<style>
+  .guidance-scroll {
+    max-block-size: 7rem;
+    overflow: auto;
+    border: 1px solid currentColor;
+    padding: 0.75rem;
+  }
 
-0.3
+  .guidance-scroll:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+</style>
 
-.opacity-40
+<section class="guidance-scroll" tabindex="0" aria-labelledby="documents-title">
+  <h2 id="documents-title">Documents to prepare</h2>
+  <p>Have your application reference ready. You can find it on the confirmation
+    page or in the message you received when you first applied.</p>
+  <p>Check that you have a document showing your current address. You can save
+    your answers and return if you need time to find it.</p>
+  <p>If you cannot find a document, the next step explains what else you can
+    provide.</p>
+</section>
 
-0.4
+<p><a href="#next-step">Continue to the next step</a></p>
+<h2 id="next-step">Other documents you can provide</h2>
+<p>Check the alternatives before you submit your application.</p>
+```
 
-.opacity-50
+## Positioning and layering
 
-0.5
-
-.opacity-60
-
-0.6
-
-.opacity-70
-
-0.7
-
-.opacity-80
-
-0.8
-
-.opacity-90
-
-0.9
-
-.opacity-100
-
-1
-
-### Overflow
-
-CSS property: overflow
-
-- responsive
-- active
-- hover
-- focus
-- visited
-
-**Note:** [Per the W3C overflow spec:](https://www.w3.org/TR/css-overflow-3/) The computed values of ‘overflow-x’ and ‘overflow-y’ are the same as their specified values, except that some combinations with ‘visible’ are not possible: if one is specified as ‘visible’ and the other is ‘scroll’ or ‘auto’, then ‘visible’ is set to ‘auto’. The computed value of ‘overflow’ is equal to the computed value of ‘overflow-x’ if ‘overflow-y’ is the same; otherwise it is the pair of computed values of ‘overflow-x’ and ‘overflow-y’.
-
-Any element that includes scrollable content must also be selectable with the keyboard. Add a `tabindex="0"` property to elements that include scrollable content.
-
-.overflow-visible
-
-visible
-
-.overflow-x-visible
-
-visible
-
-.overflow-y-visible
-
-visible
-
-.overflow-hidden
-
-hidden
-
-.overflow-x-hidden
-
-hidden
-
-.overflow-y-hidden
-
-hidden
-
-.overflow-scroll
-
-scroll
-
-.overflow-x-scroll
-
-scroll
-
-.overflow-y-scroll
-
-scroll
-
-.overflow-auto
-
-auto
-
-.overflow-x-auto
-
-auto
-
-.overflow-y-auto
-
-auto
+Keep the source order meaningful when moving boxes visually. Test pinned, fixed and sticky elements over actual content. At narrow widths and enlarged text, make sure users can still read the page and see the control that has focus. See [WCAG 2.2 Focus Not Obscured (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html).
 
 ### Position
 
-CSS property: position
+| Example class | CSS produced | When to use it |
+|---|---|---|
+| `.position-static` | `position: static` | Use normal flow without inset offsets. |
+| `.position-relative` | `position: relative` | Keep a box in flow and provide an anchor for an absolutely positioned descendant. An inset can move the box without changing its original space. |
+| `.position-absolute` | `position: absolute` | Take a box out of flow and position it relative to its containing block. |
+| `.position-fixed` | `position: fixed` | Take a box out of flow and keep it fixed as the page scrolls. It typically uses the viewport as its reference. Check whether an ancestor such as a transformed wrapper establishes another containing block. |
+| `.position-sticky` | `position: sticky` | Keep a box in flow and let it stick to an edge while scrolling within its bounds. Choose the inset and verify which ancestor supplies the scrollport. |
 
-- responsive
-- active
-- hover
-- focus
-- visited
+For sticky positioning, use an inset such as `inset-block-start: 0` for the start of the block axis. An overflow rule on an ancestor can change where the box sticks. See [CSS Positioned Layout](https://www.w3.org/TR/css-position-3/#sticky-pos).
 
-.position-absolute
+### Reference implementation for a sticky review heading
 
-.position-fixed
+Scroll the **Review your application** region. Its heading stays at the top of that region while the answers move. Tab to **Change contact details** and **Change supporting documents** and verify that the heading does not cover either link. The example uses a scroll padding offset for the short heading. In an integrated page, check the offset against its actual height at zoom and in translated content.
 
-.position-relative
+```html
+<style>
+  .review-scroll {
+    max-block-size: 12rem;
+    overflow: auto;
+    scroll-padding-block-start: 4rem;
+    border: 1px solid currentColor;
+  }
 
-.position-static
+  .review-scroll:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
 
-.position-sticky
+  .review-title {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    margin: 0;
+    padding: 0.5rem;
+    background: Canvas;
+    color: CanvasText;
+    border-block-end: 1px solid currentColor;
+  }
 
-#### Example: Relative, static, and absolute positioning
+  .review-answers {
+    padding: 0.5rem 1rem;
+  }
 
-.position-static
+  @media (max-width: 25rem), (max-height: 25rem) {
+    .review-scroll {
+      max-block-size: none;
+      overflow: visible;
+      scroll-padding-block-start: 0;
+    }
 
-.position-absolute
+    .review-title {
+      position: static;
+    }
+  }
+</style>
 
-.position-relative
-
-.position-absolute
-
-``` html
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-<div class="position-relative">
-  <div class="position-static">
-    <div class="position-absolute bottom-0 left-0">
-      .position-absolute
-    </div>
+<section class="review-scroll" tabindex="0" aria-labelledby="review-title">
+  <h2 id="review-title" class="review-title">Review your application</h2>
+  <div class="review-answers">
+    <h3>Contact details</h3>
+    <p>You asked to receive updates by email.</p>
+    <p><a href="#edit-contact">Change contact details</a></p>
+    <h3>Supporting documents</h3>
+    <p>You will provide your documents at your appointment.</p>
+    <p><a href="#edit-documents">Change supporting documents</a></p>
   </div>
-</div>
+</section>
 
-<div class="position-relative">
-  <div class="position-relative">
-    <div class="position-absolute bottom-0 left-0">
-      .position-absolute
-    </div>
-  </div>
-</div>
+<h2 id="edit-contact">Change contact details</h2>
+<p>Choose how you would like to receive updates.</p>
+<h2 id="edit-documents">Change supporting documents</h2>
+<p>Choose how you would like to provide your documents.</p>
 ```
 
-    1
-    2
-    3
-    4
-    5
-    6
-    7
-    8
-    9
-    10
-    11
-    12
-    13
-    14
-    15
-
-``` html
-<div class="position-relative">
-  <div class="position-static">
-    <div class="position-absolute bottom-0 left-0">
-      .position-absolute
-    </div>
-  </div>
-</div>
-
-<div class="position-relative">
-  <div class="position-relative">
-    <div class="position-absolute bottom-0 left-0">
-      .position-absolute
-    </div>
-  </div>
-</div>
-```
-
-#### Example: Fixed positioning
-
-.position-fixed
-
-Scroll me!
-
-In compliance with the request of a friend of mine, who wrote me from the East, I called on good-natured, garrulous old Simon Wheeler, and inquired after my friend's friend, Leonidas W. Smiley, as requested to do, and I hereunto append the result.
-
-I found Simon Wheeler dozing comfortably by the bar-room stove of the old, dilapidated tavern in the ancient mining camp of Angel's, and I noticed that he was fat and bald-headed, and had an expression of winning gentleness and simplicity upon his tranquil countenance. He roused up and gave me good-day. I told him a friend of mine had commissioned me to make some inquiries about a cherished companion of his boyhood named Leonidas W. Smiley Rev. Leonidas W. Smiley a young minister of the Gospel, who he had heard was at one time a resident of Angel's Camp. I added that, if Mr. Wheeler could tell me any thing about this Rev. Leonidas W. Smiley, I would feel under many obligations to him.
-
-Simon Wheeler backed me into a corner and blockaded me there with his chair, and then sat me down and reeled off the monotonous narrative which follows this paragraph. He never smiled, he never frowned, he never changed his voice from the gentle-flowing key to which he tuned the initial sentence, he never betrayed the slightest suspicion of enthusiasm; but all through the interminable narrative there ran a vein of impressive earnestness and sincerity, which showed me plainly that, so far from his imagining that there was any thing ridiculous or funny about his story, he regarded it as a really important matter, and admired its two heroes as men of transcendent genius in finesse. To me, the spectacle of a man drifting serenely along through such a queer yarn without ever smiling, was exquisitely absurd. As I said before, I asked him to tell me what he knew of Rev. Leonidas W. Smiley, and he replied as follows. I let him go on in his own way, and never interrupted him once:
-
-There was a feller here once by the name of Jim Smiley, in the winter of '49 or may be it was the spring of '50 I don't recollect exactly, somehow, though what makes me think it was one or the other is because I remember the big flume wasn't finished when he first came to the camp; but any way, he was the curiosest man about always betting on any thing that turned up you ever see, if he could get any body to bet on the other side; and if he couldn't, he'd change sides. Any way that suited the other man would suit him any way just so's he got a bet, he was satisfied. But still he was lucky, uncommon lucky; he most always come out winner. He was always ready and laying for a chance; there couldn't be no solittry thing mentioned but that feller'd offer to bet on it, and -take any side you please, as I was just telling you. If there was a horse-race, you'd find him flush, or you'd find him busted at the end of it; if there was a dog-fight, he'd bet on it; if there was a cat-fight, he'd bet on it; if there was a chicken-fight, he'd bet on it; why, if there was two birds setting on a fence, he would bet you which one would fly first; or if there was a camp-meeting, he would be there reg'lar, to bet on Parson Walker, which he judged to be the best exhorter about here, and so he was, too, and a good man. If he even seen a straddle-bug start to go anywheres, he would bet you how long it would take him to get wherever he was going to, and if you took him up, he would foller that straddle-bug to Mexico but what he would find out where he was bound for and how long he was on the road. Lots of the boys here has seen that Smiley, and can tell you about him. Why, it never made no difference to him he would bet on any thing the dangdest feller. Parson Walker's wife laid very sick once, for a good while, and it seemed as if they warn's going to save her; but one morning he come in, and Smiley asked how she was, and he said she was considerable better thank the Lord for his inftnit mercy and coming on so smart that, with the blessing of Providence, she'd get well yet; and Smiley, before he thought, says, "Well, I'll risk two- and-a-half that she don't, any way."
-
-``` html
-1
-2
-3
-4
-5
-<div class="position-relative">
-  <div class="position-fixed pin-top bg-secondary-light">
-    .position-fixed
-  </div>
-</div>
-```
-
-    1
-    2
-    3
-    4
-    5
-
-``` html
-<div class="position-relative">
-  <div class="position-fixed pin-top bg-secondary-light">
-    .position-fixed
-  </div>
-</div>
-```
-
-#### Example: Sticky positioning
-
-Sticky Heading 1 .position-sticky
-
-Scroll me!
-
-Thish-yer Smiley had a mare the boys called her the fifteen- minute nag, but that was only in fun, you know, because, of course, she was faster than that and he used to win money on that horse, for all she was so slow and always had the asthma, or the distemper, or the consumption, or something of that kind. They used to give her two or three hundred yards start, and then pass her under way; but always at the fag-end of the race she'd get excited and desperate- like, and come cavorting and straddling up, and scattering her legs around limber, sometimes in the air, and sometimes out to one side amongst the fences, and kicking up m-o-r-e dust, and raising m-o-r-e racket with her coughing and sneezing and blowing her nose and always fetch up at the stand just about a neck ahead, as near as you could cipher it down.
-
-Sticky Heading 2 .position-sticky
-
-And he had a little small bull pup, that to look at him you'd think he wan's worth a cent, but to set around and look ornery, and lay for a chance to steal something. But as soon as money was up on him, he was a different dog; his underjaw'd begin to stick out like the fo'castle of a steamboat, and his teeth would uncover, and shine savage like the furnaces. And a dog might tackle him, and bully- rag him, and bite him, and throw him over his shoulder two or three times, and Andrew Jackson which was the name of the pup Andrew Jackson would never let on but what he was satisfied, and hadn't expected nothing else and the bets being doubled and doubled on the other side all the time, till the money was all up; and then all of a sudden he would grab that other dog jest by the j'int of his hind leg and freeze on it not chew, you understand, but only jest grip and hang on till they thronged up the sponge, if it was a year. Smiley always come out winner on that pup, till he harnessed a dog once that didn't have no hind legs, because they'd been sawed off by a circular saw, and when the thing had gone along far enough, and the money was all up, and he come to make a snatch for his pet bolt, he saw in a minute how he'd been imposed on, and how the other dog had him in the door, so to speak, and he 'peered sur- prised, and then he looked sorter discouraged-like, and didn't try no more to win the fight, and so he got shucked out bad. He give Smiley a look, as much as to say his heart was broke, and it was his fault, for putting up a dog that hadn't no hind legs for him to take bolt of, which was his main dependence in a fight, and then he limped off a piece and laid down and died. It was a good pup, was that Andrew Jackson, and would have made a name for hisself if he'd lived, for the stuff was in him, and he had genius I know it, because he hadn't had no opportunities to speak of, and it don't stand to reason that a dog could make such a fight as he could under them circumstances, if he hadn't no talent. It always makes me feel sorry when I think of that last fight of his'n, and the way it turned out.
-
-Sticky Heading 3 .position-sticky
-
-Well, thish-yer Smiley had rat-tarriers, and chicken cocks, and tom- cats, and all of them kind of things, till you couldn't rest, and you couldn't fetch nothing for him to bet on but he'd match you. He ketched a frog one day, and took him home, and said he cal'klated to edercate him; and so he never done nothing for three months but set in his back yard and learn that frog to jump. And you bet you he did learn him, too. He'd give him a little punch behind, and the next minute you'd see that frog whirling in the air like a doughnut see him turn one summerset, or may be a couple, if he got a good start, and come down flat-footed and all right, like a cat. He got him up so in the matter of catching flies, and kept him in practice so constant, that he'd nail a fly every time as far as he could see him. Smiley said all a frog wanted was education, and he could do most any thing and I believe him. Why, I've seen him set Dan'l Webster down here on this floor Dan'l Webster was the name of the frog and sing out, "Flies, Dan'l, flies!" and quicker'n you could wink, he'd spring straight up, and snake a fly off'n the counter there, and flop down on the floor again as solid as a gob of mud, and fall to scratching the side of his head with his hind foot as indifferent as if he hadn't no idea he'd been doin' any more'n any frog might do. You never see a frog so modest and straightforward as he was, for all he was so gifted. And when it come to fair and square jumping on a dead level, he could get over more ground at one straddle than any animal of his breed you ever see. Jumping on a dead level was his strong suit, you understand; and when it come to that, Smiley would ante up money on him as long as he had a red. Smiley was monstrous proud of his frog, and well he might be, for fellers that had traveled and been everywheres, all said he laid over any frog that ever they see.
-
-Sticky Heading 4 .position-sticky
-
-Well, Smiley kept the beast in a little lattice box, and he used to fetch him down town sometimes and lay for a bet. One day a feller a stranger in the camp, he was come across him with his box, and says:
-
-"What might it be that you've got in the box?"
-
-And Smiley says, sorter indifferent like, "It might be a parrot, or it might be a canary, may be, but it an't it's only just a frog."
-
-And the feller took it, and looked at it careful, and turned it round this way and that, and says, "H'm so 'tis. Well, what's he good for?"
-
-"Well," Smiley says, easy and careless, "He's good enough for one thing, I should judge he can outjump any frog in Calaveras county."
-
-The feller took the box again, and took another long, particular look, and give it back to Smiley, and says, very deliberate, "Well, I don't see no p'ints about that frog that's any better'n any other frog."
-
-``` html
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-<div class="position-relative overflow-scroll">
-  <div>
-    <div class="position-sticky bg-secondary-light">Sticky Heading 1</div>
-    <p>...</p>
-  </div>
-  <div>
-    <div class="position-sticky bg-gold">Sticky Heading 2</div>
-    <p>...</p>
-  </div>
-  <div>
-    <div class="position-sticky bg-yellow">Sticky Heading 3</div>
-    <p>...</p>
-  </div>
-  <div>
-    <div class="position-sticky bg-orange">Sticky Heading 4</div>
-    <p>...</p>
-  </div>
-</div>
-```
-
-    1
-    2
-    3
-    4
-    5
-    6
-    7
-    8
-    9
-    10
-    11
-    12
-    13
-    14
-    15
-    16
-    17
-    18
-
-``` html
-<div class="position-relative overflow-scroll">
-  <div>
-    <div class="position-sticky bg-secondary-light">Sticky Heading 1</div>
-    <p>...</p>
-  </div>
-  <div>
-    <div class="position-sticky bg-gold">Sticky Heading 2</div>
-    <p>...</p>
-  </div>
-  <div>
-    <div class="position-sticky bg-yellow">Sticky Heading 3</div>
-    <p>...</p>
-  </div>
-  <div>
-    <div class="position-sticky bg-orange">Sticky Heading 4</div>
-    <p>...</p>
-  </div>
-</div>
-```
+On a narrow or short viewport the region reflows into the page and the heading scrolls with the answers. If your implementation switches to normal page flow at some widths, verify whether the region still needs its own tab stop.
 
 ### Relative position
 
-CSS property: top, bottom, left, right
-
-- responsive
-- active
-- hover
-- focus
-- visited
-
-.top-auto
-
-auto
-
-.top-neg-3
-
--24px
-
-.top-neg-205
-
--20px
-
-.top-neg-2
-
--16px
-
-.top-neg-105
-
--12px
-
-.top-neg-1
-
--8px
-
-.top-neg-05
-
--4px
-
-.top-neg-2px
-
--2px
-
-.top-neg-1px
-
--1px
-
-.top-0
-
-0
-
-.top-1px
-
-1px
-
-.top-2px
-
-2px
-
-.top-05
-
-4px
-
-.top-1
-
-8px
-
-.top-105
-
-12px
-
-.top-2
-
-16px
-
-.top-205
-
-20px
-
-.top-3
-
-24px
-
-.top-full
-
-100%
-
-.right-auto
-
-auto
-
-.right-neg-3
-
--24px
-
-.right-neg-205
-
--20px
-
-.right-neg-2
-
--16px
-
-.right-neg-105
-
--12px
-
-.right-neg-1
-
--8px
-
-.right-neg-05
-
--4px
-
-.right-neg-2px
-
--2px
-
-.right-neg-1px
-
--1px
-
-.right-0
-
-0
-
-.right-1px
-
-1px
-
-.right-2px
-
-2px
-
-.right-05
-
-4px
-
-.right-1
-
-8px
-
-.right-105
-
-12px
-
-.right-2
-
-16px
-
-.right-205
-
-20px
-
-.right-3
-
-24px
-
-.right-full
-
-100%
-
-.bottom-auto
-
-auto
-
-.bottom-neg-3
-
--24px
-
-.bottom-neg-205
-
--20px
-
-.bottom-neg-2
-
--16px
-
-.bottom-neg-105
-
--12px
-
-.bottom-neg-1
-
--8px
-
-.bottom-neg-05
-
--4px
-
-.bottom-neg-2px
-
--2px
-
-.bottom-neg-1px
-
--1px
-
-.bottom-0
-
-0
-
-.bottom-1px
-
-1px
-
-.bottom-2px
-
-2px
-
-.bottom-05
-
-4px
-
-.bottom-1
-
-8px
-
-.bottom-105
-
-12px
-
-.bottom-2
-
-16px
-
-.bottom-205
-
-20px
-
-.bottom-3
-
-24px
-
-.bottom-full
-
-100%
-
-.left-auto
-
-auto
-
-.left-neg-3
-
--24px
-
-.left-neg-205
-
--20px
-
-.left-neg-2
-
--16px
-
-.left-neg-105
-
--12px
-
-.left-neg-1
-
--8px
-
-.left-neg-05
-
--4px
-
-.left-neg-2px
-
--2px
-
-.left-neg-1px
-
--1px
-
-.left-0
-
-0
-
-.left-1px
-
-1px
-
-.left-2px
-
-2px
-
-.left-05
-
-4px
-
-.left-1
-
-8px
-
-.left-105
-
-12px
-
-.left-2
-
-16px
-
-.left-205
-
-20px
-
-.left-3
-
-24px
-
-.left-full
-
-100%
+The physical inset classes use `top-<token>`, `right-<token>`, `bottom-<token>` and `left-<token>`. Each sets the named property, for example `.top-neg-3` produces `top: -24px` in the documented default settings. They apply according to the element’s positioning mode. Use logical CSS properties such as `inset-inline-start` when the edge should follow the writing direction.
+
+| Token | Value | Token | Value |
+|---|---|---|---|
+| `auto` | `auto` | `0` | `0` |
+| `neg-3` | `-24px` | `1px` | `1px` |
+| `neg-205` | `-20px` | `2px` | `2px` |
+| `neg-2` | `-16px` | `05` | `4px` |
+| `neg-105` | `-12px` | `1` | `8px` |
+| `neg-1` | `-8px` | `105` | `12px` |
+| `neg-05` | `-4px` | `2` | `16px` |
+| `neg-2px` | `-2px` | `205` | `20px` |
+| `neg-1px` | `-1px` | `3` | `24px` |
+| | | `full` | `100%` |
+
+Pixel figures describe the documented default scale. Check the compiled CSS for the actual unit and value in your theme.
 
 ### Pin
 
-- responsive
-- active
-- hover
-- focus
-- visited
+Use pin for absolute positioning against one or more edges of a containing block. For sticky or fixed positioning, use the appropriate `position` value and set the inset independently.
 
-The `pin` utilities position an item absolutely to the specified side.
+| Example class | CSS produced | When to use it |
+|---|---|---|
+| `.pin-top`, `.pin-bottom`, `.pin-left`, `.pin-right` | `position: absolute` and the named inset set to `0` | Align an absolutely positioned box to one physical edge. |
+| `.pin-x` | `position: absolute`, `left: 0`, `right: 0` | Align to both horizontal edges. |
+| `.pin-y` | `position: absolute`, `top: 0`, `bottom: 0` | Align to both vertical edges. |
+| `.pin-all` | `position: absolute` and all four insets set to `0` | Align to all edges of the containing block. |
+| `.pin-none` | `position: static` and all four insets set to `auto` | Restore normal flow and reset the offsets. |
 
-.pin-top
-
-.pin-bottom
-
-.pin-left
-
-.pin-right
-
-.pin-x
-
-.pin-y
-
-.pin-all
-
-.pin-none
-
-.pin-top.pin-x
-
-.pin-bottom.pin-x
-
-.pin-left.pin-y
-
-.pin-right.pin-y
+Combine compatible pin classes when needed, such as `.pin-top` with `.pin-x` for the top and both sides. When overriding a pin at a breakpoint, check the compiled cascade and the resulting position.
 
 ### Z-index
 
-CSS property: z-index
+A `z-index` value orders boxes in the relevant stacking context. A larger value on a child cannot move it above a different stacking context that sits above its parent. Use the host design system’s layer tokens and check the result in its intended context.
 
-- responsive
-- active
-- hover
-- focus
-- visited
-
-.z-auto auto
-
-.z-top 99999
-
-.z-500 500
-
-.z-400 400
-
-.z-300 300
-
-.z-200 200
-
-.z-100 100
-
-.z-0 0
-
-.z-bottom -100
+| Example class | CSS produced | When to use it |
+|---|---|---|
+| `.z-auto` | `z-index: auto` | Reset to automatic stacking. |
+| `.z-0` | `z-index: 0` | Assign an explicit zero layer and check the resulting stacking context. |
+| `.z-100`, `.z-200`, `.z-300`, `.z-400`, `.z-500` | `z-index: 100`, `200`, `300`, `400`, `500` respectively | Apply a layer from the configured scale. |
+| `.z-top` | `z-index: 99999` | Use the highest documented token where the project’s layer contract calls for it. |
+| `.z-bottom` | `z-index: -100` | Place a layer below zero within the relevant stacking context. Check that required content remains visible. |
 
 ## Utility mixins
 
-Utilities may be used in component Sass with **utility mixins**. Highlighted tokens are the design system design tokens that serve as the foundation for all design system styles. Each token is also a documentation link. Consult the Design tokens section for more information on tokens and how to use them in the design system.
+These examples use the design system Sass mixins. The HTML examples above include their own CSS and can be read and tried independently.
 
-| Utility                      | Mixin                          | Example                         |
-|------------------------------|--------------------------------|---------------------------------|
-| .display-`value`             | u-display(`value`)             | @include u-display('block')     |
-| .opacity-opacity             | u-opacity(opacity)             | @include u-opacity(0)           |
-| .overflow-`modifier`-`value` | u-overflow-`modifier`(`value`) | @include u-overflow-x('hidden') |
-| .position-`value`            | u-position(`value`)            | @include u-position('relative') |
-| .bottom-units                | u-bottom(units)                | @include u-bottom('auto')       |
-| .left-units                  | u-left(units)                  | @include u-left(-2px)           |
-| .right-units                 | u-right(units)                 | @include u-right('full')        |
-| .top-units                   | u-top(units)                   | @include u-top('05')            |
-| .pin-`value`                 | u-pin-`value`                  | @include u-pin-x                |
-
-### Using utility mixins
-
-- Use single-quoted strings in utility mixins. Do not quote numbers or px values, with the exception of half (`05`) values like `'05'`, `'105'`, and `'205'` which should be treated as strings.
-- String tokens for half values (`05`) and negative values (like `neg-1`)may also be written with their unquoted number token equivalent: `0.5`, `1.5`, `2.5`, `2.5`, `-1`, `-1.5`, etc
-- If multiple utilities share the same prefix (ex: `.text-` or `.flex-`) or a single utility accepts multiple kinds of values (ex: `.border` accepts both border weight and border colour), their shared mixin can accept multiple comma-separated values: `u-text('primary-darkest', 'no-underline', 'bold')` or `u-border-top(2px, 'accent-warm')`.
-- Output any utility mixin as `!important` by appending `!important` to the mixin’s argument list: `u-bg('red-warm-50v', !important)`.
+| Class family | Example mixin call |
+|---|---|
+| `.display-<value>` | `@include u-display('block');` |
+| `.opacity-<value>` | `@include u-opacity(0);` |
+| `.overflow-<value>`, `.overflow-x-<value>`, `.overflow-y-<value>` | `@include u-overflow-x('auto');` |
+| `.position-<value>` | `@include u-position('relative');` |
+| `.top-<token>`, `.right-<token>`, `.bottom-<token>`, `.left-<token>` | `@include u-top('05');` |
+| `.pin-<value>` | `@include u-pin-x;` |
 
 ## Advanced settings
 
-### Responsive variants
+See the [shared utility configuration](../utilities.md#configure-utility-output) for Sass options, breakpoints, state variants, manual values and palettes.
 
-Add a responsive breakpoint prefix separated with a `:` to target a utility at a responsive breakpoint and higher, following a mobile-first methodology.
+| Family settings | Output by default | Responsive by default | Active, focus, hover and visited by default |
+|---|---|---|---|
+| `$display-settings` | Yes | Yes | Off |
+| `$opacity-settings`, `$overflow-settings`, `$position-settings` | Yes | No | Off |
+| `$top-settings`, `$right-settings`, `$bottom-settings`, `$left-settings` | Yes | No | Off |
+| `$pin-settings`, `$z-index-settings` | Yes | No | Off |
 
-#### Example
-
-.tablet:padding-y-2
-
-#### Output
-
-    @media screen and (min-width: 640px) {
-      .tablet\:padding-y-2 {
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      }
-    }
-
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
-
-| Breakpoint name | Width  | Default |
-|-----------------|--------|---------|
-| card            | 160px  | false   |
-| card-lg         | 240px  | false   |
-| mobile          | 320px  | false   |
-| mobile-lg       | 480px  | true    |
-| tablet          | 640px  | true    |
-| tablet-lg       | 880px  | false   |
-| desktop         | 1024px | true    |
-| desktop-lg      | 1200px | false   |
-| widescreen      | 1400px | false   |
-
-Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-      @use "service-design-system-core" with (
-        $background-color-settings: (
-          responsive: true
-        )
-      );
-
-
-| Utility variable               | Default |
-|--------------------------------|---------|
-| \$display-settings.responsive  | true    |
-| \$opacity-settings.responsive  | false   |
-| \$overflow-settings.responsive | false   |
-| \$position-settings.responsive | false   |
-| \$bottom-settings.responsive   | false   |
-| \$left-settings.responsive     | false   |
-| \$right-settings.responsive    | false   |
-| \$top-settings.responsive      | false   |
-| \$pin-settings.responsive      | false   |
-| \$z-index-settings.responsive  | false   |
-
-### State variants
-
-Use a state prefix separated with a `:` to target a utility in a specific state.
-
-#### Example
-
-.hover:bg-primary-vivid
-
-#### Output
-
-    .hover\:bg-primary-vivid:hover { background-color: #0052de; }
-
-Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-    @use "service-design-system-core" with (
-      $background-color-settings: (
-        active: true
-      )
-    );
-
-
-| Utility variable    | active | focus | hover | visited |
-|---------------------|--------|-------|-------|---------|
-| \$display-settings  | false  | false | false | false   |
-| \$opacity-settings  | false  | false | false | false   |
-| \$overflow-settings | false  | false | false | false   |
-| \$position-settings | false  | false | false | false   |
-| \$bottom-settings   | false  | false | false | false   |
-| \$left-settings     | false  | false | false | false   |
-| \$right-settings    | false  | false | false | false   |
-| \$top-settings      | false  | false | false | false   |
-| \$pin-settings      | false  | false | false | false   |
-| \$z-index-settings  | false  | false | false | false   |
-
-### Output control
-
-Control whether or not to output any the design system utility family by setting the value of the `$[utility_family]-settings.output` variable in your the design system settings configuration.
-
-A value of `true` will output the utility family and any variants. A value of `false` prevents the output of the family and any variants.
-
-| Utility variable           | Default |
-|----------------------------|---------|
-| \$display-settings.output  | true    |
-| \$opacity-settings.output  | true    |
-| \$overflow-settings.output | true    |
-| \$position-settings.output | true    |
-| \$bottom-settings.output   | true    |
-| \$left-settings.output     | true    |
-| \$right-settings.output    | true    |
-| \$top-settings.output      | true    |
-| \$pin-settings.output      | true    |
-| \$z-index-settings.output  | true    |
-
-### Custom values
-
-By default, the design system utilities output the standard values listed in the [standard output table](#examples-and-usage). Customise and refine any utility family’s specific values by editing the `$[utility_family]-manual-values` and `$[utility_family]-palettes` variables in your the design system settings configuration.
-
-### Manual values
-
-Specify manual values as unique `key:value` pairs using the `$[utility_family]-manual-values` map, where the `key` is the utility’s value suffix, and the `value` is what the utility will output.
-
-#### Example
-
-    $width-manual-values: (
-      'tab': 4ch,
-    );
-
-#### Output
-
-    .width-tab { width: 4ch; }
-
-### Palettes
-
-Palettes are predefined groups of values. Add palettes to the `$[utility_family]-palettes` list variable in your the design system settings configuration to add those values to the utility family.
-
-#### Example
-
-    $top-palettes: (
-      'palette-units-system-smaller',
-      'palette-units-system-smaller-negative', // note: no trailing comma
-    );
-
-#### Output
-
-    .top-1px     { margin: 1px; }
-    .top-2px     { margin: 2px; }
-    .top-neg-1px { margin: -1px; }
-    .top-neg-2px { margin: -2px; }
-
-#### Default palettes
-
-| Palette name               | Palette contents        |
-|----------------------------|-------------------------|
-| 'palette-display-default'  | display default tokens  |
-| 'palette-opacity-default'  | opacity default tokens  |
-| 'palette-overflow-default' | overflow default tokens |
-| 'palette-position-default' | position default tokens |
-| 'palette-bottom-default'   | bottom default tokens   |
-| 'palette-left-default'     | left default tokens     |
-| 'palette-right-default'    | right default tokens    |
-| 'palette-top-default'      | top default tokens      |
-| 'palette-pin-default'      | pin default tokens      |
-| 'palette-z-index-default'  | z-index default tokens  |
-
-#### Spacing and units
-
-| Palette name                            | Palette contents                                                                                                    |
-|-----------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| 'palette-units'                         | All spacing unit tokens (system, ch, em, percentage)                                                                |
-| 'palette-units-system'                  | All system spacing unit tokens                                                                                      |
-| 'palette-units-system-breakpoints'      | All named spacing unit tokens: card, card-lg, mobile, mobile-lg, tablet, tablet-lg, desktop, desktop-lg, widescreen |
-| 'palette-units-system-positive'         | All positive spacing unit tokens                                                                                    |
-| 'palette-units-system-positive-smaller' | 1px, 2px                                                                                                            |
-| 'palette-units-system-positive-small'   | 05, 1, 105, 2, 205, 3                                                                                               |
-| 'palette-units-system-positive-medium'  | 4, 5, 6, 7, 8, 9, 10, 15                                                                                            |
-| 'palette-units-system-positive-large'   | card, card-lg, mobile                                                                                               |
-| 'palette-units-system-positive-larger'  | mobile-lg, tablet, tablet-lg                                                                                        |
-| 'palette-units-system-positive-largest' | desktop, desktop-lg, widescreen                                                                                     |
-| 'palette-units-system-negative'         | All negative spacing values                                                                                         |
-| 'palette-units-system-negative-smaller' | neg-1px, neg-2px                                                                                                    |
-| 'palette-units-system-negative-small'   | neg-05, neg-1, neg-105, neg-2, neg-205, neg-3                                                                       |
-| 'palette-units-ch'                      | 05ch, 1ch, 105ch, 2ch, 3ch, 4ch, 5ch, neg-05ch, neg-1ch, neg-105ch, neg-2ch, neg-3ch, neg-4ch, neg-5ch              |
-| 'palette-units-ch-positive'             | 05ch, 1ch, 105ch, 2ch, 3ch, 4ch, 5ch                                                                                |
-| 'palette-units-ch-negative'             | neg-05ch, neg-1ch, neg-105ch, neg-2ch, neg-3ch, neg-4ch, neg-5ch                                                    |
-| 'palette-units-em'                      | 05em, 1em, 105em, 2em, 3em, 4em, 5em, 6em, 7em, 8em, 9em, 10em                                                      |
-| 'palette-units-percentage'              | 10ct, 20ct, 25ct, 30ct, 33ct, 40ct, 50ct, 60ct, 66ct, 75ct, 80ct, 90ct, 100ct                                       |
-| 'palette-units-0'                       | 0                                                                                                                   |
+The value-based families use a default palette named `palette-<family>-default`, for example `palette-display-default`. The pin classes use the explicit set of options in the Pin table.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. Toggle each responsive and hidden variant. Hidden controls leave the focus order when appropriate and available controls remain perceivable.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+| Check | Procedure | Expected result |
+|---|---|---|
+| Visibility and focus | Open and close content that contains a focusable control. Tab forward and back and check the screen-reader reading order. Repeat at a breakpoint that changes visibility. | Unavailable controls are absent from tab and reading order. If a focused control is hidden, focus moves to a meaningful visible location. |
+| Keyboard scrolling | Run the documents example. Tab to the region, scroll it with the keyboard, then continue tabbing. Repeat within the host page. | All three paragraphs can be read. The focus indicator is visible and the next Tab reaches the link after the region. |
+| Sticky behaviour | Scroll the review region and tab to each Change link at ordinary and enlarged text sizes, including a short or narrow viewport. | The heading sticks only when there is space for it. The focused control and its indicator remain visible. |
+| Fixed elements and overlap | In the host page, use keyboard navigation with any fixed controls, banners or other layers present. Repeat at zoom with content wrapped across lines. | All controls remain reachable and visible, including when a fixed element and a sticky element overlap the same area. |
+| Transparency and clipping | Inspect normal, hover, focus and unavailable states with keyboard and pointer. Repeat with enlarged text. | An invisible control never receives focus or pointer input when unavailable. Text and controls stay readable without critical content or focus indicators being clipped. |
