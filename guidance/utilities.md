@@ -96,15 +96,15 @@ You can further customise utility output with the design system settings. Add se
 | Utilities use !important | `$utilities-use-important`          | false                                | boolean  | Output all utilities with `!important`. This can be necessary if you intend utilities to override existing styles.                            |
 | Utilities uselist        | `$output-these-utilities`           | default                              | list     | Include a list of all utility modules to output. Ex: `("align-items", "border", "margin", "padding")`. `default` includes all utilities.      |
 | Utility breakpoints      | `$theme-utility-breakpoints`        |                                      | map      | Set which mobile-first breakpoints are output for the utilities.                                                                              |
-| Utility breakpoints      | "card"                              | false                                | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "card-lg"                           | false                                | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "mobile"                            | false                                | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "mobile-lg"                         | true                                 | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "tablet"                            | true                                 | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "tablet-lg"                         | false                                | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "desktop"                           | true                                 | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "desktop-lg"                        | false                                | boolean  |                                                                                                                                               |
-| Utility breakpoints      | "widescreen"                        | false                                | boolean  |                                                                                                                                               |
+| Utility breakpoints      | "card"                              | false                                | boolean  | Starts at `160px`. |
+| Utility breakpoints      | "card-lg"                           | false                                | boolean  | Starts at `240px`. |
+| Utility breakpoints      | "mobile"                            | false                                | boolean  | Starts at `320px`. |
+| Utility breakpoints      | "mobile-lg"                         | true                                 | boolean  | Starts at `480px`. |
+| Utility breakpoints      | "tablet"                            | true                                 | boolean  | Starts at `640px`. |
+| Utility breakpoints      | "tablet-lg"                         | false                                | boolean  | Starts at `880px`. |
+| Utility breakpoints      | "desktop"                           | true                                 | boolean  | Starts at `1024px`. |
+| Utility breakpoints      | "desktop-lg"                        | false                                | boolean  | Starts at `1200px`. |
+| Utility breakpoints      | "widescreen"                        | false                                | boolean  | Starts at `1400px`. |
 | Custom breakpoints       | `$theme-utility-breakpoints-custom` |                                      | map      | Set additional custom mobile-first breakpoints to be output for the utilities. Values must be passed in with `px` values inside a Sass map.   |
 | Global colour palettes   | `$global-color-palettes`            |                                      | palettes | Any palettes added to this list will output in the following utilities: `background-color`, `border-color`, `color`, `text-decoration-color`. |
 | Utility settings         | `$[utility-module]-settings`        |                                      | map      | Control the output of a \[utility-module\] and its responsive and state variants.                                                             |
@@ -117,6 +117,30 @@ You can further customise utility output with the design system settings. Add se
 | Utility palettes         | `$[utility-module]-palettes`        | "palette-\[utility-module\]-default" | palettes | Utilities output with the values set in the palettes list.                                                                                    |
 | Utility manual values    | `$[utility-module]-manual-values`   |                                      | map      | Utilities output with the tokens and values set in the manual values map.                                                                     |
 | Utility manual values    | \[token name\]                      | \[token value\]                      | map      | Add a map of manual tokens and values in the form `name: value`.                                                                              |
+
+### Configure utility output
+
+Use the settings map for each family to choose which classes the compiler generates. The [Display guide](utilities/display.md) and other family guides list their own defaults.
+
+| Option | How to use it |
+|---|---|
+| `output` | Set to `false` to omit a utility family and its variants from the output. |
+| `responsive` | Enable it for a family to generate classes for the configured mobile-first breakpoints. |
+| `active`, `focus`, `hover`, `visited` | Enable only the state variants needed for the design. Check the browser’s restrictions on which properties can change in a visited-link style. |
+| `$<family>-manual-values` | Add a map from class suffix to CSS value. |
+| `$<family>-palettes` | List the predefined groups of values to include for that family. Keep the default palette in the list when the project still needs its default tokens. |
+
+The following Sass configuration enables responsive display classes, adds an inset token and retains the default inset palette.
+
+```scss
+@use "service-design-system-core" with (
+  $display-settings: (responsive: true),
+  $top-manual-values: ("notice": 3rem),
+  $top-palettes: ("palette-top-default"),
+);
+```
+
+With the documented default breakpoints, the compiler emits a rule for `tablet:display-block` that applies from `640px` upwards. The example inset value produces `.top-notice { top: 3rem; }`. Use the actual package name from the host project and check the compiled selectors and values. In HTML, write a variant class as `tablet:display-block`. Escape the colon as `.tablet\:display-block` when targeting it in CSS.
 
 ### Modules
 
