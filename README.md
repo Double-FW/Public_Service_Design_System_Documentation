@@ -5,6 +5,7 @@ Design guidance and accessibility checks for public-service websites and applica
 ## Find a guide
 
 - [Design principles](guidance/principles/design-principles.md) and [using a design system](guidance/principles/using-a-design-system.md)
+- [Integrated accessibility testing](guidance/principles/integrated-accessibility.md)
 - [Components](guidance/components/overview.md)
 - [Patterns](guidance/patterns/intro.md) with guides for [creating a profile](guidance/patterns/create-a-user-profile.md), [completing a complex form](guidance/patterns/complete-a-complex-form.md) and [selecting a language](guidance/patterns/select-a-language.md)
 - [Utilities](guidance/utilities.md)
