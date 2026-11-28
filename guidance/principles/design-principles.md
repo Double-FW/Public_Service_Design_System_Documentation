@@ -30,6 +30,18 @@ The following are practical actions you can take:
 - **Share your findings.** Document and share your research findings with team members, managers, and the public whenever practical.
 - **Test regularly.** As the product is being built, regularly test it with potential or current users to ensure it meets people’s needs.
 
+### Accessibility thinking
+
+Start with the task the person needs to complete. When someone cannot complete it, describe what the service did that blocked them. Include disabled people in research and look at where needs combine, such as reading enlarged text on a small screen or using speech input with an intermittent connection. Turn each finding into a design decision and an outcome you can check. [Strategies in accessibility testing](strategies-in-accessibility-testing.md#start-with-the-service-and-its-users)
+
+| What we observed | Barrier in the service | What to change and check |
+|---|---|---|
+| A participant missed an error shown in red. | The form used colour alone to identify the error. | Name the affected field, explain what to correct and associate the message with the field. Retest whether the person can find the error and continue. |
+
+#### Handling unresolved barriers
+
+Record which task is affected, who encounters the barrier, whether a usable alternative exists, who owns the fix and when it will be retested. Escalate barriers that block an essential task to the release owner. Record the release decision separately from the accessibility evidence. [Integrated accessibility](integrated-accessibility.md#record-evidence-and-hand-off-findings)
+
 ## Earn trust
 
 **Trust has to be earned every time.** public service websites and digital services can’t assume it. Trust is about understanding and meeting or exceeding expectations, a process that can be established quickly and maintained over continued interactions but is easily damaged. Be reliable, consistent, and honest. Reduce the impact of failure with solid design and engineering. Be a good steward of your audience’s data, resources, and time.
