@@ -4,11 +4,11 @@ Design guidance and accessibility checks for public-service websites and applica
 
 ## Find a guide
 
-- [Design principles](guidance/principles/design-principles/README.md) and [using a design system](guidance/principles/using-a-design-system/README.md)
-- [Components](guidance/components/overview/README.md)
-- [Patterns](guidance/patterns/intro/README.md) with guides for [creating a profile](guidance/patterns/create-a-user-profile/README.md), [completing a complex form](guidance/patterns/complete-a-complex-form/README.md) and [selecting a language](guidance/patterns/select-a-language/README.md)
-- [Utilities](guidance/utilities/README.md)
-- [Templates](guidance/templates/form-templates/README.md) and the [404 page](guidance/templates/404-page/README.md)
+- [Design principles](guidance/principles/design-principles.md) and [using a design system](guidance/principles/using-a-design-system.md)
+- [Components](guidance/components/overview.md)
+- [Patterns](guidance/patterns/intro.md) with guides for [creating a profile](guidance/patterns/create-a-user-profile.md), [completing a complex form](guidance/patterns/complete-a-complex-form.md) and [selecting a language](guidance/patterns/select-a-language.md)
+- [Utilities](guidance/utilities.md)
+- [Templates](guidance/templates/form-templates.md) and the [404 page](guidance/templates/404-page.md)
 
 ## Use with a design or implementation agent
 

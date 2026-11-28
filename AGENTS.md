@@ -2,7 +2,7 @@
 
 ## Scope and retrieval
 
-Use guidance/**/*.md as the document set. Treat each path as a stable document ID. Keep the H1 with every section retrieved from the same document. Use component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
+Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Treat the current paths as document IDs. Keep the H1 with every section retrieved from the same document. Use component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
 
 1. Classify the task by user goal, surface, variant and required behaviour. Retrieve the most specific guide, then follow relevant in-set links for dependencies.
 2. Record the relevant guide paths and sections, test conditions, applicability and WCAG criteria where stated. Keep test procedures together with expected results. Keep complete fenced code blocks with their variant heading and any stated dependencies.
