@@ -1,585 +1,208 @@
 # Layout grid
 
-Use our flexible grid system to structure website content. The grid is mobile-first, powered by flexbox, and based on a 12-column system.
+Use the 12-column layout grid to align sections of a public service page. The grid utilities use flexbox. Start with a single column and introduce more columns where each section has enough room for its content and controls.
+
+- [Plan the source order and page structure](#how-it-works).
+- [Choose column widths and breakpoints](#responsive-classes).
+- [Apply offsets and gutters](#offsetting-columns).
+- [Check the resulting layout](#accessibility-tests).
 
 ## How it works
 
-The grid system uses a series of containers, rows, and columns to lay out and align content. The following row and corresponding code are an example of and in-depth look at how the grid comes together.
+Put the content in the order users need to read or act on it. Keep instructions before the controls they explain. A change of breakpoint can change how many columns are visible in a row while preserving that sequence. Use headings and landmarks to convey structure. Grid classes apply layout and carry no semantic meaning. See [WCAG 2.2 Meaningful Sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html).
 
-``` html
-<div class="docs-grid-example">
+### Containers, rows and columns
 
-<div class="grid-container">
-  <div class="grid-row">
-    <div class="tablet:grid-col">tablet:grid-col</div>
-    <div class="tablet:grid-col">tablet:grid-col</div>
-    <div class="tablet:grid-col">tablet:grid-col</div>
-  </div>
-</div>
+| Class | Effect | When to use it |
+|---|---|---|
+| `.grid-container` | Centres content, adds site padding and caps its width at the configured container token. | Align a page section with the rest of the service. |
+| `.grid-container-<breakpoint>` | Uses a named maximum width, such as `.grid-container-tablet-lg`. | Give one section a different measure. The suffix sets a width limit, so it is independent of any breakpoint prefix. |
+| `.grid-row` | Creates a wrapping flex row. | Group the direct children that form the columns. |
+| `.grid-col-1` through `.grid-col-12` | Set a nominal width of 1 to 12 twelfths of the row. | Use a deliberate proportion, such as `.grid-col-8` for primary content and `.grid-col-4` for a companion panel. |
 
-</div>
-```
-
-### Code examples
-
-``` html
-<div class="grid-container">
-  <div class="grid-row">
-    <div class="tablet:grid-col">tablet:grid-col</div>
-    <div class="tablet:grid-col">tablet:grid-col</div>
-    <div class="tablet:grid-col">tablet:grid-col</div>
-  </div>
-</div>
-```
-
-This example code creates three equal-width columns on tablet, desktop, and widescreen devices by using our predefined grid classes. Those columns are centred in the page with the parent `grid-container` container.
-
-The following sections break the layout grid down and describe how it works.
-
-### Containers, rows, and columns
-
-- **Containers:** `grid-container` centres the container and gives it a maximum width of `desktop` (1024px). If you would like the grid to span the full width of the page, do not use `grid-container`.
-  - `grid-container` can also accept any breakpoint width, like `tablet-lg` or `widescreen`. Set the default max width with `$theme-grid-container-max-width` in your the design system settings configuration using unit tokens.
-  - By default, `grid-container` has a `padding-x` of 2 units at narrow widths, and a padding-x of 4 units at `desktop` and wider. Control these values by customising `$theme-site-margins-mobile-width`, `$theme-site-margins-width` and `$theme-site-margins-breakpoint` in your the design system settings configuration using unit tokens.
-- **Rows:** Columns must have a `grid-row` as a parent.
-- **Columns:** `grid-col-[1-12]` indicates the number of columns the item spans out of a possible 12 per row. So, if you want three equal-width columns across, use `grid-col-4` for each item.
-
-### Additional functionality
-
-- **Equal-width columns:** With flexbox, grid columns without a specified width will display as equal-width columns. For example, four instances of `grid-col` will display as one-quarter-width columns across all sizes. Refer to the [auto-layout columns](#auto-layout-columns) section for more examples.
-- **Gutters:** Rows and columns don’t have any gutters by default, but gutters can be added by including `grid-gap-sm`, `grid-gap`, or `grid-gap-lg` at the row level. Refer to [gutters](#gutters) for more info.
-- **Media queries:** Grid breakpoints are based on minimum-width media queries, meaning they apply to that specific width and all greater widths (e.g., `tablet:col-4` applies to tablet, desktop, and widescreen devices but not at `mobile-lg` or any width below the tablet breakpoint). Refer to [responsive variants](#responsive-variants) for a full list.
-- **Sass mixins:** You can use predefined grid classes (like `grid-col-4`) for presentational markup or [Sass utility mixins](#utility-mixins) for more semantic markup.
-
-## Auto layout columns
-
-### Variable-width content
-
-`.grid-col-auto` items fit the natural width of their content.
-
-`.grid-col` and `.grid-col-fill` items flex to fill the available space as illustrated in the following example row and code.
-
-``` html
-<div class="docs-grid-example">
-
-<div class="grid-container">
-  <div class="grid-row">
-    <div class="grid-col-auto">.grid-col-auto</div>
-    <div class="grid-col">.grid-col</div>
-    <div class="grid-col-fill">.grid-col-fill</div>
-    <div class="grid-col-auto">.grid-col-auto</div>
-  </div>
-</div>
-
-</div>
-```
-
-### Code examples
-
-``` html
-<div class="grid-container">
-  <div class="grid-row">
-    <div class="grid-col-auto">.grid-col-auto</div>
-    <div class="grid-col">.grid-col</div>
-    <div class="grid-col-fill">.grid-col-fill</div>
-    <div class="grid-col-auto">.grid-col-auto</div>
-  </div>
-</div>
-```
+The documented default container cap is the `desktop` token, equivalent to 1024 px on the default scale. A full-width section can use a row without a capped container. Provide its own inline padding so content and focus indicators have room at the page edges.
 
 ## Responsive classes
 
-### Same at all breakpoints
+Apply an unprefixed class for the smallest layout. Use a prefix like `tablet:` to apply a different class from the named breakpoint upwards. In the documented default configuration, `tablet:` starts at 640 CSS pixels. A column with just `tablet:grid-col-4` is full width below that breakpoint. If it also has `grid-col-6`, it takes half the row below the breakpoint and a third from the breakpoint upwards.
 
-For columns that should maintain the same proportion at any viewport width, use the `.grid-col` and `.grid-col-*` classes. Specify a numbered class when you need a column of a specific width; otherwise, use `.grid-col`.
+Check that the host build generates the prefix you chose. Test near the breakpoint with real content, enlarged text and translated labels. Where the columns become cramped, keep them stacked longer or choose a wider span. See [responsive variants](#responsive-variants).
 
-`.grid-col-[1-12]` sets a fixed width of \[n\] grid columns in a 12-column grid.
+### Reference implementation for a review page
 
-1
+The application details come first, with help second. Below 640 CSS pixels, the two sections stack. At wider widths, the details take eight grid units and help takes four. The CSS implements those class names within this example, so the example can be pasted into an HTML page without importing a stylesheet. The two links lead to headings on the same page.
 
-2
+```html
+<style>
+  .application-review {
+    box-sizing: border-box;
+    max-inline-size: 64rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+    overflow-wrap: anywhere;
+  }
 
-3
+  .application-review .grid-row {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 1rem;
+    margin-inline: -0.5rem;
+  }
 
-4
+  .application-review .grid-col-12 {
+    box-sizing: border-box;
+    flex: 0 0 auto;
+    inline-size: 100%;
+    min-inline-size: 0;
+    padding-inline: 0.5rem;
+  }
 
-5
+  .review-panel {
+    padding: 0.75rem;
+    border: 1px solid currentColor;
+  }
 
-6
+  .application-review a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
 
-7
+  @media (min-width: 640px) {
+    .application-review .tablet\:grid-col-8 {
+      inline-size: calc(100% * 8 / 12);
+    }
 
-8
+    .application-review .tablet\:grid-col-4 {
+      inline-size: calc(100% * 4 / 12);
+    }
+  }
+</style>
 
-9
+<main class="application-review">
+  <h1>Review your application</h1>
+  <div class="grid-row">
+    <section class="grid-col-12 tablet:grid-col-8" aria-labelledby="details-title">
+      <div class="review-panel">
+        <h2 id="details-title">Application details</h2>
+        <p>Check your contact details before sending the application.</p>
+        <p><a href="#contact-details">Review contact details</a></p>
+      </div>
+    </section>
+    <section class="grid-col-12 tablet:grid-col-4" aria-labelledby="help-title">
+      <div class="review-panel">
+        <h2 id="help-title">Application help</h2>
+        <p>You can get help if you are unsure what to provide.</p>
+        <p><a href="#help-options">Find help options</a></p>
+      </div>
+    </section>
+  </div>
 
-10
-
-11
-
-12
-
-``` html
-<div class="docs-grid-example">
-
-<div class="grid-row">
-  <div class="grid-col-1">.grid-col-1</div>
-  <div class="grid-col-2">.grid-col-2</div>
-  <div class="grid-col-3">.grid-col-3</div>
-  <div class="grid-col-4">.grid-col-4</div>
-  <div class="grid-col-2">.grid-col-2</div>
-</div>
-
-<div class="grid-row">
-  <div class="grid-col-8">.grid-col-8</div>
-  <div class="grid-col-2">.grid-col-2</div>
-  <div class="grid-col-2">.grid-col-2</div>
-</div>
-
-</div>
+  <h2 id="contact-details">Contact details</h2>
+  <p>Check the email address you want to use for updates.</p>
+  <h2 id="help-options">Help options</h2>
+  <p>Have your application reference ready when you ask for help.</p>
+</main>
 ```
 
-### Code examples
+## Auto layout columns
 
-``` html
-<div class="grid-row">
-  <div class="grid-col-1">.grid-col-1</div>
-  <div class="grid-col-2">.grid-col-2</div>
-  <div class="grid-col-3">.grid-col-3</div>
-  <div class="grid-col-4">.grid-col-4</div>
-  <div class="grid-col-2">.grid-col-2</div>
-</div>
+| Class | Effect | When to use it |
+|---|---|---|
+| `.grid-col-auto` | Sizes itself to its content where space is available and can shrink. | Reserve space for short supporting content, such as a status label. |
+| `.grid-col` or `.grid-col-fill` | Shares the space available to fill columns. | Let related items consume the available row width. Several fill columns can share it equally when their content fits. |
 
-<div class="grid-row">
-  <div class="grid-col-8">.grid-col-8</div>
-  <div class="grid-col-2">.grid-col-2</div>
-  <div class="grid-col-2">.grid-col-2</div>
-</div>
-```
+A long unbroken value can make a column overflow even when its nominal width is small. Let the item shrink when appropriate and wrap the text, rather than hiding a reference number or truncating an action. See [Flex](flex.md#size-and-align-the-items).
 
-### Stacked columns at narrow widths
+### Reference implementation for a status row
 
-Columns are full-width until the narrowest breakpoint specified in a `.grid-col` class. For instance, using a single set of `tablet:grid-col-*` classes, you can create a basic grid system that starts out stacked before displaying as columns at the tablet breakpoint (`tablet:`) as illustrated in the following rows and corresponding code.
+At wider widths, the label takes the space it needs and the explanation fills the rest. The minimum basis on the explanation lets it wrap onto its own line when space is tight. This example uses plain CSS to demonstrate the auto and fill pattern with a minimum suitable for its content. It also preserves the group’s reading order when it wraps.
 
-``` html
-<div class="docs-grid-example">
+```html
+<style>
+  .application-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 1rem;
+    overflow-wrap: anywhere;
+  }
 
-<div class="grid-row">
-  <div class="tablet:grid-col">.tablet:grid-col</div>
-  <div class="tablet:grid-col">.tablet:grid-col</div>
-  <div class="tablet:grid-col">.tablet:grid-col</div>
-</div>
+  .status-label {
+    flex: 0 1 auto;
+    min-inline-size: 0;
+  }
 
-<div class="grid-row">
-  <div class="tablet:grid-col-4">.tablet:grid-col-4</div>
-  <div class="tablet:grid-col-8">.tablet:grid-col-8</div>
-</div>
+  .status-explanation {
+    flex: 1 1 18rem;
+    min-inline-size: 0;
+    margin: 0;
+  }
+</style>
 
-</div>
-```
-
-### Code examples
-
-``` html
-<div class="grid-row">
-  <div class="tablet:grid-col">.tablet:grid-col</div>
-  <div class="tablet:grid-col">.tablet:grid-col</div>
-  <div class="tablet:grid-col">.tablet:grid-col</div>
-</div>
-
-<div class="grid-row">
-  <div class="tablet:grid-col-4">.tablet:grid-col-4</div>
-  <div class="tablet:grid-col-8">.tablet:grid-col-8</div>
-</div>
-```
-
-### Mix and match
-
-Don’t want your columns to simply stack in some breakpoints? Use a combination of different classes for each breakpoint as needed. See the following example rows and corresponding code for a better idea of how it all works.
-
-``` html
-<div class="docs-grid-example">
-
-<!-- Stack the columns on mobile by making one full-width and the other half-width -->
-<div class="grid-row">
-  <div class="tablet:grid-col-8">.tablet:grid-col-8</div>
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-</div>
-
-<!-- Columns start at 50% wide on mobile and bump up to 33.3% wide on desktop -->
-<div class="grid-row">
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-</div>
-
-<!-- Columns are always 50% wide, on mobile and desktop -->
-<div class="grid-row">
-  <div class="grid-col-6">.grid-col-6</div>
-  <div class="grid-col-6">.grid-col-6</div>
-</div>
-
-</div>
-```
-
-### Code examples
-
-``` html
-<!-- Stack the columns on mobile by making one full-width and the other half-width -->
-<div class="grid-row">
-  <div class="tablet:grid-col-8">.tablet:grid-col-8</div>
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-</div>
-
-<!-- Columns start at 50% wide on mobile and bump up to 33.3% wide on desktop -->
-<div class="grid-row">
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-  <div class="grid-col-6 tablet:grid-col-4">.grid-col-6 .tablet:grid-col-4</div>
-</div>
-
-<!-- Columns are always 50% wide, on mobile and desktop -->
-<div class="grid-row">
-  <div class="grid-col-6">.grid-col-6</div>
-  <div class="grid-col-6">.grid-col-6</div>
-</div>
+<section aria-labelledby="application-status-title">
+  <h2 id="application-status-title">Application status</h2>
+  <div class="application-status">
+    <strong class="status-label">Awaiting documents</strong>
+    <p class="status-explanation">
+      You can add your supporting documents after you receive your reference.
+    </p>
+  </div>
+</section>
 ```
 
 ## Offsetting columns
 
-`.grid-offset-[1-12]` offsets an item by the specified number of grid columns as shown in the following example.
+Use `.grid-offset-1` through `.grid-offset-12` to add a left margin of 1 to 12 twelfths of the row in the base implementation. For example, `tablet:grid-col-8 tablet:grid-offset-4` leaves four grid units before an eight-unit column from the tablet breakpoint in a left-to-right layout. Applying the offset only at the breakpoint leaves the full width available to a stacked column on narrow layouts. Use `.grid-offset-none`, or its responsive equivalent, to reset the margin.
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-``` html
-<div class="docs-grid-example">
-
-<div class="grid-row">
-  <div class="grid-col-8 grid-offset-4">.grid-col-8.grid-offset-4</div>
-</div>
-
-</div>
-```
-
-### Code examples
-
-``` html
-<div class="grid-row">
-  <div class="grid-col-8 grid-offset-4">.grid-col-8.grid-offset-4</div>
-</div>
-```
+Check whether a physical left offset makes sense in right-to-left layouts. If the intent is to leave space at the start of the line, use a logical inline-start margin or a verified direction-aware implementation. Use offsets for alignment and keep the content in its logical sequence.
 
 ## Column wrapping
 
-Items wrap when the sum of the grid columns is more than 12 as shown in the following example.
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-``` html
-<div class="docs-grid-example">
-
-<div class="grid-row">
-  <div class="grid-col-8">.grid-col-8</div>
-  <div class="grid-col-3">.grid-col-3</div>
-  <div class="grid-col-5">.grid-col-5</div>
-</div>
-
-</div>
-```
-
-### Code examples
-
-``` html
-<div class="grid-row">
-  <div class="grid-col-8">.grid-col-8</div>
-  <div class="grid-col-3">.grid-col-3</div>
-  <div class="grid-col-5">.grid-col-5</div>
-</div>
-```
+A numbered column normally moves onto a new line when its span plus any offset and preceding columns exceed the available 12 units. For example, an eight-unit column followed by a six-unit column cannot share the same line at their nominal widths. When starting a new line is intentional, use a separate row or an explicit full-width column so the grouping is predictable.
 
 ## Gutters
 
-### Default gutter
+Use gutters to separate columns without changing their intended proportions. In the reference grid implementation the gutter adds inline padding to the columns and compensating negative margins to the row. Keep enough padding on the parent for those margins. Check for horizontal overflow and clipped focus indicators when nesting rows or increasing gutters. For separation between wrapped rows, set block-axis spacing separately.
 
-Add `grid-gap` to a grid row to add a gap (or gutter) between each column in the row. The default gap width is 2 units and 4 units at `desktop` and higher. Customise the width of the gap by adjusting the value of `$theme-column-gap` in project settings as shown in the following example.
+| Class | Effect |
+|---|---|
+| `.grid-gap` | Uses the configured responsive gutter. The documented defaults are 2 spacing units below `desktop` and 4 from `desktop` upwards. |
+| `.grid-gap-sm`, `.grid-gap-md`, `.grid-gap-lg` | Use the configured small, medium or large gutter. |
+| `.grid-gap-0` | Removes the gutter. |
+| `.grid-gap-2px`, `.grid-gap-05`, `.grid-gap-1` through `.grid-gap-6` | Use the named spacing token as the gutter. |
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-``` html
-<div class="docs-grid-example margin-top-2">
-
-<div class="grid-row grid-gap">
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-</div>
-
-</div>
-```
-
-### Code examples
-
-``` html
-<div class="grid-row grid-gap">
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-</div>
-```
-
-### Large gutter
-
-`grid-gap-lg` adds a larger gap (or gutter) between each column in a row than \`grid-gap\`. The default large-gap width is 32px (4 spacing units). Customise the width of the large gap by adjusting the value of `$theme-column-gap-lg` in project settings. There is also a `.grid-gap-sm` (2px) set with `$theme-column-gap-sm`. Also, you can add the following system values with `grid-gap`:
-
-- `grid-gap-2px`
-- `grid-gap-05`
-- `grid-gap-1`
-- `grid-gap-2`
-- `grid-gap-3`
-- `grid-gap-4`
-- `grid-gap-5`
-- `grid-gap-6`
-
-The following example row and code illustrate large gutters.
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-``` html
-<div class="docs-grid-example">
-
-<div class="grid-row grid-gap-lg">
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-</div>
-
-</div>
-```
-
-### Code examples
-
-``` html
-<div class="grid-row grid-gap-lg">
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-  <div class="grid-col-4">
-    <div>.grid-col-4</div>
-  </div>
-</div>
-```
+Check the compiled gutter sizes before comparing variants. The large named gutter is configurable independently of the desktop value of `.grid-gap`.
 
 ## Theme settings
 
-You can redefine column gap token sizes, set the grid container max width, and update site margin by defining the relevant theme setting in your the design system settings configuration.
-
-Find a full list of the available grid settings on the settings page.
+| Setting | Purpose |
+|---|---|
+| `$theme-grid-container-max-width` | Sets the default container cap. |
+| `$theme-site-margins-mobile-width`, `$theme-site-margins-width`, `$theme-site-margins-breakpoint` | Set the inline container padding at narrow and wide widths and the point at which it changes. The documented defaults are 2 spacing units, 4 spacing units and `desktop`. |
+| `$theme-column-gap-mobile`, `$theme-column-gap-desktop` | Set the narrow and wide values of the responsive `.grid-gap`. |
+| `$theme-column-gap-sm`, `$theme-column-gap-md`, `$theme-column-gap-lg` | Set the three named gutter values. The reference implementation defaults to 2 px, 2 spacing units and 3 spacing units respectively. |
 
 ## Utility mixins
 
-Utilities may be used in component Sass with **utility mixins**. Highlighted tokens are the design system design tokens that serve as the foundation for all design system styles. Each token is also a documentation link. Consult the Design tokens section for more information on tokens and how to use them in the design system.
-
-<table>
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th scope="col">Utility</th>
-<th scope="col">Mixin</th>
-<th scope="col">Accepted values</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td data-title="Utility">.grid-container<br />
-.grid-container-<code>container size</code></td>
-<td data-title="Example">@include grid-container;<br />
-@include grid-container("tablet");</td>
-<td data-title="Accepted values">card, card-lg, mobile, mobile-lg, tablet, tablet-lg, desktop, desktop-lg, or widescreen</td>
-</tr>
-<tr class="even">
-<td scope="row" data-title="Utility">.grid-row</td>
-<td data-title="Example">@include grid-row;</td>
-<td data-title="Accepted values">-</td>
-</tr>
-<tr class="odd">
-<td scope="row" data-title="Utility">.grid-col<br />
-.grid-col-<code>column count</code></td>
-<td data-title="Example">@include grid-col;<br />
-@include grid-col(6);<br />
-@include grid-col("auto");</td>
-<td data-title="Accepted values">auto, fill, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12</td>
-</tr>
-<tr class="even">
-<td scope="row" data-title="Utility">.grid-gap<br />
-.grid-gap-<code>gap size</code></td>
-<td data-title="Example">@include grid-gap;<br />
-@include grid-gap("lg");</td>
-<td data-title="Accepted values">sm, md, lg, 0, 2px, 05, 1, 2, 3, 4, 5, 6</td>
-</tr>
-<tr class="odd">
-<td scope="row" data-title="Utility">.grid-offset-<code>column count</code></td>
-<td data-title="Example">@include grid-offset(4);</td>
-<td data-title="Accepted values">none, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12</td>
-</tr>
-</tbody>
-</table>
-
-### Using utility mixins
-
-- Use single-quoted strings in utility mixins. Do not quote numbers or px values, with the exception of half (`05`) values like `'05'`, `'105'`, and `'205'` which should be treated as strings.
-- String tokens for half values (`05`) and negative values (like `neg-1`)may also be written with their unquoted number token equivalent: `0.5`, `1.5`, `2.5`, `2.5`, `-1`, `-1.5`, etc
-- If multiple utilities share the same prefix (ex: `.text-` or `.flex-`) or a single utility accepts multiple kinds of values (ex: `.border` accepts both border weight and border colour), their shared mixin can accept multiple comma-separated values: `u-text('primary-darkest', 'no-underline', 'bold')` or `u-border-top(2px, 'accent-warm')`.
-- Output any utility mixin as `!important` by appending `!important` to the mixin’s argument list: `u-bg('red-warm-50v', !important)`.
+| Class family | Example Sass call | Accepted values |
+|---|---|---|
+| `.grid-container`, `.grid-container-<breakpoint>` | `@include grid-container;` or `@include grid-container('tablet');` | `card`, `card-lg`, `mobile`, `mobile-lg`, `tablet`, `tablet-lg`, `desktop`, `desktop-lg`, `widescreen` |
+| `.grid-row` | `@include grid-row;` | No argument |
+| `.grid-col`, `.grid-col-<width>` | `@include grid-col;` or `@include grid-col(6);` | `auto`, `fill`, `1`–`12` |
+| `.grid-gap`, `.grid-gap-<size>` | `@include grid-gap;` or `@include grid-gap('lg');` | `sm`, `md`, `lg`, `0`, `2px`, `05`, `1`–`6` |
+| `.grid-offset-<width>` | `@include grid-offset(4);` | `none`, `1`–`12` |
 
 ## Advanced settings
 
 ### Responsive variants
 
-Add a responsive breakpoint prefix separated with a `:` to target a utility at a responsive breakpoint and higher, following a mobile-first methodology.
-
-#### Example
-
-.tablet:padding-y-2
-
-#### Output
-
-    @media screen and (min-width: 640px) {
-      .tablet\:padding-y-2 {
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      }
-    }
-
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
-
-| Breakpoint name | Width  | Default |
-|-----------------|--------|---------|
-| card            | 160px  | false   |
-| card-lg         | 240px  | false   |
-| mobile          | 320px  | false   |
-| mobile-lg       | 480px  | true    |
-| tablet          | 640px  | true    |
-| tablet-lg       | 880px  | false   |
-| desktop         | 1024px | true    |
-| desktop-lg      | 1200px | false   |
-| widescreen      | 1400px | false   |
+See [shared utility configuration](../utilities.md#configure-utility-output) for the breakpoint settings and how to write prefixed selectors. Confirm which grid variants the host emits before depending on a prefixed class.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. Test full and narrow width layouts at every breakpoint. Reading and focus order are logical and displayed content reflows without clipping.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+| Check | Procedure | Expected result |
+|---|---|---|
+| Breakpoints and reflow | Check the review page just below and at 640 CSS pixels, then at 320 CSS pixels or equivalent zoom for horizontally written content. Repeat with longer translated labels. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | The sections stack below the breakpoint and appear side by side from it upwards. Text and controls remain available without horizontal page scrolling. |
+| Reading and focus order | Read the stacked and side-by-side layouts with a screen reader. Tab forward and backwards through the review links. [WCAG 2.2 Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) | Application details and their link precede application help and its link. Each link reaches its heading and focus stays visible. |
+| Sizing to content | Narrow the status row, enlarge text and replace the explanation with a longer one. | The explanation takes the remaining space where it fits and wraps below the label when needed. Text stays readable. |
+| Gutters and offsets | In the host layout, test its largest gutter and any nested rows, then inspect any offset at narrow widths. Repeat in right-to-left content where supported. | Columns remain within the page. Gutters preserve separation and focus visibility, and offsets leave space at the intended edge. |
