@@ -1,1585 +1,201 @@
 # Margin and padding
 
-Change the spacing around an item and inside an item.
+Use spacing to show which content and controls belong together. Margin creates space outside a box. Padding creates space between its contents and border. A container’s gap creates space between its children.
 
-## CSS properties
+- [Choose spacing that supports the task](#choose-spacing-that-supports-the-task).
+- [Run the form and action examples](#examples-and-usage).
+- [Look up classes and values](#utility-reference).
+- [Verify the result](#accessibility-tests).
 
-margin padding
+## Choose spacing that supports the task
+
+Place a label, hint, field and error close enough to read as a group. Leave more space between separate questions than within each question. Decide which element owns that spacing so the boundary does not change accidentally when two components meet.
+
+| Need | Use | Check |
+|---|---|---|
+| Separate neighbouring blocks, such as two questions. | A margin on one edge, or a gap on a parent that lays out the blocks. | The gap remains predictable when headings, errors or other optional content appear. |
+| Inset text inside a panel. | Padding on the panel. | At narrow widths and zoom, the text retains enough room to wrap and the panel fits its container. |
+| Enlarge the clickable area of a control. | Padding or a minimum dimension on the interactive element itself. | Measure the actual pointer target. A margin outside a control does not enlarge it. |
+| Keep related actions separate when they wrap. | A gap on a wrapping flex container. | The controls retain a consistent separation on each line. |
+| Centre a box with a maximum width. | Automatic inline margins when the box has spare available width. | The box still fits when its text or its containing area changes. |
+
+Adjoining vertical margins in normal block flow can collapse, so two margins do not necessarily add together. Use a gap on a [flex](flex.md) container for explicit sibling spacing, or use a single margin rule for the boundary. Do not use a spacing rule to force a different reading sequence. See [CSS collapsing margins](https://www.w3.org/TR/CSS22/box.html#collapsing-margins).
+
+The utility suffixes `left` and `right` refer to physical edges. Use logical properties such as `margin-inline-start`, `padding-inline` and `margin-block-end` when spacing should follow the writing direction. Verify placement with right-to-left content where the service supports it. See [CSS logical margins and padding](https://www.w3.org/TR/css-logical-1/#box).
+
+Use a negative margin only for a deliberate layout effect, such as compensating for column padding in a known gutter pattern. Check for overlap, clipped focus and content extending beyond the viewport. Padding takes non-negative values. See [Layout grid gutters](layout-grid.md#gutters).
 
 ## Examples and usage
 
-Utilities, values, and variants may be activated and deactivated in [advanced settings](#advanced-settings).
+### Reference implementation for grouped form fields
+
+Padding insets the fields from the border. A larger margin separates the two questions. The spacing within each question keeps the label, hint and control together. Paste the example into an HTML page, enlarge the text and narrow the viewport. Each field remains available and its label still identifies it.
+
+```html
+<style>
+  .contact-panel {
+    box-sizing: border-box;
+    max-inline-size: 36rem;
+    padding: 1rem;
+    border: 1px solid currentColor;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-panel .contact-field + .contact-field {
+    margin-block-start: 1.5rem;
+  }
+
+  .contact-field label {
+    display: block;
+    font-weight: 700;
+    margin-block-end: 0.25rem;
+  }
+
+  .contact-field p {
+    margin-block: 0 0.5rem;
+  }
+
+  .contact-field input {
+    box-sizing: border-box;
+    inline-size: 100%;
+    padding: 0.5em;
+    font: inherit;
+  }
+
+  .contact-field input:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+</style>
+
+<section class="contact-panel" aria-labelledby="contact-title">
+  <h2 id="contact-title">Contact details</h2>
+  <div class="contact-field">
+    <label for="contact-email">Email address</label>
+    <p id="email-hint">We will send updates about your application here.</p>
+    <input id="contact-email" name="email" type="email"
+           autocomplete="email" aria-describedby="email-hint">
+  </div>
+  <div class="contact-field">
+    <label for="contact-telephone">Telephone number (optional)</label>
+    <p id="telephone-hint">We will call only if we need to check a detail.</p>
+    <input id="contact-telephone" name="telephone" type="tel"
+           autocomplete="tel" aria-describedby="telephone-hint">
+  </div>
+</section>
+```
+
+### Reference implementation for wrapping actions
+
+The links have padding on their interactive boxes. The flex gap keeps the boxes apart even when they wrap. Both links go to headings in the example. At narrow widths or with longer labels, check that each link remains easy to select and its focus indicator is visible.
+
+```html
+<style>
+  .saved-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .saved-actions a {
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-block-size: 2.75rem;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    padding-block: 0.5em;
+    padding-inline: 0.75em;
+    border: 1px solid currentColor;
+    overflow-wrap: anywhere;
+  }
+
+  .saved-actions a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+</style>
+
+<section aria-labelledby="saved-title">
+  <h2 id="saved-title">Your application is saved</h2>
+  <div class="saved-actions">
+    <a href="#continue-title">Continue your application</a>
+    <a href="#support-title">Get help with your reference</a>
+  </div>
+</section>
+
+<h2 id="continue-title">Continue your application</h2>
+<p>Have your documents ready before you continue.</p>
+<h2 id="support-title">Help with your reference</h2>
+<p>You can find your reference in your confirmation message.</p>
+```
+
+## Utility reference
+
+Combine the family, optional side modifier and token. For example, `.margin-bottom-2` sets the physical bottom margin, and `.padding-x-2` sets physical left and right padding.
+
+| Sides | Example margin class | Example padding class |
+|---|---|---|
+| All sides | `.margin-2` | `.padding-2` |
+| Top | `.margin-top-2` | `.padding-top-2` |
+| Right | `.margin-right-2` | `.padding-right-2` |
+| Bottom | `.margin-bottom-2` | `.padding-bottom-2` |
+| Left | `.margin-left-2` | `.padding-left-2` |
+| Left and right | `.margin-x-2` | `.padding-x-2` |
+| Top and bottom | `.margin-y-2` | `.padding-y-2` |
+
+| Token | Reference size | Token | Reference size |
+|---|---:|---|---:|
+| `0` | 0 | `1px` | 1 px |
+| `2px` | 2 px | `05` | 4 px |
+| `1` | 8 px | `105` | 12 px |
+| `2` | 16 px | `205` | 20 px |
+| `3` | 24 px | `4` | 32 px |
+| `5` | 40 px | `6` | 48 px |
+| `7` | 56 px | `8` | 64 px |
+| `9` | 72 px | `10` | 80 px |
+| `15` | 120 px | | |
+
+The reference sizes express the default scale in pixels. Check the compiled value and unit in your theme.
 
 ### Margin
 
-CSS property: margin
+A `neg-` prefix on a non-zero length sets the corresponding negative value. For example, `.margin-left-neg-05` sets a 4 px negative left margin on the reference scale. The reference margin palettes provide negative lengths for all sides and for the side and axis modifiers. Their horizontal and vertical palettes also include `auto`. Use `.margin-x-auto` to centre a box horizontally where the layout gives it extra inline space. In a flex layout, an automatic margin can absorb available space on its side. The effect depends on the layout.
 
-- [responsive](#responsive-variants)
-- active
-- hover
-- focus
-- visited
-
-#### Margin on all sides
-
-.margin-0
-
-0
-
-.margin-1px
-
-1px
-
-.margin-2px
-
-2px
-
-.margin-05
-
-4px
-
-.margin-1
-
-8px
-
-.margin-105
-
-12px
-
-.margin-2
-
-16px
-
-.margin-205
-
-20px
-
-.margin-3
-
-24px
-
-.margin-4
-
-32px
-
-.margin-5
-
-40px
-
-.margin-6
-
-48px
-
-.margin-7
-
-56px
-
-.margin-8
-
-64px
-
-.margin-9
-
-72px
-
-.margin-10
-
-80px
-
-.margin-15
-
-120px
-
-#### Margin bottom
-
-.margin-bottom-neg-15
-
--120px
-
-.margin-bottom-neg-10
-
--80px
-
-.margin-bottom-neg-9
-
--72px
-
-.margin-bottom-neg-8
-
--64px
-
-.margin-bottom-neg-7
-
--56px
-
-.margin-bottom-neg-6
-
--48px
-
-.margin-bottom-neg-5
-
--40px
-
-.margin-bottom-neg-4
-
--32px
-
-.margin-bottom-neg-3
-
--24px
-
-.margin-bottom-neg-205
-
--20px
-
-.margin-bottom-neg-2
-
--16px
-
-.margin-bottom-neg-105
-
--12px
-
-.margin-bottom-neg-1
-
--8px
-
-.margin-bottom-neg-05
-
--4px
-
-.margin-bottom-neg-2px
-
--2px
-
-.margin-bottom-neg-1px
-
--1px
-
-.margin-bottom-0
-
-0
-
-.margin-bottom-1px
-
-1px
-
-.margin-bottom-2px
-
-2px
-
-.margin-bottom-05
-
-4px
-
-.margin-bottom-1
-
-8px
-
-.margin-bottom-105
-
-12px
-
-.margin-bottom-2
-
-16px
-
-.margin-bottom-205
-
-20px
-
-.margin-bottom-3
-
-24px
-
-.margin-bottom-4
-
-32px
-
-.margin-bottom-5
-
-40px
-
-.margin-bottom-6
-
-48px
-
-.margin-bottom-7
-
-56px
-
-.margin-bottom-8
-
-64px
-
-.margin-bottom-9
-
-72px
-
-.margin-bottom-10
-
-80px
-
-.margin-bottom-15
-
-120px
-
-#### Margin top
-
-.margin-top-neg-15
-
--120px
-
-.margin-top-neg-10
-
--80px
-
-.margin-top-neg-9
-
--72px
-
-.margin-top-neg-8
-
--64px
-
-.margin-top-neg-7
-
--56px
-
-.margin-top-neg-6
-
--48px
-
-.margin-top-neg-5
-
--40px
-
-.margin-top-neg-4
-
--32px
-
-.margin-top-neg-3
-
--24px
-
-.margin-top-neg-205
-
--20px
-
-.margin-top-neg-2
-
--16px
-
-.margin-top-neg-105
-
--12px
-
-.margin-top-neg-1
-
--8px
-
-.margin-top-neg-05
-
--4px
-
-.margin-top-neg-2px
-
--2px
-
-.margin-top-neg-1px
-
--1px
-
-.margin-top-0
-
-0
-
-.margin-top-1px
-
-1px
-
-.margin-top-2px
-
-2px
-
-.margin-top-05
-
-4px
-
-.margin-top-1
-
-8px
-
-.margin-top-105
-
-12px
-
-.margin-top-2
-
-16px
-
-.margin-top-205
-
-20px
-
-.margin-top-3
-
-24px
-
-.margin-top-4
-
-32px
-
-.margin-top-5
-
-40px
-
-.margin-top-6
-
-48px
-
-.margin-top-7
-
-56px
-
-.margin-top-8
-
-64px
-
-.margin-top-9
-
-72px
-
-.margin-top-10
-
-80px
-
-.margin-top-15
-
-120px
-
-#### Margin left
-
-.margin-left-neg-15
-
--120px
-
-.margin-left-neg-10
-
--80px
-
-.margin-left-neg-9
-
--72px
-
-.margin-left-neg-8
-
--64px
-
-.margin-left-neg-7
-
--56px
-
-.margin-left-neg-6
-
--48px
-
-.margin-left-neg-5
-
--40px
-
-.margin-left-neg-4
-
--32px
-
-.margin-left-neg-3
-
--24px
-
-.margin-left-neg-205
-
--20px
-
-.margin-left-neg-2
-
--16px
-
-.margin-left-neg-105
-
--12px
-
-.margin-left-neg-1
-
--8px
-
-.margin-left-neg-05
-
--4px
-
-.margin-left-neg-2px
-
--2px
-
-.margin-left-neg-1px
-
--1px
-
-.margin-left-0
-
-0
-
-.margin-left-1px
-
-1px
-
-.margin-left-2px
-
-2px
-
-.margin-left-05
-
-4px
-
-.margin-left-1
-
-8px
-
-.margin-left-105
-
-12px
-
-.margin-left-2
-
-16px
-
-.margin-left-205
-
-20px
-
-.margin-left-3
-
-24px
-
-.margin-left-4
-
-32px
-
-.margin-left-5
-
-40px
-
-.margin-left-6
-
-48px
-
-.margin-left-7
-
-56px
-
-.margin-left-8
-
-64px
-
-.margin-left-9
-
-72px
-
-.margin-left-10
-
-80px
-
-.margin-left-15
-
-120px
-
-.margin-left-auto
-
-auto
-
-#### Margin right
-
-.margin-right-neg-15
-
--120px
-
-.margin-right-neg-10
-
--80px
-
-.margin-right-neg-9
-
--72px
-
-.margin-right-neg-8
-
--64px
-
-.margin-right-neg-7
-
--56px
-
-.margin-right-neg-6
-
--48px
-
-.margin-right-neg-5
-
--40px
-
-.margin-right-neg-4
-
--32px
-
-.margin-right-neg-3
-
--24px
-
-.margin-right-neg-205
-
--20px
-
-.margin-right-neg-2
-
--16px
-
-.margin-right-neg-105
-
--12px
-
-.margin-right-neg-1
-
--8px
-
-.margin-right-neg-05
-
--4px
-
-.margin-right-neg-2px
-
--2px
-
-.margin-right-neg-1px
-
--1px
-
-.margin-right-0
-
-0
-
-.margin-right-1px
-
-1px
-
-.margin-right-2px
-
-2px
-
-.margin-right-05
-
-4px
-
-.margin-right-1
-
-8px
-
-.margin-right-105
-
-12px
-
-.margin-right-2
-
-16px
-
-.margin-right-205
-
-20px
-
-.margin-right-3
-
-24px
-
-.margin-right-4
-
-32px
-
-.margin-right-5
-
-40px
-
-.margin-right-6
-
-48px
-
-.margin-right-7
-
-56px
-
-.margin-right-8
-
-64px
-
-.margin-right-9
-
-72px
-
-.margin-right-10
-
-80px
-
-.margin-right-15
-
-120px
-
-.margin-right-auto
-
-auto
-
-#### Margin left and right
-
-.margin-x-neg-15
-
--120px
-
-.margin-x-neg-10
-
--80px
-
-.margin-x-neg-9
-
--72px
-
-.margin-x-neg-8
-
--64px
-
-.margin-x-neg-7
-
--56px
-
-.margin-x-neg-6
-
--48px
-
-.margin-x-neg-5
-
--40px
-
-.margin-x-neg-4
-
--32px
-
-.margin-x-neg-3
-
--24px
-
-.margin-x-neg-205
-
--20px
-
-.margin-x-neg-2
-
--16px
-
-.margin-x-neg-105
-
--12px
-
-.margin-x-neg-1
-
--8px
-
-.margin-x-neg-05
-
--4px
-
-.margin-x-neg-2px
-
--2px
-
-.margin-x-neg-1px
-
--1px
-
-.margin-x-0
-
-0
-
-.margin-x-1px
-
-1px
-
-.margin-x-2px
-
-2px
-
-.margin-x-05
-
-4px
-
-.margin-x-1
-
-8px
-
-.margin-x-105
-
-12px
-
-.margin-x-2
-
-16px
-
-.margin-x-205
-
-20px
-
-.margin-x-3
-
-24px
-
-.margin-x-4
-
-32px
-
-.margin-x-5
-
-40px
-
-.margin-x-6
-
-48px
-
-.margin-x-7
-
-56px
-
-.margin-x-8
-
-64px
-
-.margin-x-9
-
-72px
-
-.margin-x-10
-
-80px
-
-.margin-x-15
-
-120px
-
-.margin-x-auto
-
-auto
-
-#### Margin bottom and top
-
-.margin-y-neg-15
-
--120px
-
-.margin-y-neg-10
-
--80px
-
-.margin-y-neg-9
-
--72px
-
-.margin-y-neg-8
-
--64px
-
-.margin-y-neg-7
-
--56px
-
-.margin-y-neg-6
-
--48px
-
-.margin-y-neg-5
-
--40px
-
-.margin-y-neg-4
-
--32px
-
-.margin-y-neg-3
-
--24px
-
-.margin-y-neg-205
-
--20px
-
-.margin-y-neg-2
-
--16px
-
-.margin-y-neg-105
-
--12px
-
-.margin-y-neg-1
-
--8px
-
-.margin-y-neg-05
-
--4px
-
-.margin-y-neg-2px
-
--2px
-
-.margin-y-neg-1px
-
--1px
-
-.margin-y-0
-
-0
-
-.margin-y-1px
-
-1px
-
-.margin-y-2px
-
-2px
-
-.margin-y-05
-
-4px
-
-.margin-y-1
-
-8px
-
-.margin-y-105
-
-12px
-
-.margin-y-2
-
-16px
-
-.margin-y-205
-
-20px
-
-.margin-y-3
-
-24px
-
-.margin-y-4
-
-32px
-
-.margin-y-5
-
-40px
-
-.margin-y-6
-
-48px
-
-.margin-y-7
-
-56px
-
-.margin-y-8
-
-64px
-
-.margin-y-9
-
-72px
-
-.margin-y-10
-
-80px
-
-.margin-y-15
-
-120px
+The reference margin palettes include the font-relative tokens `05em`, `1em`, `105em` and `2em`. The horizontal palette also includes `card`, `card-lg` and `mobile`. Confirm which values your build generates before using a class.
 
 ### Padding
 
-CSS property: padding
-
-- [responsive](#responsive-variants)
-- active
-- hover
-- focus
-- visited
-
-#### Padding on all sides
-
-.padding-0
-
-0
-
-.padding-1px
-
-1px
-
-.padding-2px
-
-2px
-
-.padding-05
-
-4px
-
-.padding-1
-
-8px
-
-.padding-105
-
-12px
-
-.padding-2
-
-16px
-
-.padding-205
-
-20px
-
-.padding-3
-
-24px
-
-.padding-4
-
-32px
-
-.padding-5
-
-40px
-
-.padding-6
-
-48px
-
-.padding-7
-
-56px
-
-.padding-8
-
-64px
-
-.padding-9
-
-72px
-
-.padding-10
-
-80px
-
-.padding-15
-
-120px
-
-#### Padding bottom
-
-.padding-bottom-0
-
-0
-
-.padding-bottom-1px
-
-1px
-
-.padding-bottom-2px
-
-2px
-
-.padding-bottom-05
-
-4px
-
-.padding-bottom-1
-
-8px
-
-.padding-bottom-105
-
-12px
-
-.padding-bottom-2
-
-16px
-
-.padding-bottom-205
-
-20px
-
-.padding-bottom-3
-
-24px
-
-.padding-bottom-4
-
-32px
-
-.padding-bottom-5
-
-40px
-
-.padding-bottom-6
-
-48px
-
-.padding-bottom-7
-
-56px
-
-.padding-bottom-8
-
-64px
-
-.padding-bottom-9
-
-72px
-
-.padding-bottom-10
-
-80px
-
-.padding-bottom-15
-
-120px
-
-#### Padding top
-
-.padding-top-0
-
-0
-
-.padding-top-1px
-
-1px
-
-.padding-top-2px
-
-2px
-
-.padding-top-05
-
-4px
-
-.padding-top-1
-
-8px
-
-.padding-top-105
-
-12px
-
-.padding-top-2
-
-16px
-
-.padding-top-205
-
-20px
-
-.padding-top-3
-
-24px
-
-.padding-top-4
-
-32px
-
-.padding-top-5
-
-40px
-
-.padding-top-6
-
-48px
-
-.padding-top-7
-
-56px
-
-.padding-top-8
-
-64px
-
-.padding-top-9
-
-72px
-
-.padding-top-10
-
-80px
-
-.padding-top-15
-
-120px
-
-#### Padding left
-
-.padding-left-0
-
-0
-
-.padding-left-1px
-
-1px
-
-.padding-left-2px
-
-2px
-
-.padding-left-05
-
-4px
-
-.padding-left-1
-
-8px
-
-.padding-left-105
-
-12px
-
-.padding-left-2
-
-16px
-
-.padding-left-205
-
-20px
-
-.padding-left-3
-
-24px
-
-.padding-left-4
-
-32px
-
-.padding-left-5
-
-40px
-
-.padding-left-6
-
-48px
-
-.padding-left-7
-
-56px
-
-.padding-left-8
-
-64px
-
-.padding-left-9
-
-72px
-
-.padding-left-10
-
-80px
-
-.padding-left-15
-
-120px
-
-#### Padding right
-
-.padding-right-0
-
-0
-
-.padding-right-1px
-
-1px
-
-.padding-right-2px
-
-2px
-
-.padding-right-05
-
-4px
-
-.padding-right-1
-
-8px
-
-.padding-right-105
-
-12px
-
-.padding-right-2
-
-16px
-
-.padding-right-205
-
-20px
-
-.padding-right-3
-
-24px
-
-.padding-right-4
-
-32px
-
-.padding-right-5
-
-40px
-
-.padding-right-6
-
-48px
-
-.padding-right-7
-
-56px
-
-.padding-right-8
-
-64px
-
-.padding-right-9
-
-72px
-
-.padding-right-10
-
-80px
-
-.padding-right-15
-
-120px
-
-#### Padding left and right
-
-.padding-x-0
-
-0
-
-.padding-x-1px
-
-1px
-
-.padding-x-2px
-
-2px
-
-.padding-x-05
-
-4px
-
-.padding-x-1
-
-8px
-
-.padding-x-105
-
-12px
-
-.padding-x-2
-
-16px
-
-.padding-x-205
-
-20px
-
-.padding-x-3
-
-24px
-
-.padding-x-4
-
-32px
-
-.padding-x-5
-
-40px
-
-.padding-x-6
-
-48px
-
-.padding-x-7
-
-56px
-
-.padding-x-8
-
-64px
-
-.padding-x-9
-
-72px
-
-.padding-x-10
-
-80px
-
-.padding-x-15
-
-120px
-
-#### Padding bottom and top
-
-.padding-y-0
-
-0
-
-.padding-y-1px
-
-1px
-
-.padding-y-2px
-
-2px
-
-.padding-y-05
-
-4px
-
-.padding-y-1
-
-8px
-
-.padding-y-105
-
-12px
-
-.padding-y-2
-
-16px
-
-.padding-y-205
-
-20px
-
-.padding-y-3
-
-24px
-
-.padding-y-4
-
-32px
-
-.padding-y-5
-
-40px
-
-.padding-y-6
-
-48px
-
-.padding-y-7
-
-56px
-
-.padding-y-8
-
-64px
-
-.padding-y-9
-
-72px
-
-.padding-y-10
-
-80px
-
-.padding-y-15
-
-120px
+Use the zero or positive values from the table. To adjust a target, apply the class to the interactive element. When spacing a group of controls, check the separation between targets after wrapping and at zoom. See [WCAG 2.2 Target Size (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) for the target-size and spacing rules and their exceptions.
 
 ## Utility mixins
 
-Utilities may be used in component Sass with **utility mixins**. Highlighted tokens are the design system design tokens that serve as the foundation for all design system styles. Each token is also a documentation link. Consult the Design tokens section for more information on tokens and how to use them in the design system.
+| Class family | Example Sass mixin call |
+|---|---|
+| `.margin-<token>`, `.margin-<side>-<token>` | `@include u-margin(2);` or `@include u-margin-x('auto');` |
+| `.padding-<token>`, `.padding-<side>-<token>` | `@include u-padding(1);` or `@include u-padding-y('05');` |
 
-| Utility                   | Mixin                       | Example                   |
-|---------------------------|-----------------------------|---------------------------|
-| .margin-`modifier`-units  | u-margin-`modifier`(units)  | @include u-margin-x(-0.5) |
-| .padding-`modifier`-units | u-padding-`modifier`(units) | @include u-padding(1)     |
-
-### Using utility mixins
-
-- Use single-quoted strings in utility mixins. Do not quote numbers or px values, with the exception of half (`05`) values like `'05'`, `'105'`, and `'205'` which should be treated as strings.
-- String tokens for half values (`05`) and negative values (like `neg-1`)may also be written with their unquoted number token equivalent: `0.5`, `1.5`, `2.5`, `2.5`, `-1`, `-1.5`, etc
-- If multiple utilities share the same prefix (ex: `.text-` or `.flex-`) or a single utility accepts multiple kinds of values (ex: `.border` accepts both border weight and border colour), their shared mixin can accept multiple comma-separated values: `u-text('primary-darkest', 'no-underline', 'bold')` or `u-border-top(2px, 'accent-warm')`.
-- Output any utility mixin as `!important` by appending `!important` to the mixin’s argument list: `u-bg('red-warm-50v', !important)`.
+The side modifier applies to the physical edges listed above. Use the project’s approved spacing values when applying logical properties directly in CSS.
 
 ## Advanced settings
 
 ### Responsive variants
 
-Add a responsive breakpoint prefix separated with a `:` to target a utility at a responsive breakpoint and higher, following a mobile-first methodology.
+See [shared utility configuration](../utilities.md#configure-utility-output) for breakpoint prefixes, state variants, manual values and palettes. A class such as `tablet:padding-y-2` applies the vertical padding from the configured tablet breakpoint upwards. Verify where spacing changes with the longest expected content.
 
-#### Example
+| Family settings | Output by default | Responsive by default | Active, focus, hover and visited by default |
+|---|---|---|---|
+| `$margin-settings` | Yes | Yes | Off |
+| `$padding-settings` | Yes | Yes | Off |
 
-.tablet:padding-y-2
-
-#### Output
-
-    @media screen and (min-width: 640px) {
-      .tablet\:padding-y-2 {
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      }
-    }
-
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
-
-| Breakpoint name | Width  | Default |
-|-----------------|--------|---------|
-| card            | 160px  | false   |
-| card-lg         | 240px  | false   |
-| mobile          | 320px  | false   |
-| mobile-lg       | 480px  | true    |
-| tablet          | 640px  | true    |
-| tablet-lg       | 880px  | false   |
-| desktop         | 1024px | true    |
-| desktop-lg      | 1200px | false   |
-| widescreen      | 1400px | false   |
-
-Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-      @use "service-design-system-core" with (
-        $background-color-settings: (
-          responsive: true
-        )
-      );
-
-
-| Utility variable              | Default |
-|-------------------------------|---------|
-| \$margin-settings.responsive  | true    |
-| \$padding-settings.responsive | true    |
-
-### State variants
-
-Use a state prefix separated with a `:` to target a utility in a specific state.
-
-#### Example
-
-.hover:bg-primary-vivid
-
-#### Output
-
-    .hover\:bg-primary-vivid:hover { background-color: #0052de; }
-
-Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-    @use "service-design-system-core" with (
-      $background-color-settings: (
-        active: true
-      )
-    );
-
-
-| Utility variable   | active | focus | hover | visited |
-|--------------------|--------|-------|-------|---------|
-| \$margin-settings  | false  | false | false | false   |
-| \$padding-settings | false  | false | false | false   |
-
-### Output control
-
-Control whether or not to output any the design system utility family by setting the value of the `$[utility_family]-settings.output` variable in your the design system settings configuration.
-
-A value of `true` will output the utility family and any variants. A value of `false` prevents the output of the family and any variants.
-
-| Utility variable          | Default |
-|---------------------------|---------|
-| \$margin-settings.output  | true    |
-| \$padding-settings.output | true    |
-
-### Custom values
-
-By default, the design system utilities output the standard values listed in the [standard output table](#examples-and-usage). Customise and refine any utility family’s specific values by editing the `$[utility_family]-manual-values` and `$[utility_family]-palettes` variables in your the design system settings configuration.
-
-### Manual values
-
-Specify manual values as unique `key:value` pairs using the `$[utility_family]-manual-values` map, where the `key` is the utility’s value suffix, and the `value` is what the utility will output.
-
-#### Example
-
-    $width-manual-values: (
-      'tab': 4ch,
-    );
-
-#### Output
-
-    .width-tab { width: 4ch; }
-
-### Palettes
-
-Palettes are predefined groups of values. Add palettes to the `$[utility_family]-palettes` list variable in your the design system settings configuration to add those values to the utility family.
-
-#### Example
-
-    $margin-palettes: (
-      'palette-units-positive-smaller',
-      'palette-units-negative-smaller', // note: no trailing comma
-    );
-
-#### Output
-
-    .margin-1px { margin: 1px; }
-    .margin-2px { margin: 2px; }
-    .margin-neg-1px { margin: -1px; }
-    .margin-neg-2px { margin: -2px; }
-
-#### Default palettes
-
-| Palette name              | Palette contents       |
-|---------------------------|------------------------|
-| 'palette-margin-default'  | margin default tokens  |
-| 'palette-padding-default' | padding default tokens |
-
-#### Spacing and units
-
-| Palette name                            | Palette contents                                                                                                    |
-|-----------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| 'palette-units'                         | All spacing unit tokens (system, ch, em, percentage)                                                                |
-| 'palette-units-system'                  | All system spacing unit tokens                                                                                      |
-| 'palette-units-system-breakpoints'      | All named spacing unit tokens: card, card-lg, mobile, mobile-lg, tablet, tablet-lg, desktop, desktop-lg, widescreen |
-| 'palette-units-system-positive'         | All positive spacing unit tokens                                                                                    |
-| 'palette-units-system-positive-smaller' | 1px, 2px                                                                                                            |
-| 'palette-units-system-positive-small'   | 05, 1, 105, 2, 205, 3                                                                                               |
-| 'palette-units-system-positive-medium'  | 4, 5, 6, 7, 8, 9, 10, 15                                                                                            |
-| 'palette-units-system-positive-large'   | card, card-lg, mobile                                                                                               |
-| 'palette-units-system-positive-larger'  | mobile-lg, tablet, tablet-lg                                                                                        |
-| 'palette-units-system-positive-largest' | desktop, desktop-lg, widescreen                                                                                     |
-| 'palette-units-system-negative'         | All negative spacing values                                                                                         |
-| 'palette-units-system-negative-smaller' | neg-1px, neg-2px                                                                                                    |
-| 'palette-units-system-negative-small'   | neg-05, neg-1, neg-105, neg-2, neg-205, neg-3                                                                       |
-| 'palette-units-ch'                      | 05ch, 1ch, 105ch, 2ch, 3ch, 4ch, 5ch, neg-05ch, neg-1ch, neg-105ch, neg-2ch, neg-3ch, neg-4ch, neg-5ch              |
-| 'palette-units-ch-positive'             | 05ch, 1ch, 105ch, 2ch, 3ch, 4ch, 5ch                                                                                |
-| 'palette-units-ch-negative'             | neg-05ch, neg-1ch, neg-105ch, neg-2ch, neg-3ch, neg-4ch, neg-5ch                                                    |
-| 'palette-units-em'                      | 05em, 1em, 105em, 2em, 3em, 4em, 5em, 6em, 7em, 8em, 9em, 10em                                                      |
-| 'palette-units-percentage'              | 10ct, 20ct, 25ct, 30ct, 33ct, 40ct, 50ct, 60ct, 66ct, 75ct, 80ct, 90ct, 100ct                                       |
-| 'palette-units-0'                       | 0                                                                                                                   |
+Use `$margin-palettes`, `$margin-horizontal-palettes` and `$margin-vertical-palettes` for the corresponding margin families. Their defaults are `palette-margin-default`, `palette-margin-horizontal-default` and `palette-margin-vertical-default`. The padding family uses `$padding-palettes` and `palette-padding-default`. Add project values with `$margin-manual-values` or `$padding-manual-values`. Keep each palette’s default entry where existing classes still depend on it.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. Apply spacing variants to grouped fields and controls at responsive widths. Labels stay associated with their content and targets remain separately operable.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+| Check | Procedure | Expected result |
+|---|---|---|
+| Grouping and relationships | Read the first example in order, then navigate to each input with a screen reader. Add a longer hint in the host form. | The visible spacing keeps each hint with its label and input. The label and hint are programmatically associated with the intended field. |
+| Reflow and enlargement | Run both examples at 320 CSS pixels or equivalent zoom for horizontally written content. Separately enlarge text to 200%. Repeat with longer labels. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) and [Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) | Text and controls fit without overlap or lost functionality, and ordinary content needs no horizontal page scroll. |
+| Text-spacing overrides | Apply line height of 1.5 times the font size, paragraph spacing of 2 times the font size, letter spacing of 0.12 times the font size and word spacing of 0.16 times the font size where those properties apply to the writing system. [WCAG 2.2 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) | Text and controls can grow. All content and functions remain available. |
+| Focus and touch targets | Tab through the fields and links. At the narrowest width, inspect each target’s clickable dimensions and separation and use both links. | Focus is visible and unclipped. The links remain independently operable and each reaches the intended heading. |
+| Direction and overlap | Test directional spacing in a right-to-left layout where supported. At every relevant breakpoint, check any negative-margin placement with enlarged text. | Space follows the intended edge. Content, focus indicators and adjacent controls remain visible and usable. |
