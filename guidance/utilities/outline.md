@@ -1,257 +1,158 @@
 # Outline
 
-Set width and colour of an item’s outline
+Use an outline to draw attention to the edge of an element. An outline does not reserve layout space, so allow room for it around the box. Use a visible focus indicator on keyboard-operable controls and keep it distinguishable from any outline already present for status or decoration.
 
-## CSS properties
+- [Make keyboard focus visible](#make-keyboard-focus-visible).
+- [Use a persistent outline for emphasis](#use-a-persistent-outline-for-emphasis).
+- [Look up outline utilities](#utility-reference).
+- [Verify the result](#accessibility-tests).
 
-outline outline-color
+## Make keyboard focus visible
 
-## Examples and usage
+Keep the browser’s focus indicator unless the design supplies a visible replacement. Apply the treatment across interactive controls and states. Check it on the actual surrounding surfaces, including tinted panels, dark themes and backgrounds changed by hover or selection. A focus indicator that the author styles should have at least 3:1 contrast against adjacent colours where the non-text contrast criterion applies. See [WCAG 2.2 Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html) and [Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html).
 
-Utilities, values, and variants may be activated and deactivated in [advanced settings](#advanced-settings).
+An offset can separate the outline from the control’s own border. Check that the offset and the outline fit around the control at narrow widths, at zoom and near the edges of scroll containers. An ancestor that clips overflow can cut off the indicator. Check separately whether sticky or fixed page content hides the focused component itself. See [Display and overflow](display.md#overflow-and-scrolling) and [WCAG 2.2 Focus Not Obscured (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html).
+
+Keep a focus signal that works with forced colours. A box shadow alone is unreliable there because browsers can suppress it. Let the browser apply the user’s colours, and test the result with a supported forced-colours setting. See [CSS Forced Colours](https://www.w3.org/TR/css-color-adjust-1/#forced).
+
+### Reference implementation for focus on two surfaces
+
+Paste the example into an HTML page. Tab to each link. Each one receives a solid offset outline in a colour that contrasts with its panel. The links still look like links between focus changes and lead to headings on the page. In forced colours the example uses the system canvas and text colours for its surfaces and outline.
+
+```html
+<style>
+  .service-focus-panel {
+    padding: 1rem;
+    margin-block: 0 1rem;
+    background: #fff;
+    color: #172942;
+  }
+
+  .service-focus-panel--dark {
+    background: #172942;
+    color: #fff;
+  }
+
+  .service-focus-panel a {
+    display: inline-block;
+    box-sizing: border-box;
+    max-inline-size: 100%;
+    color: inherit;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+  }
+
+  .service-focus-panel a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (forced-colors: active) {
+    .service-focus-panel {
+      background: Canvas;
+      color: CanvasText;
+    }
+
+    .service-focus-panel a:focus-visible {
+      outline-color: CanvasText;
+    }
+  }
+</style>
+
+<nav aria-label="Application actions">
+  <div class="service-focus-panel">
+    <a href="#continue-heading">Continue your application</a>
+  </div>
+  <div class="service-focus-panel service-focus-panel--dark">
+    <a href="#help-heading">Get help with your application</a>
+  </div>
+</nav>
+
+<h2 id="continue-heading">Continue your application</h2>
+<p>Have your application reference ready.</p>
+<h2 id="help-heading">Application help</h2>
+<p>Check the support options if you cannot find your reference.</p>
+```
+
+## Use a persistent outline for emphasis
+
+A persistent outline can highlight a notice or selected item. Give the state a text label or an appropriate control state so people can understand it independently of the outline. If an item is interactive, give keyboard focus its own visible treatment. In a dense layout where a permanent edge should affect the box dimensions, consider a [border](border.md).
+
+### Reference implementation for an outlined notice
+
+The outline marks the notice without changing its layout size. The heading communicates the status and the notice has no tab stop. The next action keeps its browser focus treatment.
+
+```html
+<style>
+  .saved-application-notice {
+    outline: 1px solid currentColor;
+    padding: 1rem;
+    margin: 0.25rem 0.25rem 1rem;
+    overflow-wrap: anywhere;
+  }
+</style>
+
+<section class="saved-application-notice" aria-labelledby="saved-notice-title">
+  <h2 id="saved-notice-title">Application saved</h2>
+  <p>You can return to the form later using your reference number.</p>
+</section>
+
+<p><a href="#save-help-heading">Find your reference number</a></p>
+<h2 id="save-help-heading">Your reference number</h2>
+<p>Look for it in your confirmation message.</p>
+```
+
+## Utility reference
 
 ### Outline
 
-CSS property: outline
+The width classes generate the `outline` shorthand with a solid style. The shorthand can reset an earlier colour declaration, so verify the resulting style when combining width and colour classes. The order of class names in the HTML does not set CSS precedence. Set `outline-offset` in the component’s focus styles when it needs an offset.
 
-- responsive
-- active
-- hover
-- focus
-- visited
-
-**Note:** The `outline` utilities apply a solid outline of specified width.
-
-.outline-0
-
-0
-
-.outline-1px
-
-1px
-
-.outline-2px
-
-2px
-
-.outline-05
-
-4px
+| Class | Reference CSS | Use |
+|---|---|---|
+| `.outline-0` | `outline: 0 solid` | Clear an outline where a separate, visible focus indicator still works for any interactive element. |
+| `.outline-1px` | `outline: 1px solid` | Apply a thin line for emphasis or where it forms part of a tested focus treatment. |
+| `.outline-2px` | `outline: 2px solid` | Apply a wider line, for example for a focus treatment. Test it in its actual context. |
+| `.outline-05` | `outline: 4px solid` on the reference spacing scale | Apply a more prominent line where the surrounding layout has room. Check the compiled unit and value in the host theme. |
 
 ### Outline colour
 
-CSS property: outline-color
+Colour classes change only `outline-color`. Set a visible outline style and width where the colour is intended to be seen. Choose the colour against the surface where the line is drawn. See [Colour examples](example_colours.md).
 
-- responsive
-- active
-- hover
-- focus
-- visited
-
-.outline-1px.outline-transparent
-
-transparent
-
-.outline-1px.outline-black
-
-\#000000
-
-.outline-1px.outline-white
-
-\#ffffff
+| Class | Reference CSS | Use |
+|---|---|---|
+| `.outline-black` | `outline-color: #000` | For a light surface where the actual contrast is sufficient. |
+| `.outline-white` | `outline-color: #fff` | For a dark surface where the actual contrast is sufficient. |
+| `.outline-transparent` | `outline-color: transparent` | For deliberate visual treatment where no information depends on that line. Supply a visible focus treatment for interactive elements. |
 
 ## Utility mixins
 
-Utilities may be used in component Sass with **utility mixins**. Highlighted tokens are the design system design tokens that serve as the foundation for all design system styles. Each token is also a documentation link. Consult the Design tokens section for more information on tokens and how to use them in the design system.
-
-| Utility              | Mixin                   | Example                              |
-|----------------------|-------------------------|--------------------------------------|
-| .outline-units       | u-outline(units)        | @include u-outline('05')             |
-| .outline-color-color | u-outline-color(colour) | @include u-outline-color('gold-30v') |
-
-### Using utility mixins
-
-- Use single-quoted strings in utility mixins. Do not quote numbers or px values, with the exception of half (`05`) values like `'05'`, `'105'`, and `'205'` which should be treated as strings.
-- String tokens for half values (`05`) and negative values (like `neg-1`)may also be written with their unquoted number token equivalent: `0.5`, `1.5`, `2.5`, `2.5`, `-1`, `-1.5`, etc
-- If multiple utilities share the same prefix (ex: `.text-` or `.flex-`) or a single utility accepts multiple kinds of values (ex: `.border` accepts both border weight and border colour), their shared mixin can accept multiple comma-separated values: `u-text('primary-darkest', 'no-underline', 'bold')` or `u-border-top(2px, 'accent-warm')`.
-- Output any utility mixin as `!important` by appending `!important` to the mixin’s argument list: `u-bg('red-warm-50v', !important)`.
+| Class family | Example Sass call |
+|---|---|
+| `.outline-<width>` | `@include u-outline('05');` |
+| `.outline-<colour-token>` | `@include u-outline-color('gold-30v');` |
 
 ## Advanced settings
 
-### Responsive variants
+See [shared utility configuration](../utilities.md#configure-utility-output) for output flags, responsive prefixes, state variants and manual values. Keep the focus style in component CSS or explicitly configure the focus variant your build needs.
 
-Add a responsive breakpoint prefix separated with a `:` to target a utility at a responsive breakpoint and higher, following a mobile-first methodology.
+| Family settings | Output by default | Responsive by default | Active, focus, hover and visited by default |
+|---|---|---|---|
+| `$outline-settings` | Yes | No | Off |
+| `$outline-color-settings` | Yes | No | Off |
 
-#### Example
+The width family uses `$outline-palettes` with `palette-outline-default`. The colour family uses `$outline-color-palettes` with `palette-outline-color-default` and also includes values from the global colour palettes. Keep the default entries if the project still needs its existing classes.
 
-.tablet:padding-y-2
+### Colour palettes
 
-#### Output
-
-    @media screen and (min-width: 640px) {
-      .tablet\:padding-y-2 {
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      }
-    }
-
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
-
-| Breakpoint name | Width  | Default |
-|-----------------|--------|---------|
-| card            | 160px  | false   |
-| card-lg         | 240px  | false   |
-| mobile          | 320px  | false   |
-| mobile-lg       | 480px  | true    |
-| tablet          | 640px  | true    |
-| tablet-lg       | 880px  | false   |
-| desktop         | 1024px | true    |
-| desktop-lg      | 1200px | false   |
-| widescreen      | 1400px | false   |
-
-Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-      @use "service-design-system-core" with (
-        $background-color-settings: (
-          responsive: true
-        )
-      );
-
-
-| Utility variable                    | Default |
-|-------------------------------------|---------|
-| \$outline-settings.responsive       | false   |
-| \$outline-color-settings.responsive | false   |
-
-### State variants
-
-Use a state prefix separated with a `:` to target a utility in a specific state.
-
-#### Example
-
-.hover:bg-primary-vivid
-
-#### Output
-
-    .hover\:bg-primary-vivid:hover { background-color: #0052de; }
-
-Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-    @use "service-design-system-core" with (
-      $background-color-settings: (
-        active: true
-      )
-    );
-
-
-| Utility variable         | active | focus | hover | visited |
-|--------------------------|--------|-------|-------|---------|
-| \$outline-settings       | false  | false | false | false   |
-| \$outline-color-settings | false  | false | false | false   |
-
-### Output control
-
-Control whether or not to output any the design system utility family by setting the value of the `$[utility_family]-settings.output` variable in your the design system settings configuration.
-
-A value of `true` will output the utility family and any variants. A value of `false` prevents the output of the family and any variants.
-
-| Utility variable                | Default |
-|---------------------------------|---------|
-| \$outline-settings.output       | true    |
-| \$outline-color-settings.output | true    |
-
-### Custom values
-
-By default, the design system utilities output the standard values listed in the [standard output table](#examples-and-usage). Customise and refine any utility family’s specific values by editing the `$[utility_family]-manual-values` and `$[utility_family]-palettes` variables in your the design system settings configuration.
-
-### Manual values
-
-Specify manual values as unique `key:value` pairs using the `$[utility_family]-manual-values` map, where the `key` is the utility’s value suffix, and the `value` is what the utility will output.
-
-#### Example
-
-    $width-manual-values: (
-      'tab': 4ch,
-    );
-
-#### Output
-
-    .width-tab { width: 4ch; }
-
-### Palettes
-
-Palettes are predefined groups of values. Add palettes to the `$[utility_family]-palettes` list variable in your the design system settings configuration to add those values to the utility family.
-
-#### Example
-
-    $outline-color-palettes: (
-      'palette-color-red-medium',
-      'palette-color-red-medium-vivid' // note: no trailing comma
-    );
-
-#### Output
-
-    .outline-red-40 { outline-color: #ed6b61; }
-    .outline-red-50 { outline-color: #d83731; }
-    .outline-red-60 { outline-color: #ab3a3a; }
-    .outline-red-40v { outline-color: #ff5c48; }
-    .outline-red-50v { outline-color: #e82207; }
-    .outline-red-60v { outline-color: #c31f0a; }
-
-#### Colour palettes
-
-In the following table, family indicates a specific unquoted system colour family token (like `blue-warm`) as documented on the system colour tokens page.
-
-| Palette name                               | Palette contents                                       |
-|--------------------------------------------|--------------------------------------------------------|
-| 'palette-color'                            | All colour tokens                                      |
-| 'palette-color-default'                    | System default colour tokens                           |
-| 'palette-color-theme'                      | All theme colour tokens                                |
-| 'palette-color-state'                      | All state colour tokens                                |
-| 'palette-color-grayscale'                  | gray-5, gray-10, gray-30, gray-50, gray-70, gray-90    |
-| 'palette-color-basic'                      | All basic colours                                      |
-| 'palette-color-system'                     | All grades in all system colour tokens                 |
-| 'palette-color-system-family'              | All grades in the specified family                     |
-| 'palette-color-system-family-light'        | Grades 5, 10, 20, 30                                   |
-| 'palette-color-system-family-light-vivid'  | Grades 5v, 10v, 20v, 30v                               |
-| 'palette-color-system-family-medium'       | Grades 40, 50, 60                                      |
-| 'palette-color-system-family-medium-vivid' | Grades 40v, 50v, 60v                                   |
-| 'palette-color-system-family-dark'         | Grades 70, 80, 90                                      |
-| 'palette-color-system-family-dark-vivid'   | Grades 70v, 80v, 90v                                   |
-| 'palette-color-system-family-standard'     | Grades 5, 10, 20, 30, 40, 50, 60, 70, 80, 90           |
-| 'palette-color-system-family-vivid'        | Grades 5v, 10v, 20v, 30v, 40v, 50v, 60v, 70v, 80v, 90v |
-
-#### Spacing and units
-
-| Palette name                            | Palette contents                                                                                                    |
-|-----------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| 'palette-units'                         | All spacing unit tokens (system, ch, em, percentage)                                                                |
-| 'palette-units-system'                  | All system spacing unit tokens                                                                                      |
-| 'palette-units-system-breakpoints'      | All named spacing unit tokens: card, card-lg, mobile, mobile-lg, tablet, tablet-lg, desktop, desktop-lg, widescreen |
-| 'palette-units-system-positive'         | All positive spacing unit tokens                                                                                    |
-| 'palette-units-system-positive-smaller' | 1px, 2px                                                                                                            |
-| 'palette-units-system-positive-small'   | 05, 1, 105, 2, 205, 3                                                                                               |
-| 'palette-units-system-positive-medium'  | 4, 5, 6, 7, 8, 9, 10, 15                                                                                            |
-| 'palette-units-system-positive-large'   | card, card-lg, mobile                                                                                               |
-| 'palette-units-system-positive-larger'  | mobile-lg, tablet, tablet-lg                                                                                        |
-| 'palette-units-system-positive-largest' | desktop, desktop-lg, widescreen                                                                                     |
-| 'palette-units-system-negative'         | All negative spacing values                                                                                         |
-| 'palette-units-system-negative-smaller' | neg-1px, neg-2px                                                                                                    |
-| 'palette-units-system-negative-small'   | neg-05, neg-1, neg-105, neg-2, neg-205, neg-3                                                                       |
-| 'palette-units-ch'                      | 05ch, 1ch, 105ch, 2ch, 3ch, 4ch, 5ch, neg-05ch, neg-1ch, neg-105ch, neg-2ch, neg-3ch, neg-4ch, neg-5ch              |
-| 'palette-units-ch-positive'             | 05ch, 1ch, 105ch, 2ch, 3ch, 4ch, 5ch                                                                                |
-| 'palette-units-ch-negative'             | neg-05ch, neg-1ch, neg-105ch, neg-2ch, neg-3ch, neg-4ch, neg-5ch                                                    |
-| 'palette-units-em'                      | 05em, 1em, 105em, 2em, 3em, 4em, 5em, 6em, 7em, 8em, 9em, 10em                                                      |
-| 'palette-units-percentage'              | 10ct, 20ct, 25ct, 30ct, 33ct, 40ct, 50ct, 60ct, 66ct, 75ct, 80ct, 90ct, 100ct                                       |
-| 'palette-units-0'                       | 0                                                                                                                   |
+The available colour groups include `palette-color-default`, `palette-color-theme`, `palette-color-state`, `palette-color-basic`, `palette-color-grayscale`, `palette-color-system` and `palette-color`. A family palette is named `palette-color-system-<family>`. Add a suffix such as `-light`, `-medium`, `-dark`, `-standard` or `-vivid` to select a subset. The light, medium and dark groups also have vivid versions. For example, `palette-color-system-red-medium` provides the medium red grades. Inspect the compiled class and test its contrast in context.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. Navigate with keyboard and forced colours. Focus stays visibly distinct and is not clipped by adjacent content or containers.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+| Check | Procedure | Expected result |
+|---|---|---|
+| Visible keyboard focus | Tab and Shift+Tab through controls on light and dark surfaces. Repeat with each control hovered or selected where applicable. | The focused control has a clear indicator for as long as it holds keyboard focus. Status and selection cues remain distinguishable. |
+| Contrast | Measure a custom focus outline against the actual colours adjacent to it in each supported theme, including the surface inside any offset. | The focus indicator is discernible and meets the applicable 3:1 non-text contrast requirement. |
+| Forced colours | Repeat keyboard navigation with forced colours enabled on a supported browser and operating system. Include a page that uses shadows for elevation or decoration. | The control with keyboard focus can still be identified through its outline or another visible treatment. |
+| Clipping and overlap | Tab through a narrow layout and at zoom. Check scroll containers, edge controls and sticky or fixed layers. | The focused component stays reachable and is not completely hidden by author-created content. Its focus indicator remains visible. |
+| Persistent emphasis | Read the outlined notice with CSS disabled and with a screen reader. Check keyboard navigation past it. | The heading communicates the status. The notice adds no tab stop and the next action keeps a visible focus indicator. |
