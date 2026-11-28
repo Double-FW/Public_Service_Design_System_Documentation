@@ -46,6 +46,8 @@ The roles below are examples. One person may cover several areas in a small team
 
 ## Plan checks across delivery
 
+Use [Strategies in accessibility testing](strategies-in-accessibility-testing.md) to choose task-based user profiles, test scenarios and priorities.
+
 1. **Define the outcome and scope.** Describe the user task and what successful completion looks like. Agree the accessibility baseline, the service environments in scope, the states to test and the owner of each check. Use [WCAG 2.2](https://www.w3.org/TR/WCAG22/) to identify applicable web criteria where it is the adopted baseline.
 2. **Check decisions early.** Review the prototype, content and semantics before implementation. Use component and pattern guidance to write observable checks. Record which checks need a working build or representative content.
 3. **Verify the integrated journey.** Run applicable automated checks, manual checks and user research on a representative build. Include normal, error, recovery and completion states. A component test is evidence for that component in the conditions tested. Whole pages and complete processes need assessment when making a WCAG conformance claim. [WCAG 2.2 conformance requirements](https://www.w3.org/TR/WCAG22/#conformance-reqs)
