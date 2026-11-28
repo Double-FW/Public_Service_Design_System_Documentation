@@ -1,705 +1,166 @@
 # Font size and family
 
-Set the font size and the font family together.
+Use Verdana as the core typeface for public-service body text, headings and interface labels. Choose size, weight and spacing for the task and check them in the actual service. A readable label, a long set of instructions and an application reference can need different treatments.
 
-## CSS properties
+- [Choose the family and fallback](#choose-the-family-and-fallback).
+- [Set size and hierarchy](#set-size-and-hierarchy).
+- [Configure utility tokens](#advanced-settings).
+- [Verify the result](#accessibility-tests).
 
-font-family font-size
+## Choose the family and fallback
 
-## Examples and usage
-
-Utilities, values, and variants may be activated and deactivated in [advanced settings](#advanced-settings).
-
-### Font size and family
-
-CSS property: font-size, font-family
-
-- [responsive](#responsive-variants)
-- active
-- hover
-- focus
-- visited
-
-#### Type-based size and family utilities
-
-**Note:** You can modify both the default theme sizes and default typefaces in your project settings. Use valid system tokens following the guidance in the **Typesetting** section of the design system design tokens documentation.
-
-##### font-mono (Shown: Roboto Mono)
-
-.font-mono-3xs
-
-12.4px
-
-Tuscaloosa
-
-.font-mono-2xs
-
-13.3px
-
-Tuscaloosa
-
-.font-mono-xs
-
-14.3px
-
-Tuscaloosa
-
-.font-mono-sm
-
-15.2px
-
-Tuscaloosa
-
-.font-mono-md
-
-16.2px
-
-Tuscaloosa
-
-.font-mono-lg
-
-21.0px
-
-Tuscaloosa
-
-.font-mono-xl
-
-30.5px
-
-Tuscaloosa
-
-.font-mono-2xl
-
-38.1px
-
-Tuscaloosa
-
-.font-mono-3xl
-
-45.7px
-
-Tuscaloosa
-
-##### font-sans (Shown: Source Sans Pro)
-
-.font-sans-3xs
-
-13.8px
-
-Tuscaloosa
-
-.font-sans-2xs
-
-14.9px
-
-Tuscaloosa
-
-.font-sans-xs
-
-16.0px
-
-Tuscaloosa
-
-.font-sans-sm
-
-17.0px
-
-Tuscaloosa
-
-.font-sans-md
-
-18.1px
-
-Tuscaloosa
-
-.font-sans-lg
-
-23.4px
-
-Tuscaloosa
-
-.font-sans-xl
-
-34.1px
-
-Tuscaloosa
-
-.font-sans-2xl
-
-42.6px
-
-Tuscaloosa
-
-.font-sans-3xl
-
-51.1px
-
-Tuscaloosa
-
-##### font-serif (Shown: Merriweather)
-
-.font-serif-3xs
-
-12.7px
-
-Tuscaloosa
-
-.font-serif-2xs
-
-13.7px
-
-Tuscaloosa
-
-.font-serif-xs
-
-14.6px
-
-Tuscaloosa
-
-.font-serif-sm
-
-15.6px
-
-Tuscaloosa
-
-.font-serif-md
-
-16.6px
-
-Tuscaloosa
-
-.font-serif-lg
-
-21.5px
-
-Tuscaloosa
-
-.font-serif-xl
-
-31.2px
-
-Tuscaloosa
-
-.font-serif-2xl
-
-39.0px
-
-Tuscaloosa
-
-.font-serif-3xl
-
-46.8px
-
-Tuscaloosa
-
-#### Role-based size and family utilities
-
-**Note:** You can modify both the default theme sizes and default typefaces in your project settings. Use valid system tokens following the guidance in the **Typesetting** section of the design system design tokens documentation.
-
-##### font-alt (Shown: Merriweather)
-
-.font-alt-3xs
-
-12.7px
-
-Tuscaloosa
-
-.font-alt-2xs
-
-13.7px
-
-Tuscaloosa
-
-.font-alt-xs
-
-14.6px
-
-Tuscaloosa
-
-.font-alt-sm
-
-15.6px
-
-Tuscaloosa
-
-.font-alt-md
-
-16.6px
-
-Tuscaloosa
-
-.font-alt-lg
-
-21.5px
-
-Tuscaloosa
-
-.font-alt-xl
-
-31.2px
-
-Tuscaloosa
-
-.font-alt-2xl
-
-39.0px
-
-Tuscaloosa
-
-.font-alt-3xl
-
-46.8px
-
-Tuscaloosa
-
-##### font-body (Shown: Source Sans Pro)
-
-.font-body-3xs
-
-13.8px
-
-Tuscaloosa
-
-.font-body-2xs
-
-14.9px
-
-Tuscaloosa
-
-.font-body-xs
-
-16.0px
-
-Tuscaloosa
-
-.font-body-sm
-
-17.0px
-
-Tuscaloosa
-
-.font-body-md
-
-18.1px
-
-Tuscaloosa
-
-.font-body-lg
-
-23.4px
-
-Tuscaloosa
-
-.font-body-xl
-
-34.1px
-
-Tuscaloosa
-
-.font-body-2xl
-
-42.6px
-
-Tuscaloosa
-
-.font-body-3xl
-
-51.1px
-
-Tuscaloosa
-
-##### font-code (Shown: Roboto Mono)
-
-.font-code-3xs
-
-12.4px
-
-Tuscaloosa
-
-.font-code-2xs
-
-13.3px
-
-Tuscaloosa
-
-.font-code-xs
-
-14.3px
-
-Tuscaloosa
-
-.font-code-sm
-
-15.2px
-
-Tuscaloosa
-
-.font-code-md
-
-16.2px
-
-Tuscaloosa
-
-.font-code-lg
-
-21.0px
-
-Tuscaloosa
-
-.font-code-xl
-
-30.5px
-
-Tuscaloosa
-
-.font-code-2xl
-
-38.1px
-
-Tuscaloosa
-
-.font-code-3xl
-
-45.7px
-
-Tuscaloosa
-
-##### font-heading (Shown: Merriweather)
-
-.font-heading-3xs
-
-12.7px
-
-Tuscaloosa
-
-.font-heading-2xs
-
-13.7px
-
-Tuscaloosa
-
-.font-heading-xs
-
-14.6px
-
-Tuscaloosa
-
-.font-heading-sm
-
-15.6px
-
-Tuscaloosa
-
-.font-heading-md
-
-16.6px
-
-Tuscaloosa
-
-.font-heading-lg
-
-21.5px
-
-Tuscaloosa
-
-.font-heading-xl
-
-31.2px
-
-Tuscaloosa
-
-.font-heading-2xl
-
-39.0px
-
-Tuscaloosa
-
-.font-heading-3xl
-
-46.8px
-
-Tuscaloosa
-
-##### font-ui (Shown: Source Sans Pro)
-
-.font-ui-3xs
-
-13.8px
-
-Tuscaloosa
-
-.font-ui-2xs
-
-14.9px
-
-Tuscaloosa
-
-.font-ui-xs
-
-16.0px
-
-Tuscaloosa
-
-.font-ui-sm
-
-17.0px
-
-Tuscaloosa
-
-.font-ui-md
-
-18.1px
-
-Tuscaloosa
-
-.font-ui-lg
-
-23.4px
-
-Tuscaloosa
-
-.font-ui-xl
-
-34.1px
-
-Tuscaloosa
-
-.font-ui-2xl
-
-42.6px
-
-Tuscaloosa
-
-.font-ui-3xl
-
-51.1px
-
-Tuscaloosa
+Start with who will read the content, which languages and scripts the service supports, what users need to read or compare, and the devices and conditions in which they will do it. Verdana is the starting choice for the core roles. Evaluate whether it reads clearly at the intended sizes, whether its tone suits the service and whether it renders reliably. Assess those three questions separately.
 
 ### Font family
 
-CSS property: font-family
+Use the role tokens for service content so the family can be configured consistently. Use the type tokens where the distinction between sans serif, serif and monospace is part of the example or requirement.
 
-- responsive
-- active
-- hover
-- focus
-- visited
+| Role | Family-only class | Font choice |
+|---|---|---|
+| Body text and instructions | `.font-family-body` | Verdana first, with reviewed sans-serif fallbacks. |
+| Headings | `.font-family-heading` | The same core stack. Establish hierarchy with size, weight, spacing and semantic heading levels. |
+| Controls, labels and errors | `.font-family-ui` | The same core stack. Check recognisable characters, legible labels and wrapping inside controls. |
+| Code and command examples | `.font-family-code` | The configured monospace stack where it helps users distinguish characters or read code. |
+| Alternate editorial treatment | `.font-family-alt` | The approved alternate family for the relevant content. Apply the same coverage and readability checks. |
 
-#### Type-based
+The family-only classes also accept the type tokens `sans`, `serif` and `mono`. In this guide the `sans` type carries the core Verdana stack. The other roles can retain the families appropriate to their purpose.
 
-.font-family-mono
+Start with `Verdana, Tahoma, system-ui, sans-serif` for the core stack. The browser will use an available family that can render the text, and different characters can use different fonts. Compare the actual fallback with Verdana at the same intended size. Check differences in visible letter height, width and weight that can change wrapping or emphasis. Use a tested language-specific stack where the core stack lacks suitable coverage or shaping. Set the document language, mark passages where the language changes and specify the appropriate direction for right-to-left content. See [CSS font-family matching](https://www.w3.org/TR/css-fonts-4/#font-family-prop).
 
-.font-family-sans
+Use Verdana when it is installed. The example needs no font download. If the host plans to distribute font files, check its licence before packaging them.
 
-.font-family-serif
+## Set size and hierarchy
 
-#### Role-based
+Use an effective size of at least **16 CSS pixels** as the starting point for most running text, in line with the [Typography guide](../components/typography.md#font-size). Use the repository’s body-text tokens 5–8 as the usual range, and check the rendered result with the chosen face and fallback. Smaller sizes can work for short secondary material, provided users can read it and enlarge it. Keep essential instructions, error messages and action labels at a comfortable reading size.
 
-.font-family-alt
+Set text sizes using relative units such as `rem`, and leave browser and user resizing available. Use semantic headings and labels for hierarchy. Keep heading text wrapping, use a unitless line height of at least 1.5 for extended prose, and let fields, buttons and text containers grow with their content. For long reading passages, aim for around 66 characters per line as a starting point and judge the actual result using service content and the supported scripts. The [Paragraph styles guide](paragraph-styles.md) covers measure, alignment and line height.
 
-.font-family-body
+### Font size and family
 
-.font-family-code
+| Utility family | CSS effect | Example |
+|---|---|---|
+| `.font-<role>-<size>` | Set the family for a role and its resolved font size. | `.font-body-sm` for body text using the configured `sm` size. |
+| `.font-<type>-<size>` | Set a type-based family and its resolved font size. | `.font-sans-md` for a deliberate use of the core sans-serif type at `md`. |
+| `.font-family-<role>` or `.font-family-<type>` | Set the family while retaining the inherited or independently defined size. | `.font-family-ui` to apply the core interface family. |
 
-.font-family-heading
+The existing role tokens are `alt`, `body`, `code`, `heading` and `ui`. The type tokens are `mono`, `sans` and `serif`. All eight families use the theme size suffixes `3xs`, `2xs`, `xs`, `sm`, `md`, `lg`, `xl`, `2xl` and `3xl`. Each combination remains available according to the configured palette. The rendered sizes can change with family metrics and theme settings. Use the compiled values from the Verdana configuration when documenting a service’s actual type scale.
 
-.font-family-ui
+### Reference implementation for a service form
+
+Paste this example into an HTML page. The heading, instructions, label and field use the same family stack. The label stays distinct through weight and placement. Enlarge the text or remove Verdana from the stack to check that the explanation and field remain usable.
+
+```html
+<style>
+  .reference-entry {
+    --font-core: Verdana, Tahoma, system-ui, sans-serif;
+    box-sizing: border-box;
+    max-inline-size: 66ch;
+    font-family: var(--font-core);
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: start;
+    overflow-wrap: anywhere;
+  }
+
+  .reference-entry h1 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin-block: 0 0.75em;
+  }
+
+  .reference-entry p {
+    margin-block: 0 1em;
+  }
+
+  .reference-entry label {
+    display: block;
+    font-weight: 700;
+    margin-block-end: 0.25em;
+  }
+
+  .reference-entry input {
+    box-sizing: border-box;
+    inline-size: 100%;
+    padding: 0.5em;
+    font: inherit;
+  }
+
+  .reference-entry input:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+</style>
+
+<main class="reference-entry" lang="en-GB">
+  <h1>Find your application</h1>
+  <p>Use the reference from your confirmation message.</p>
+  <label for="application-reference">Application reference</label>
+  <p id="reference-hint">For example, IL1O0-298.</p>
+  <input id="application-reference" name="application-reference"
+         type="text" aria-describedby="reference-hint">
+</main>
+```
+
+The sample reference deliberately combines potentially confusable letters and digits. Use actual service data formats when checking character recognition. A width of `66ch` caps the measure using the font’s zero glyph as a unit. Judge the resulting line length with actual prose.
 
 ## Utility mixins
 
-Utilities may be used in component Sass with **utility mixins**. Highlighted tokens are the design system design tokens that serve as the foundation for all design system styles. Each token is also a documentation link. Consult the Design tokens section for more information on tokens and how to use them in the design system.
-
-| Utility             | Mixin                 | Example                        |
-|---------------------|-----------------------|--------------------------------|
-| .font-family-size   | u-font(family, size)  | @include u-font('sans', 'sm')  |
-| .font-family-family | u-font-family(family) | @include u-font-family('sans') |
-
-### Using utility mixins
-
-- Use single-quoted strings in utility mixins. Do not quote numbers or px values, with the exception of half (`05`) values like `'05'`, `'105'`, and `'205'` which should be treated as strings.
-- String tokens for half values (`05`) and negative values (like `neg-1`)may also be written with their unquoted number token equivalent: `0.5`, `1.5`, `2.5`, `2.5`, `-1`, `-1.5`, etc
-- If multiple utilities share the same prefix (ex: `.text-` or `.flex-`) or a single utility accepts multiple kinds of values (ex: `.border` accepts both border weight and border colour), their shared mixin can accept multiple comma-separated values: `u-text('primary-darkest', 'no-underline', 'bold')` or `u-border-top(2px, 'accent-warm')`.
-- Output any utility mixin as `!important` by appending `!important` to the mixin’s argument list: `u-bg('red-warm-50v', !important)`.
+| Utility | Example Sass call |
+|---|---|
+| `.font-<family>-<size>` | `@include u-font('body', 'sm');` |
+| `.font-family-<family>` | `@include u-font-family('ui');` |
 
 ## Advanced settings
 
-### Responsive variants
+Set the core type once in the host’s typography configuration. Map the body, heading and UI roles to the core sans-serif type. For a Sass build exposing these settings, the equivalent configuration is shown below. Use the actual package name in the host and confirm the emitted family stack and size values.
 
-Add a responsive breakpoint prefix separated with a `:` to target a utility at a responsive breakpoint and higher, following a mobile-first methodology.
+```scss
+@use "service-design-system-core" with (
+  $theme-font-type-sans: "verdana",
+  $theme-font-sans-custom-stack: (Tahoma, system-ui, sans-serif),
+  $theme-font-role-body: "sans",
+  $theme-font-role-heading: "sans",
+  $theme-font-role-ui: "sans",
+);
+```
 
-#### Example
+See [shared utility configuration](../utilities.md#configure-utility-output) for breakpoints, state variants, manual values and palettes. Ship readable sizes at every supported width, including when a responsive font class is absent.
 
-.tablet:padding-y-2
+| Family settings | Output by default | Responsive by default | Active, focus, hover and visited by default |
+|---|---|---|---|
+| `$font-settings` | Yes | Yes | Off |
+| `$font-family-settings` | Yes | No | Off |
 
-#### Output
+### Font size and family palettes
 
-    @media screen and (min-width: 640px) {
-      .tablet\:padding-y-2 {
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      }
-    }
+| Palette | Tokens included |
+|---|---|
+| `palette-font-default` | Default combined family and theme-size tokens. |
+| `palette-font-family-default` | Default family-only tokens. |
+| `palette-font` | All font tokens across families. |
+| `palette-font-system` or `palette-font-system-<family>` | All system sizes across type-based families or within the selected type, respectively. |
+| `palette-font-system-<family>-<size>` | A system size for the selected family, using `micro` or `1`–`20`. |
+| `palette-font-system-<family>-small` | `micro` and `1`–`3` for that family. |
+| `palette-font-system-<family>-medium` | `4`–`8` for that family. |
+| `palette-font-system-<family>-large` | `9`–`14` for that family. |
+| `palette-font-system-<family>-larger` | `15`–`20` for that family. |
+| `palette-font-theme`, `palette-font-theme-roles`, `palette-font-theme-types` | Theme sizes across all families, across role-based families, or across type-based families respectively. |
+| `palette-font-theme-<family>` or `palette-font-theme-<family>-<size>` | All nine theme sizes for the selected family, or one named theme size. |
 
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
+## Evaluate typography in context
 
-| Breakpoint name | Width  | Default |
-|-----------------|--------|---------|
-| card            | 160px  | false   |
-| card-lg         | 240px  | false   |
-| mobile          | 320px  | false   |
-| mobile-lg       | 480px  | true    |
-| tablet          | 640px  | true    |
-| tablet-lg       | 880px  | false   |
-| desktop         | 1024px | true    |
-| desktop-lg      | 1200px | false   |
-| widescreen      | 1400px | false   |
+Use [Accessible Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/main/Accessible_Typography_for_UX_and_Brand_Systems.md#4-choosing-and-evaluating-a-typeface) when reviewing glyph design, fallback coverage or a change of family. Compare the candidates with the same content, task and conditions. Test character recognition separately from reading a complete page so you can tell whether a problem comes from the glyphs or from the layout.
 
-Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-      @use "service-design-system-core" with (
-        $background-color-settings: (
-          responsive: true
-        )
-      );
-
-
-| Utility variable                  | Default |
-|-----------------------------------|---------|
-| \$font-settings.responsive        | true    |
-| \$font-family-settings.responsive | false   |
-
-### State variants
-
-Use a state prefix separated with a `:` to target a utility in a specific state.
-
-#### Example
-
-.hover:bg-primary-vivid
-
-#### Output
-
-    .hover\:bg-primary-vivid:hover { background-color: #0052de; }
-
-Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
-
-#### Example
-
-    @use "service-design-system-core" with (
-      $background-color-settings: (
-        active: true
-      )
-    );
-
-
-| Utility variable       | active | focus | hover | visited |
-|------------------------|--------|-------|-------|---------|
-| \$font-settings        | false  | false | false | false   |
-| \$font-family-settings | false  | false | false | false   |
-
-### Output control
-
-Control whether or not to output any the design system utility family by setting the value of the `$[utility_family]-settings.output` variable in your the design system settings configuration.
-
-A value of `true` will output the utility family and any variants. A value of `false` prevents the output of the family and any variants.
-
-| Utility variable              | Default |
-|-------------------------------|---------|
-| \$font-settings.output        | true    |
-| \$font-family-settings.output | true    |
-
-### Custom values
-
-By default, the design system utilities output the standard values listed in the [standard output table](#examples-and-usage). Customise and refine any utility family’s specific values by editing the `$[utility_family]-manual-values` and `$[utility_family]-palettes` variables in your the design system settings configuration.
-
-### Manual values
-
-Specify manual values as unique `key:value` pairs using the `$[utility_family]-manual-values` map, where the `key` is the utility’s value suffix, and the `value` is what the utility will output.
-
-#### Example
-
-    $width-manual-values: (
-      'tab': 4ch,
-    );
-
-#### Output
-
-    .width-tab { width: 4ch; }
-
-### Palettes
-
-Palettes are predefined groups of values. Add palettes to the `$[utility_family]-palettes` list variable in your the design system settings configuration to add those values to the utility family.
-
-#### Example
-
-    $font-palettes: (
-      'palette-font-theme-types' // note: no trailing comma
-    );
-
-#### Default palettes
-
-| Palette name                  | Palette contents           |
-|-------------------------------|----------------------------|
-| 'palette-font-default'        | font default tokens        |
-| 'palette-font-family-default' | font-family default tokens |
-
-#### Font size and family palettes
-
-In the following table, family indicates a specific unquoted style-based or role-based font family token as documented on the system font-family tokens page. Valid tokens include `sans`, `serif`, `mono`, `heading`, `ui`, `body`, `code`, and `alt`.
-
-| Palette name                        | Palette contents                                            |
-|-------------------------------------|-------------------------------------------------------------|
-| 'palette-font'                      | All tokens in all families                                  |
-| 'palette-font-system'               | All system size tokens in all type-based families           |
-| 'palette-font-system-family'        | All system size tokens in family                            |
-| 'palette-font-system-family-small'  | family-micro family-1 family-2 family-3                     |
-| 'palette-font-system-family-medium' | family-4 family-5 family-6 family-7 family-8                |
-| 'palette-font-system-family-large'  | family-9 family-10 family-11 family-12 family-13 family-14  |
-| 'palette-font-system-family-larger' | family-15 family-16 family-17 family-18 family-19 family-20 |
-| 'palette-font-system-family-micro'  | family-micro                                                |
-| 'palette-font-system-family-1'      | family-1                                                    |
-| 'palette-font-system-family-2'      | family-2                                                    |
-| 'palette-font-system-family-3'      | family-3                                                    |
-| 'palette-font-system-family-4'      | family-4                                                    |
-| 'palette-font-system-family-5'      | family-5                                                    |
-| 'palette-font-system-family-6'      | family-6                                                    |
-| 'palette-font-system-family-7'      | family-7                                                    |
-| 'palette-font-system-family-8'      | family-8                                                    |
-| 'palette-font-system-family-9'      | family-9                                                    |
-| 'palette-font-system-family-10'     | family-10                                                   |
-| 'palette-font-system-family-11'     | family-11                                                   |
-| 'palette-font-system-family-12'     | family-12                                                   |
-| 'palette-font-system-family-13'     | family-13                                                   |
-| 'palette-font-system-family-14'     | family-14                                                   |
-| 'palette-font-system-family-15'     | family-15                                                   |
-| 'palette-font-system-family-16'     | family-16                                                   |
-| 'palette-font-system-family-17'     | family-17                                                   |
-| 'palette-font-system-family-18'     | family-18                                                   |
-| 'palette-font-system-family-19'     | family-19                                                   |
-| 'palette-font-system-family-20'     | family-20                                                   |
-| 'palette-font-theme'                | All theme size tokens in all families                       |
-| 'palette-font-theme-roles'          | All theme size tokens in all role-based families            |
-| 'palette-font-theme-types'          | All theme size tokens in all type-based families            |
-| 'palette-font-theme-family'         | All theme size tokens in a family                           |
-| 'palette-font-theme-family-3xs'     | family-3xs                                                  |
-| 'palette-font-theme-family-2xs'     | family-2xs                                                  |
-| 'palette-font-theme-family-xs'      | family-xs                                                   |
-| 'palette-font-theme-family-sm'      | family-sm                                                   |
-| 'palette-font-theme-family-md'      | family-md                                                   |
-| 'palette-font-theme-family-lg'      | family-lg                                                   |
-| 'palette-font-theme-family-xl'      | family-xl                                                   |
-| 'palette-font-theme-family-2xl'     | family-2xl                                                  |
-| 'palette-font-theme-family-3xl'     | family-3xl                                                  |
-
-## Design and governance extensions
-
-- Check character distinction, script coverage, fallback metrics, line length and user overrides before setting tokens. Test with service content at the smallest and largest supported sizes. [Accessible typography for UX and brand systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems)
+For critical strings, compare `I`, `l`, `1`, `O` and `0`, punctuation, diacritics and any easily confused pairs in the supported scripts. Read complete instructions and complete a representative service task. Record errors, comprehension, task completion and reported reading effort. Record preference separately when the service is assessing tone or brand fit. Include people from the intended audience and readers of the supported scripts.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. At 200% text size and with a fallback font, text and controls remain readable and operable. Test user text-spacing overrides.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+| Check | Procedure | Expected result |
+|---|---|---|
+| Hierarchy and labels | Inspect headings, body text, labels and errors at default size. Use a screen reader to find headings and read a form field with its hint. | Heading levels reflect the content hierarchy. The label and hint are associated with their field and remain visually distinguishable. |
+| Fallback and script coverage | Try the page without Verdana. Inspect the rendered font, then test real names, currencies, translated instructions and right-to-left text where supported. Test the weights used in the service. | Text remains readable. Required characters render, joining and direction work, and labels and controls still fit. |
+| Character distinction | Ask representative readers to copy a reference or interpret a value using the smallest intended size and both the core and fallback families. | Record systematic misread characters and where users hesitate. Review the family, size or reference format if confusion affects the task. |
+| Resize text | Enlarge text to 200% on a representative page. Read the instructions and use the controls. [WCAG 2.2 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) | Text remains readable and functionality is available without clipping or overlap. |
+| Reflow | Set the viewport to 320 CSS pixels wide, or use an equivalent zoom set-up for horizontally written content. Check instructions, labels, errors and actions. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | The service content reflows without requiring horizontal page scrolling for ordinary text and controls. |
+| Text spacing | Apply line height of 1.5 times font size, paragraph spacing of 2 times font size, letter spacing of 0.12 times font size and word spacing of 0.16 times font size where the writing system uses those properties. [WCAG 2.2 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) | Content and functionality remain available with the overrides applied. The service can retain its own default spacing. |
+| Contrast | Check text against the actual background in each relevant state and theme. [WCAG 2.2 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) | The text meets the applicable contrast threshold at the actual rendered size and weight. |
