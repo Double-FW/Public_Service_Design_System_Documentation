@@ -1,6 +1,6 @@
 # Clearfix
 
-Clear any floated elements
+Contain floated content within its parent.
 
 ## Examples and usage
 
@@ -8,35 +8,23 @@ Utilities, values, and variants may be activated and deactivated in [advanced se
 
 ### Clearfix
 
-- responsive
-- active
-- hover
-- focus
-- visited
+Contain floats when a parent needs its background or border to enclose floated content. For an existing float-based layout, the clearfix rule below adds a clearing box after the children. Where the host supports it, `display: flow-root` on the parent also establishes a formatting context that contains its floats. See [CSS Display](https://www.w3.org/TR/css-display-3/#valdef-display-flow-root).
 
-.float-left .float-right
+#### Reference implementation
 
-``` html
-1
-2
-3
-4
-<div class="clearfix">
-  <span class="float-left">.float-left</span>
-  <span class="float-right">.float-right</span>
+Paste this example into an HTML page. The border encloses the floated label, and the paragraph after the box starts below it. Temporarily remove the `clearfix` class to see the border collapse around the floated child.
+
+```html
+<style>
+  .status-box { border: 1px solid currentColor; padding: 0.5rem; }
+  .status-label { float: inline-start; padding: 0.5rem; }
+  .clearfix::after { clear: both; content: ""; display: block; }
+</style>
+
+<div class="status-box clearfix">
+  <strong class="status-label">Application saved</strong>
 </div>
-```
-
-    1
-    2
-    3
-    4
-
-``` html
-<div class="clearfix">
-  <span class="float-left">.float-left</span>
-  <span class="float-right">.float-right</span>
-</div>
+<p>You can return to the form later.</p>
 ```
 
 ## Default output
@@ -51,7 +39,7 @@ Utilities may be used in component Sass with **utility mixins**. Highlighted tok
 
 | Utility  | Mixin    | Example           |
 |----------|----------|-------------------|
-| .cleafix | clearfix | @include clearfix |
+| .clearfix | clearfix | @include clearfix |
 
 ### Using utility mixins
 
@@ -79,7 +67,7 @@ Add a responsive breakpoint prefix separated with a `:` to target a utility at a
       }
     }
 
-Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your the design system settings configuration.
+Set up which breakpoints are available to the design system utilities by setting the `$theme-utility-breakpoints` variable in your design system settings.
 
 | Breakpoint name | Width  | Default |
 |-----------------|--------|---------|
@@ -93,7 +81,7 @@ Set up which breakpoints are available to the design system utilities by setting
 | desktop-lg      | 1200px | false   |
 | widescreen      | 1400px | false   |
 
-Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
+Set whether a utility family outputs with responsive variants by setting the value of `$[utility_family]-settings.responsive` in your design system settings. When modifying settings stored as a map, undefined map elements will keep their default values.
 
 #### Example
 
@@ -120,7 +108,7 @@ Use a state prefix separated with a `:` to target a utility in a specific state.
 
     .hover\:bg-primary-vivid:hover { background-color: #0052de; }
 
-Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your the design system settings configuration. When modifying settings stored as a map, undefined map elements will keep their default values.
+Set whether a utility outputs a specific state variant by setting the value of the `$[utility_family]-settings.[state]` variable in your design system settings. When modifying settings stored as a map, undefined map elements will keep their default values.
 
 #### Example
 
@@ -137,7 +125,7 @@ Set whether a utility outputs a specific state variant by setting the value of t
 
 ### Output control
 
-Control whether or not to output any the design system utility family by setting the value of the `$[utility_family]-settings.output` variable in your the design system settings configuration.
+Control whether or not to output a utility family by setting the value of the `$[utility_family]-settings.output` variable in your design system settings.
 
 A value of `true` will output the utility family and any variants. A value of `false` prevents the output of the family and any variants.
 
@@ -151,7 +139,6 @@ This utility does not support custom values.
 
 ## Accessibility tests
 
-These are suggested checks for the integrated design.
-
-1. Disable the clearfix declaration and compare layouts. With it applied, float containment supports following content without changing DOM or keyboard order.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+1. Inspect the example with and without the clearfix class. With the class applied, the parent border encloses the floated label and the following paragraph starts below it.
+2. At a narrow width and with enlarged text, check that the label remains visible and the following paragraph is readable.
+3. Read the example with a screen reader. The status precedes the instruction and the clearing box contributes no content.
