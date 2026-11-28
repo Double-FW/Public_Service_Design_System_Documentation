@@ -1,0 +1,35 @@
+# Agent instructions
+
+## Scope and retrieval
+
+Use guidance/**/*.md as the document set. Treat each path as a stable document ID. Keep the H1 with every section retrieved from the same document. Use component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
+
+1. Classify the task by user goal, surface, variant and required behaviour. Retrieve the most specific guide, then follow relevant in-set links for dependencies.
+2. Record the relevant guide paths and sections, test conditions, applicability and WCAG criteria where stated. Keep test procedures together with expected results. Keep complete fenced code blocks with their variant heading and any stated dependencies.
+3. Write an implementation contract with the host design system, visible and accessible names, semantics, focus, input methods, states, error recovery, data requirements and equivalent outputs. Prefer native elements when they satisfy the contract.
+4. Translate the HTML and styling examples into host components, routes, tokens and assets. Map state, event and focus handling explicitly. Treat an example’s styling or JavaScript dependency as part of the integration work.
+5. Run the relevant tests against the implemented journey. Record the build, variant, browser, input method, assistive technology and outcome. Label checks that are unrun, blocked or inapplicable. Report a pass only when the expected outcome was observed.
+
+## Training and governance
+
+- Keep guide text, code examples and test procedures connected through the guide path and section headings. Create an evaluation split by guide or closely related family to avoid leakage from near-duplicate variants.
+- Treat examples as adapted guidance. Use the applicable version of the normative standard for conformance decisions. A component check alone cannot establish whole-service conformance.
+- Exclude service records, credentials, National Insurance numbers and identifying demographic data. Use clearly synthetic values in examples and fixtures.
+- Keep imported checklist procedures distinct from evidence collected against a host. Added checks marked as suggested are local verification guidance.
+- Retrieve external companion material only when its trigger applies. Retain its source identifier, version and licence when preparing a training corpus. Ask the relevant service owner to resolve conflicts between policy, support commitments and design decisions.
+
+## Companion retrieval
+
+| Retrieve when | Repository | Expected agent output |
+|---|---|---|
+| Different input or output modes, language switching, navigation or live feedback | [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) | Specify equivalent cues, actions and state across modalities. Use structural semantics and test the supported input and output paths. |
+| Research coverage, prioritisation or functional access needs | [Accessibility Demographics](https://github.com/Double-FW/Accessibility_Demographics) | Select outcome-based participant segments and document coverage gaps. Keep population estimates separate from evidence about this service. |
+| AI influences a public-service outcome | [EU AI Act accessibility, disability rights and delivery](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery) | Identify the system role, applicable duties, oversight and evidence owners. Escalate rights-impacting or unresolved decisions to the service owner. |
+| The service operates across jurisdictions | [Global accessibility regulatory requirements](https://github.com/Double-FW/Global_Accessiblity_Regulatory_Requirements) | Map jurisdictions, service scope and evidence obligations. Verify applicability and current rules against primary sources. |
+| European public-sector web or mobile services, procurement or monitoring | [EU Web Accessibility Directive and EN 301 549](https://github.com/Double-FW/EU-Web-Accessibility-Directive_EN301549) | Map obligations to the relevant technical tests, evidence and reporting duties. Confirm the applicable edition and local requirements. |
+| Charts, maps or complex graphics convey information | [Accessible charts, graphs and maps](https://github.com/Double-FW/Accessible_Charts_Graphs_and_Maps) | Determine the visual insight, then provide equivalent summaries, values and interactions. Validate that all representations use the same data and filter state. |
+| Type tokens, font fallbacks or brand typography | [Accessible typography for UX and brand systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems) | Check character distinction, script coverage, fallback metrics, line length and user overrides before setting tokens. Test with service content at the smallest and largest supported sizes. |
+| Conversational routing, assistance or an automated service entry point | [Accessible chatbots](https://github.com/Double-FW/Accessible-Chatbots) | Apply conversation semantics, status announcements, interruption recovery and a usable handoff to a person. |
+| Long forms, interruption, confirmation or task recovery | [Cognitive UX design](https://github.com/Double-FW/Cognitive-UX-Design) | Reduce recall demands with plain instructions, visible progress, review and recoverable state. Evaluate whether returning users can resume confidently. |
+| Confirmations, invitations, recovery or notifications delivered by email | [Accessible email design](https://github.com/Double-FW/Accessible-Email-Design) | Specify meaningful subject, text and links, accessible reading order and equivalent instructions on the service. Test the handoff in supported email clients. |
+| Personal attributes, disability information, identifiers or training evidence | [Data ethics and disability](https://github.com/Double-FW/Data_Ethics_and_Disability) | Record purpose, minimisation, access and retention. Use synthetic data for fixtures and keep disclosures, raw identifiers and live user records out of training. |

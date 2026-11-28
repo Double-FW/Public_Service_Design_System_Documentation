@@ -1,2 +1,37 @@
-# Public_Service_Design_System_Documentation
-Full public service design system documentation that covers all aspects of WCAG 2.1 AA compliance.
+# Public service design system documentation
+
+Design guidance and accessibility checks for public-service websites and applications. Each guide has a stable path and a single title. Component test pages are incorporated into the corresponding guides. The examples use synthetic content and British English.
+
+## Find a guide
+
+- [Design principles](guidance/principles/design-principles/README.md) and [using a design system](guidance/principles/using-a-design-system/README.md)
+- [Components](guidance/components/overview/README.md)
+- [Patterns](guidance/patterns/intro/README.md) with guides for [creating a profile](guidance/patterns/create-a-user-profile/README.md), [completing a complex form](guidance/patterns/complete-a-complex-form/README.md) and [selecting a language](guidance/patterns/select-a-language/README.md)
+- [Utilities](guidance/utilities/README.md)
+- [Templates](guidance/templates/form-templates/README.md) and the [404 page](guidance/templates/404-page/README.md)
+
+## Use with a design or implementation agent
+
+Start with the user’s task and select the relevant guide. Use the guidance to specify expected behaviour, the code to understand structure, and the tests to verify a representative build. For automated retrieval or dataset assembly, use [AGENTS.md](AGENTS.md).
+
+The examples depend on the host for routes, assets, tokens and interaction code where indicated. Verify the implementation in its service journey, including the applicable legal baseline and supported browsers, devices and assistive technologies.
+
+## Companion repositories
+
+| Retrieve when | Repository | Expected agent output |
+|---|---|---|
+| Different input or output modes, language switching, navigation or live feedback | [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) | Specify equivalent cues, actions and state across modalities. Use structural semantics and test the supported input and output paths. |
+| Research coverage, prioritisation or functional access needs | [Accessibility Demographics](https://github.com/Double-FW/Accessibility_Demographics) | Select outcome-based participant segments and document coverage gaps. Keep population estimates separate from evidence about this service. |
+| AI influences a public-service outcome | [EU AI Act accessibility, disability rights and delivery](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery) | Identify the system role, applicable duties, oversight and evidence owners. Escalate rights-impacting or unresolved decisions to the service owner. |
+| The service operates across jurisdictions | [Global accessibility regulatory requirements](https://github.com/Double-FW/Global_Accessiblity_Regulatory_Requirements) | Map jurisdictions, service scope and evidence obligations. Verify applicability and current rules against primary sources. |
+| European public-sector web or mobile services, procurement or monitoring | [EU Web Accessibility Directive and EN 301 549](https://github.com/Double-FW/EU-Web-Accessibility-Directive_EN301549) | Map obligations to the relevant technical tests, evidence and reporting duties. Confirm the applicable edition and local requirements. |
+| Charts, maps or complex graphics convey information | [Accessible charts, graphs and maps](https://github.com/Double-FW/Accessible_Charts_Graphs_and_Maps) | Determine the visual insight, then provide equivalent summaries, values and interactions. Validate that all representations use the same data and filter state. |
+| Type tokens, font fallbacks or brand typography | [Accessible typography for UX and brand systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems) | Check character distinction, script coverage, fallback metrics, line length and user overrides before setting tokens. Test with service content at the smallest and largest supported sizes. |
+| Conversational routing, assistance or an automated service entry point | [Accessible chatbots](https://github.com/Double-FW/Accessible-Chatbots) | Apply conversation semantics, status announcements, interruption recovery and a usable handoff to a person. |
+| Long forms, interruption, confirmation or task recovery | [Cognitive UX design](https://github.com/Double-FW/Cognitive-UX-Design) | Reduce recall demands with plain instructions, visible progress, review and recoverable state. Evaluate whether returning users can resume confidently. |
+| Confirmations, invitations, recovery or notifications delivered by email | [Accessible email design](https://github.com/Double-FW/Accessible-Email-Design) | Specify meaningful subject, text and links, accessible reading order and equivalent instructions on the service. Test the handoff in supported email clients. |
+| Personal attributes, disability information, identifiers or training evidence | [Data ethics and disability](https://github.com/Double-FW/Data_Ethics_and_Disability) | Record purpose, minimisation, access and retention. Use synthetic data for fixtures and keep disclosures, raw identifiers and live user records out of training. |
+
+## Licence
+
+See [LICENSE](LICENSE) for original work in this repository. The underlying public-domain material carries its existing CC0 dedication.
