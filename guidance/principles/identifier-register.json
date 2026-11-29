@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "id": "PSDS-DOC-0001",
+      "title": "Design principles",
+      "path": "guidance/principles/design-principles.md"
+    },
+    {
+      "id": "PSDS-DOC-0002",
+      "title": "Using a design system",
+      "path": "guidance/principles/using-a-design-system.md"
+    },
+    {
+      "id": "PSDS-DOC-0003",
+      "title": "Trauma-informed and cognitive design",
+      "path": "guidance/principles/trauma-informed-and-cognitive-design.md"
+    },
+    {
+      "id": "PSDS-DOC-0004",
+      "title": "Integrated accessibility",
+      "path": "guidance/principles/integrated-accessibility.md"
+    },
+    {
+      "id": "PSDS-DOC-0005",
+      "title": "Strategies in accessibility testing",
+      "path": "guidance/principles/strategies-in-accessibility-testing.md"
+    },
+    {
+      "id": "PSDS-DOC-0006",
+      "title": "Testing techniques",
+      "path": "guidance/principles/testing-techniques.md"
+    },
+    {
+      "id": "PSDS-REQ-0001",
+      "title": "Honour the reminder choice",
+      "path": "guidance/principles/trauma-informed-and-cognitive-design.md",
+      "document_id": "PSDS-DOC-0003",
+      "anchor": "psds-req-0001-honour-the-reminder-choice",
+      "decision_id": "psds-optional-draft-reminder"
+    },
+    {
+      "id": "PSDS-REQ-0002",
+      "title": "Preserve draft recovery",
+      "path": "guidance/principles/trauma-informed-and-cognitive-design.md",
+      "document_id": "PSDS-DOC-0003",
+      "anchor": "psds-req-0002-preserve-draft-recovery",
+      "decision_id": "psds-optional-draft-reminder"
+    },
+    {
+      "id": "PSDS-TEST-0001",
+      "title": "Verify reminder delivery",
+      "path": "guidance/principles/testing-techniques.md",
+      "document_id": "PSDS-DOC-0006",
+      "anchor": "psds-test-0001-verify-reminder-delivery",
+      "verifies": "PSDS-REQ-0001"
+    },
+    {
+      "id": "PSDS-TEST-0002",
+      "title": "Verify draft recovery",
+      "path": "guidance/principles/testing-techniques.md",
+      "document_id": "PSDS-DOC-0006",
+      "anchor": "psds-test-0002-verify-draft-recovery",
+      "verifies": "PSDS-REQ-0002"
+    },
+    {
+      "id": "psds-optional-draft-reminder",
+      "title": "How can someone decline a reminder and still return to a saved draft?",
+      "path": "guidance/principles/trauma-informed-and-cognitive-design.md",
+      "document_id": "PSDS-DOC-0003",
+      "anchor": "make-pausing-safe"
+    }
+  ]
+}

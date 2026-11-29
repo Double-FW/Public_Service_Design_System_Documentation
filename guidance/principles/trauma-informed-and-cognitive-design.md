@@ -1,5 +1,7 @@
 # Trauma-informed and cognitive design
 
+Document ID: `PSDS-DOC-0003`
+
 Someone looking for housing, arranging care or telling an organisation about a death may have little time, privacy or energy. Make it easy to find the right information, decide what to share and understand what happens next. Offer this support to everyone. People should be able to use it without explaining their circumstances or disclosing a diagnosis.
 
 ## Help people find the right route
@@ -15,6 +17,16 @@ Use short sections with descriptive headings. Keep instructions beside the quest
 ## Make pausing safe
 
 Tell people whether work is saved, where they can return and when a draft expires. On return, show what is complete and the next action. On a shared device, saving a sensitive draft or sending a reminder can expose someone's circumstances. Explain the choices before saving or sending, including what appears in the message. Offer a way to continue without a reminder. [Progress easily](../patterns/complete-a-complex-form/progress-easily.md)
+
+For services adopting the optional reminder decision (`psds-optional-draft-reminder`), both requirements apply.
+
+#### PSDS-REQ-0001 Honour the reminder choice
+
+When someone declines an optional draft reminder, the service must suppress delivery.
+
+#### PSDS-REQ-0002 Preserve draft recovery
+
+After declining, the person must still be able to return to their saved answers, recognise the draft as unsubmitted and identify the next step.
 
 Use the person’s choice about reminders to plan a test of both the return journey and the delivery system. [Plan a shared-device reminder test](strategies-in-accessibility-testing.md#plan-a-shared-device-reminder-test)
 

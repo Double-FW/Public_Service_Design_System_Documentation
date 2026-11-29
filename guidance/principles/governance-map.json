@@ -27,7 +27,12 @@
       ],
       "verification_method": "Exercise both reminder choices with fictional drafts and inspect the return journey and test delivery log.",
       "expected_evidence": "Record the observed delivery outcome for each choice and whether the returning user could identify the draft and next action.",
-      "data_handling": "Use fictional contact details and a test delivery channel. Keep personal disclosures out of evidence."
+      "data_handling": "Use fictional contact details and a test delivery channel. Keep personal disclosures out of evidence.",
+      "source_document_id": "PSDS-DOC-0003",
+      "requirement_ids": [
+        "PSDS-REQ-0001",
+        "PSDS-REQ-0002"
+      ]
     }
   ]
 }

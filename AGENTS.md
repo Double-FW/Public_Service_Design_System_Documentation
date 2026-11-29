@@ -37,3 +37,11 @@ Read the [governance map](guidance/principles/governance-map.json) when importin
 | Long forms, interruption, confirmation or task recovery | [Cognitive UX design](https://github.com/Double-FW/Cognitive-UX-Design) | Reduce recall demands with plain instructions, visible progress, review and recoverable state. Evaluate whether returning users can resume confidently. |
 | Confirmations, invitations, recovery or notifications delivered by email | [Accessible email design](https://github.com/Double-FW/Accessible-Email-Design) | Specify meaningful subject, text and links, accessible reading order and equivalent instructions on the service. Test the handoff in supported email clients. |
 | Personal attributes, disability information, identifiers or training evidence | [Data ethics and disability](https://github.com/Double-FW/Data_Ethics_and_Disability) | Record purpose, minimisation, access and retention. Use synthetic data for fixtures and keep disclosures, raw identifiers and live user records out of training. |
+
+## Stable identifiers
+
+Resolve the six principles guides and the optional reminder pilot through the [identifier register](guidance/principles/identifier-register.json). Record the local adoption decision, imported Git commit, test ID, build and observed outcome. Resolve historical evidence at its recorded revision. Keep external criteria and versions separate.
+
+Keep identifiers through renames and clarifications. For materially different obligations or outcomes allocate a fresh identifier. Retain the retired source entry with a retirement note and successor ID. Requirements from the reminder pilot apply when the service adopts the decision. Ordinary examples remain part of their guide.
+
+Run `node scripts/principle-ids.mjs` from the repository root to regenerate the register. Run it with `--check` to check for drift.
