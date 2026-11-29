@@ -194,6 +194,8 @@ public service websites need clear and consistent headings, highly legible body 
 
 Stating validation requirements up front, with live feedback, means users won’t be left guessing.
 
+Browse the [component semantics contracts](../templates/component-semantics-contract.md#component-contract-directory) for expected behaviour and verification scenarios.
+
 ## Accessibility tests
 
 These are suggested checks for the integrated design.

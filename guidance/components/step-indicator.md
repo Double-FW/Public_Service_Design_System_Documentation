@@ -476,6 +476,24 @@ The design system tested the step indicator component for accessibility. You sho
 - **Package usage:** `@forward "ds-step-indicator";`
 - **Dependencies:** `service-design-system-fonts`, `service-design-system-helpers`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Know where an application stands. Source: PSDS-DOC-0046 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Represent stages as an ordered list and expose the current step and status in text. Keep navigation separate unless a stage is a genuine link.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Reach the next stage | Update the current step, page heading and progress text together. | Exercise this scenario in the host service and compare the observed result. |
+| Return to an earlier stage | The indicator reflects the actual stage and the person can distinguish completed and remaining work. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0454](#psds-test-0454) — Screen reader announces steps in the same order they appear on the page.
+- [PSDS-TEST-0455](#psds-test-0455) — Screen reader announces step indicator list and status.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

@@ -834,6 +834,24 @@ Like an extended header, an extended header with a megamenu allows for the inclu
 - **Package usage:** `@forward "ds-header";`
 - **Dependencies:** `service-design-system-fonts`, `service-design-system-helpers`, `ds-skipnav`, `ds-search`, `ds-button`, `ds-nav`, `ds-accordion`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Find the main service navigation. Source: PSDS-DOC-0024 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a page header and labelled navigation. Give the compact menu button an accessible name and expanded state.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Open the compact navigation | Make the links reachable in a predictable order and indicate the current page. | Exercise this scenario in the host service and compare the observed result. |
+| Close the menu | Return focus to the opener if it was inside the menu and remove hidden controls from navigation. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0238](#psds-test-0238) — Screen reader announces current page.
+- [PSDS-TEST-0239](#psds-test-0239) — Screen reader announces search field purpose.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

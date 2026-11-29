@@ -71,6 +71,24 @@ The design system tested the select component for accessibility. You should test
 - **Package usage:** `@forward "ds-select";`
 - **Dependencies:** `service-design-system-fonts`, `ds-icon`, `ds-input`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose one service area. Source: PSDS-DOC-0043 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a labelled native select with meaningful option text. Make any placeholder distinguishable from a valid choice.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Open and choose an option | The selected value is visible and exposed through the platform control. | Exercise this scenario in the host service and compare the observed result. |
+| Continue or return to edit | The chosen area persists, and changing selection alone avoids unexpected navigation. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0427](#psds-test-0427) — Content doesn’t change until the user takes an action to change it.
+- [PSDS-TEST-0428](#psds-test-0428) — Select components are identified consistently.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

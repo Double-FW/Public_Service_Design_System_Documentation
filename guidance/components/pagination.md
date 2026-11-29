@@ -619,6 +619,24 @@ The Pagination component includes seven equal-sized, equally spaced **slots** ar
 - **Package usage:** `@forward "ds-pagination";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Move between pages of results. Source: PSDS-DOC-0037 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use named navigation with descriptive page links and identify the current page. Keep unavailable destinations out of the action sequence.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Choose the next page | Results and the current-page indication agree. The person can identify the new results context. | Exercise this scenario in the host service and compare the observed result. |
+| Reach the last page | There is no operable next-page action and earlier pages remain available. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0360](#psds-test-0360) — Screen reader announces paginated links in logical order.
+- [PSDS-TEST-0361](#psds-test-0361) — Screen reader announces role values.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

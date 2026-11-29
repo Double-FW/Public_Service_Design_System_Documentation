@@ -51,6 +51,24 @@ A form allows users to enter information into a page.
 
 - Reduce recall demands with plain instructions, visible progress, review and recoverable state. Evaluate whether returning users can resume confidently. [Cognitive UX design](https://github.com/Double-FW/Cognitive-UX-Design)
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Submit a service application. Source: PSDS-DOC-0023 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use labelled fields, legends for related questions and a named submit action. Associate help and errors with the relevant fields.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Submit incomplete answers | Retain valid input and lead the person to an error summary or affected field. | Exercise this scenario in the host service and compare the observed result. |
+| Correct and resubmit | Clear resolved errors and present confirmation when submission succeeds. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0212](#psds-test-0212) — Complete the form using only a keyboard and restore it after a validation error. Logical focus order and previously entered valid values remain available.
+- [PSDS-TEST-0213](#psds-test-0213) — Verify labels, hint text and required states with a screen reader, including any control groups.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 These are suggested checks for the integrated design.

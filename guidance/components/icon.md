@@ -11354,6 +11354,24 @@ Choose a set that covers the actions, status indicators and navigation cues used
 
 Use an accompanying text label for controls when space permits. Mark a redundant SVG as decorative with aria-hidden="true". Give an icon-only control its accessible name on the button or link.
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Recognise an action represented by an icon. Source: PSDS-DOC-0026 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+A decorative icon is hidden from assistive technology. An icon-only action uses a native control named for the action.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Navigate to an icon-only control | Its role and purpose are available without interpreting its shape. | Exercise this scenario in the host service and compare the observed result. |
+| Activate the control | The named action runs through keyboard, pointer or touch and feedback identifies its result. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0250](#psds-test-0250) — Focus indicators are clearly visible on interactive icons.
+- [PSDS-TEST-0251](#psds-test-0251) — Icons provide a text alternative for screen readers when needed.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

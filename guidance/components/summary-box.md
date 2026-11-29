@@ -139,6 +139,24 @@ The design system tested the summary box component for accessibility. You should
 - **Package usage:** `@forward "ds-summary-box";`
 - **Dependencies:** `service-design-system-fonts`, `ds-list`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Find key eligibility conditions. Source: PSDS-DOC-0047 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a descriptive heading and structured content in a labelled region where appropriate. Give any next-step link a meaningful name.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read the summary in isolation | The conditions and next action make sense without surrounding layout. | Exercise this scenario in the host service and compare the observed result. |
+| Follow the next-step link | Keyboard focus is visible and the named destination matches the action. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0462](#psds-test-0462) — Keyboard actions can access all summary box functionality.
+- [PSDS-TEST-0463](#psds-test-0463) — Screen reader announces summary box region.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

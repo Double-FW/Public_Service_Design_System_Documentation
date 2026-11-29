@@ -737,6 +737,24 @@ The design system tested the footer component for accessibility. You should test
 - **Package usage:** `@forward "ds-footer";`
 - **Dependencies:** `service-design-system-fonts`, `ds-layout-grid`, `ds-input`, `ds-form`, `ds-label`, `ds-list`, `ds-button`, `ds-icon`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Find help at the end of the page. Source: PSDS-DOC-0022 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use the page footer landmark with named link groups. In a collapsible footer, use labelled disclosure buttons.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Navigate to the footer | Contact and support links have meaningful names in reading order. | Exercise this scenario in the host service and compare the observed result. |
+| Expand a collapsed group | Expose the group links in place, update expanded state and keep focus on the opener. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0209](#psds-test-0209) — Screen reader focus follows logical content order.
+- [PSDS-TEST-0210](#psds-test-0210) — In the big footer variant, the screen reader announces the button role.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

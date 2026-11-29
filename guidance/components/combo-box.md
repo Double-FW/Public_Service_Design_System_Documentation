@@ -225,6 +225,24 @@ The design system tested the combo box component for accessibility. You should t
 - **Package usage:** `@forward "ds-combo-box";`
 - **Dependencies:** `ds-select`, `ds-icon`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Select a locality from a long list. Source: PSDS-DOC-0017 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Label the editable combobox, expose expansion and associate its listbox. Keep the active suggestion distinct from the committed value.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Type and navigate suggestions | Filtering preserves the query. Arrow keys move the active suggestion and its name is available to assistive technology. | Exercise this scenario in the host service and compare the observed result. |
+| Commit or dismiss | Enter commits the active option. Escape closes the list without silently committing a highlighted option. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0143](#psds-test-0143) — Screen reader announces label, role, value, and state for combo box.
+- [PSDS-TEST-0144](#psds-test-0144) — Screen reader announces a default selection without opening the list.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

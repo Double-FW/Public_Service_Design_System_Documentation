@@ -235,6 +235,24 @@ The design system tested the radio buttons component for accessibility. You shou
 - **Package usage:** `@forward "ds-radio";`
 - **Dependencies:** `service-design-system-fonts`, `ds-fieldset`, `ds-legend`, `ds-input-list`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose one application route. Source: PSDS-DOC-0040 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a named group of native radio buttons with distinct visible labels and one shared field name.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Move among choices with arrow keys | Selection follows native radio behaviour and only one option is checked. | Exercise this scenario in the host service and compare the observed result. |
+| Review before submitting | The question and chosen answer are available together. Changing the choice updates dependent content predictably. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0380](#psds-test-0380) — Screen reader values for radio buttons match screen display.
+- [PSDS-TEST-0381](#psds-test-0381) — Screen reader announces number and focus position inside radio button group.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

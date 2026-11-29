@@ -279,6 +279,24 @@ Reference: [WAI-ARIA](https://www.w3.org/TR/wai-aria-1.1/#alert)
 
 - Specify equivalent cues, actions and state across modalities. Use structural semantics and test the supported input and output paths. [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX)
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Understand a change to an application. Source: PSDS-DOC-0008 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a status message for routine feedback. Reserve an alert for an urgent change. Include the consequence in text.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Trigger a status update | Show and announce the new information once while focus stays on the task. | Exercise this scenario in the host service and compare the observed result. |
+| Review the message later | The person can find the consequence and any recovery action in reading order. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0033](#psds-test-0033) — Screen reader announces role values.
+- [PSDS-TEST-0034](#psds-test-0034) — Status alerts are announced by screen readers.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

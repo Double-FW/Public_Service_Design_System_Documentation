@@ -1100,6 +1100,24 @@ The design system tested the identifier component for accessibility. You should 
 - **Package usage:** `@forward "ds-identifier";`
 - **Dependencies:** `service-design-system-fonts`, `service-design-system-core`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Check the organisation responsible for a service. Source: PSDS-DOC-0027 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a labelled identifier region containing operator text and descriptive links. Give a meaningful logo an appropriate alternative.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Find the region | The person can identify the service provider from text or assistive technology. | Exercise this scenario in the host service and compare the observed result. |
+| Follow the provider link | Its accessible name predicts the organisation or information at the destination. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0266](#psds-test-0266) — Screen reader announces descriptive text for logos.
+- [PSDS-TEST-0267](#psds-test-0267) — Screen reader announces identifier region.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

@@ -73,6 +73,24 @@ The design system tested the tag component for accessibility. You should test yo
 - **Package usage:** `@forward "ds-tag";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Recognise a status or category. Source: PSDS-DOC-0049 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use visible text associated with its item. A static tag adds no keyboard stop. Express status independently of colour.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read the associated item | The status and the item it describes are understandable together. | Exercise this scenario in the host service and compare the observed result. |
+| View at zoom or without colour | The full label remains legible and distinguishable from an action. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0477](#psds-test-0477) — Tag meets colour contrast requirements against the content background.
+- [PSDS-TEST-0478](#psds-test-0478) — Tags are visible and functional when screen is magnified.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

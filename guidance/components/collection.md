@@ -753,6 +753,24 @@ The design system tested the collection component for accessibility. You should 
 - **Package usage:** `@forward "ds-collection";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Find a relevant notice in a collection. Source: PSDS-DOC-0016 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a list of entries. Give each entry a meaningful linked title and keep dates and summaries with their item.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read by list item | The title, date and summary describe the same notice in a useful order. | Exercise this scenario in the host service and compare the observed result. |
+| Follow a title link | The destination is the notice named by the link. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0127](#psds-test-0127) — Collection content is read in the same order that it appears on the page.
+- [PSDS-TEST-0128](#psds-test-0128) — Screen reader provides direct description of links.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

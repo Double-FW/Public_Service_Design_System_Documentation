@@ -2333,6 +2333,24 @@ The design system tested the table component for accessibility. You should test 
 - **Package usage:** `@forward "ds-table";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Compare application fees. Source: PSDS-DOC-0048 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a caption or accessible name, native header cells and associations that preserve row and column context.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read a value with assistive technology | The person can identify its row and column, including after responsive layout changes. | Exercise this scenario in the host service and compare the observed result. |
+| Sort a sortable column | Use a labelled button, expose direction and reorder rows consistently while keeping focus on the sort control. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0473](#psds-test-0473) — The table has a header, and it is associated with the correct table cells.
+- [PSDS-TEST-0474](#psds-test-0474) — Table elements have the appropriate name, role, and state.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

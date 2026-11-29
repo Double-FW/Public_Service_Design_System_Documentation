@@ -134,6 +134,24 @@ The design system tested the date range picker component for accessibility. You 
 - **Package usage:** `@forward "ds-date-range-picker";`
 - **Dependencies:** `ds-date-picker`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose the dates of a stay. Source: PSDS-DOC-0020 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Group distinctly labelled start and end dates. Give each calendar control a name identifying the endpoint.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Choose the two endpoints | Expose both dates and make the active endpoint clear during selection. | Exercise this scenario in the host service and compare the observed result. |
+| Enter an end date before the start | Explain the relationship at the affected fields and retain both entries for correction. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0179](#psds-test-0179) — Screen reader announces date range picker fields and their purpose.
+- [PSDS-TEST-0180](#psds-test-0180) — Screen reader announces date range picker component and date selection status.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

@@ -267,6 +267,24 @@ The design system tested the process list component for accessibility. You shoul
 - **Package usage:** `@forward "ds-process-list";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Understand how to complete a service process. Source: PSDS-DOC-0038 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use an ordered list with a meaningful heading for each stage. Use nested lists only for subordinate tasks.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read the stages in order | Stage names, instructions and subordinate steps stay associated. | Exercise this scenario in the host service and compare the observed result. |
+| Follow a stage action | The link identifies its purpose and the person can return to the process instructions. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0366](#psds-test-0366) — Screen reader announces list name and nested lists.
+- [PSDS-TEST-0367](#psds-test-0367) — Screen reader announces location of process list and order of steps to match visual order on screen.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

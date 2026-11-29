@@ -162,6 +162,24 @@ If your input mask calls for a pattern such as *1A2 B3C*, you would implement th
 
 - **Package usage:** `@forward "ds-input-mask";`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Enter a formatted reference number. Source: PSDS-DOC-0029 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a labelled text input with a persistent format example. Keep its accessible value consistent with the displayed entry.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Type, paste or edit in the middle | The mask accepts supported formats and permits correction without trapping or unexpectedly moving the caret. | Exercise this scenario in the host service and compare the observed result. |
+| Submit an incomplete value | Preserve the entry and explain the missing or invalid part in text. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0289](#psds-test-0289) — Screen readers announce the field’s purpose.
+- [PSDS-TEST-0290](#psds-test-0290) — Instructions and hint text are read by a screen reader.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

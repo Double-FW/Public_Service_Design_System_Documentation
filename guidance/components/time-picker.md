@@ -107,6 +107,24 @@ The design system tested the time picker component for accessibility. You should
 - **Package usage:** `@forward "ds-time-picker";`
 - **Dependencies:** `service-design-system-fonts`, `ds-label`, `ds-hint`, `ds-input`, `ds-combo-box`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose an appointment time. Source: PSDS-DOC-0051 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Label the time field, explain its format and state the applicable time zone where needed. Expose the selected suggestion and typed value.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Type or choose a supported time | The chosen value is unambiguous and both entry routes produce the same service time. | Exercise this scenario in the host service and compare the observed result. |
+| Enter an unavailable time | Preserve the entry, explain the allowed interval and offer a way to choose again. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0497](#psds-test-0497) — Screen reader announces elements to match visual order on screen.
+- [PSDS-TEST-0498](#psds-test-0498) — Screen reader announces time picker component and time selection status.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

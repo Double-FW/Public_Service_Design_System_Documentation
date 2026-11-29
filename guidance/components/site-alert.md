@@ -266,6 +266,24 @@ Reference: [WAI-ARIA](https://www.w3.org/TR/wai-aria-1.1/#alert)
 - **Package usage:** `@forward "ds-site-alert";`
 - **Dependencies:** `ds-alert`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Find out about a service-wide disruption. Source: PSDS-DOC-0045 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a named region with a heading, consequence and route to updates. Choose announcement urgency according to when the message appears.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Load a page during disruption | The message is discoverable early in reading order and gives a concrete next step. | Exercise this scenario in the host service and compare the observed result. |
+| Change the disruption notice during use | Communicate the update once at the appropriate urgency while preserving focus on the current task. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0445](#psds-test-0445) — Screen reader announces site alert region.
+- [PSDS-TEST-0446](#psds-test-0446) — Screen reader announces role values.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

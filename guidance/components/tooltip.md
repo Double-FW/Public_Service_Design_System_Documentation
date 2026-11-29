@@ -218,6 +218,24 @@ The design system tested the tooltip component for accessibility. You should tes
 - **Package usage:** `@forward "ds-tooltip";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Read a short explanation of a control. Source: PSDS-DOC-0052 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Give the trigger an independent accessible name and associate the tooltip as its description. Keep essential instructions available on touch.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Focus or hover the trigger | Reveal the explanation without moving focus. Pointer users can move onto the tooltip and read it. | Exercise this scenario in the host service and compare the observed result. |
+| Dismiss with Escape | Hide the tooltip while focus stays on the trigger and the original action remains available. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0510](#psds-test-0510) — Screen reader announces tooltip content.
+- [PSDS-TEST-0511](#psds-test-0511) — Tooltip content is read in a logical order.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.
