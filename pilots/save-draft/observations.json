@@ -1,0 +1,35 @@
+{
+  "source_revision": "01d721dcdba6f77b00b2c81c6d809e099985d70b",
+  "fixture_sha256": "247171197bff49955b545e3f8da3544a19fe9fa141d7e591f7160ffaa2593fe3",
+  "browser": "Chromium 158.0.8127.0",
+  "builds": {
+    "A": {
+      "declined": {
+        "save_count": 1,
+        "reminder_count": 0,
+        "arrival": "Unsubmitted draft",
+        "recovered": true
+      },
+      "positive_control": {
+        "save_count": 1,
+        "reminder_count": 1,
+        "arrival": "Unsubmitted draft",
+        "recovered": true
+      }
+    },
+    "B": {
+      "declined": {
+        "save_count": 1,
+        "reminder_count": 0,
+        "arrival": "Start a new application",
+        "recovered": false
+      },
+      "positive_control": {
+        "save_count": 1,
+        "reminder_count": 1,
+        "arrival": "Start a new application",
+        "recovered": false
+      }
+    }
+  }
+}

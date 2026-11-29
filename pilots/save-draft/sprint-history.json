@@ -1,0 +1,22 @@
+{
+  "ticket_key": "CHARITY-01/KBD-01/draft-web",
+  "tickets_after_three_imports": 1,
+  "history": {
+    "A": {
+      "owner": "Supplier product manager",
+      "mobile_keyboard": "untested",
+      "current_build": "A",
+      "supplier_save": "pass",
+      "buyer_recovery": "pass",
+      "action": "Test mobile keyboard"
+    },
+    "B": {
+      "owner": "Supplier product manager",
+      "mobile_keyboard": "untested",
+      "current_build": "B",
+      "supplier_save": "pass",
+      "buyer_recovery": "fail",
+      "action": "Fix return link, retest recovery and test mobile keyboard"
+    }
+  }
+}
