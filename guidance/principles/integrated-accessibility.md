@@ -70,6 +70,8 @@ Coverage figures depend on the pages, rules and measures used. In a 2017 public-
 | Interface | Repeat with keyboard, at enlarged text sizes and with colour overrides where supported. Inspect the summary, the affected field and focus. | The summary and error are easy to locate, the affected field is identifiable without colour alone and focus is visible. |
 | Content | Read the message in the summary and beside the field. Check its wording against the label and the information the service actually needs. | Both messages identify the same problem and provide a specific correction in plain language. |
 
+For this form error, the content designer revises the message and the developer fixes the link, focus and error association. The tester repeats the whole correction and submission journey with the revised wording and interaction together. The service owner follows up any remaining barrier.
+
 ## Record evidence and hand off findings
 
 For each check, record the guide and acceptance outcome, the build and test state, the browser, device, input method or assistive technology as applicable, the method used and the result. If the check maps to a standard, include the criterion. Record whether it passed, failed, was not run, was blocked or was inapplicable. Include the reason for a blocked or inapplicable check.
