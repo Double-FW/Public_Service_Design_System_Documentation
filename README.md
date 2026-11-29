@@ -2,9 +2,14 @@
 
 Document ID: `PSDS-DOC-0097`
 
-Design guidance and accessibility checks for public-service websites and applications. Each guide has a stable path and a single title. Component test pages are incorporated into the corresponding guides. The examples use synthetic content and British English.
+Design guidance and accessibility checks for public-service websites and applications. Each guide has a stable document ID. Resolve its path at the revision you are using. Component test pages are incorporated into the corresponding guides. The examples use synthetic content and British English.
 
-Use the [repository identifier register](guidance/identifier-register.json) to look up a document, requirement or test at a particular revision.
+## Start here for agents
+
+1. Pin the repository commit and use the [agent instructions](AGENTS.md) to select the task and scope.
+2. Resolve the stable ID in the [repository identifier register](guidance/identifier-register.json). Open the recorded path and anchor at that same commit.
+3. Read the complete source section. For a component, follow the [component contract directory](guidance/templates/component-semantics-contract.md#component-contract-directory). For verification, retrieve the applicable test procedure, expected outcome and conditions.
+4. Record the observed result against the host build and environment. The [supplier-to-buyer pilot](guidance/vendor-procurement/delivery-checklist.md#executed-pilot--supplier-to-charity-handoff) shows how a result changes between builds.
 
 ## From a decision to evidence
 

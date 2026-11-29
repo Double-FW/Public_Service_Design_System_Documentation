@@ -4,7 +4,7 @@ Document ID: `PSDS-DOC-0098`
 
 ## Scope and retrieval
 
-Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Store the stable document ID and source commit. Resolve paths and anchors at that revision. Keep the H1 with every section retrieved from the same document. Use principle, component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
+Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Store the stable document ID and source commit. Resolve paths and anchors at that revision. Keep the H1 with every section retrieved from the same document. Use principle, component, pattern, template, utility and workflow as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
 
 1. Classify the task by user goal, surface, variant and required behaviour. Retrieve the most specific guide, then follow relevant in-set links for dependencies.
 2. Record source IDs, revision, resolved paths and sections, test conditions, applicability and WCAG criteria where stated. Keep test procedures together with expected results. Keep complete fenced code blocks with their variant heading and any stated dependencies.
@@ -15,6 +15,12 @@ Use guidance/**/*.md as the document set. Use each named Markdown file as the gu
 ## Import principle decisions
 
 Read the [governance map](guidance/principles/governance-map.json) when importing principles into a service governance system. Version 1 covers the shared-device reminder pilot. Resolve paths from the repository root at the revision being imported. Match records by stable ID, record the source commit and map the suggested role to a local decision owner. Keep local approvals and observed test results in the service’s records. An import creates guidance with verification pending. Revisit the local decision when its source or applicability changes.
+
+## Resolve a test and its evidence
+
+Use register titles to locate the source. Before implementing a requirement or assessing a result, read its full source section, including the procedure, expected outcome, applicability and surrounding setup. If an ID, path or anchor fails to resolve at the pinned commit, record the reference and revision, flag the gap to the owner and leave the assessment pending.
+
+For example, follow the [reminder decision](guidance/principles/governance-map.json) to PSDS-REQ-0002. In the repository register, PSDS-TEST-0002 verifies that requirement. Open its [draft recovery procedure](guidance/principles/testing-techniques.md#psds-test-0002-verify-draft-recovery). The [pilot observations](pilots/save-draft/observations.json) record recovery after declining the reminder on build A and failure on build B. Each result belongs to that fixture and build. Record a fresh observation for an adopting service.
 
 ## Procurement and delivery workflows
 
