@@ -1,5 +1,7 @@
 # Input prefix/suffix
 
+Document ID: `PSDS-DOC-0030`
+
 Use input prefixes and suffixes to show symbols or abbreviations that help users enter the right type of information in a form’s text input.
 
 ### Reference implementation
@@ -91,7 +93,7 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 - **Highlight the type of information.** Prefixes and suffixes are useful when there’s a commonly understood symbol or abbreviation for the type of information the user needs to enter. Some common examples include units of measurement (like lbs or ft), symbols (like \$ or %), or even icons (like showing an eye for password visibility).
 
-- **Input cannot include units.** Use prefixes and suffixes if the input refers to a unit or currency amount (like a length or dollar amount), but the user’s input must include digits only, not units or a currency symbol.
+- <a id="psds-req-0015"></a>`PSDS-REQ-0015` **Input cannot include units.** Use prefixes and suffixes if the input refers to a unit or currency amount (like a length or dollar amount), but the user’s input must include digits only, not units or a currency symbol.
 
 - **Reduce mental load.** Adding a prefix or suffix can help the user more quickly understand what kind of information is requested.
 
@@ -150,23 +152,23 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Display is consistent in mobile views.** When you view the input prefix-suffix component on mobile devices, it displays in both portrait and landscape orientation with no loss of functionality.
+- <a id="psds-test-0291"></a>`PSDS-TEST-0291` <a id="psds-req-0314"></a>`PSDS-REQ-0314` **Display is consistent in mobile views.** When you view the input prefix-suffix component on mobile devices, it displays in both portrait and landscape orientation with no loss of functionality.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Colour alone is not used to convey information.** When viewing an input prefix-suffix, you do not have to rely on colour alone to understand part of its meaning.
+- <a id="psds-test-0292"></a>`PSDS-TEST-0292` <a id="psds-req-0315"></a>`PSDS-REQ-0315` **Colour alone is not used to convey information.** When viewing an input prefix-suffix, you do not have to rely on colour alone to understand part of its meaning.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Input prefix suffix meets colour contrast requirements.** When you view the input prefix suffix on a page and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the button background and text is at least 4.5:1.
+- <a id="psds-test-0293"></a>`PSDS-TEST-0293` <a id="psds-req-0316"></a>`PSDS-REQ-0316` **Input prefix suffix meets colour contrast requirements.** When you view the input prefix suffix on a page and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the button background and text is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Input prefix-suffix elements have proper contrast.** When you use a colour contrast analyzer, the contrast between the outline of the text field, text inputs, and icons are at least 3:1 from their respective surrounding backgrounds.
+- <a id="psds-test-0294"></a>`PSDS-TEST-0294` <a id="psds-req-0317"></a>`PSDS-REQ-0317` **Input prefix-suffix elements have proper contrast.** When you use a colour contrast analyzer, the contrast between the outline of the text field, text inputs, and icons are at least 3:1 from their respective surrounding backgrounds.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Labels or instructions are provided.** Clear, concise instructions on the type and format of required data is visible above the input prefix-suffix.
+- <a id="psds-test-0295"></a>`PSDS-TEST-0295` <a id="psds-req-0318"></a>`PSDS-REQ-0318` **Labels or instructions are provided.** Clear, concise instructions on the type and format of required data is visible above the input prefix-suffix.
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)
 
@@ -186,7 +188,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Content remains visible and functional when screen is magnified.** When you zoom in to 200%, text stays in position inside the text field, and the input prefix-suffix icon or text retains its position inside the field.
+- <a id="psds-test-0296"></a>`PSDS-TEST-0296` <a id="psds-req-0319"></a>`PSDS-REQ-0319` **Content remains visible and functional when screen is magnified.** When you zoom in to 200%, text stays in position inside the text field, and the input prefix-suffix icon or text retains its position inside the field.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -202,15 +204,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Field can be accessed with keyboard navigation.** Using only a keyboard, you’re able to tab into and out of the text input field associated with the input prefix-suffix.
+- <a id="psds-test-0297"></a>`PSDS-TEST-0297` <a id="psds-req-0320"></a>`PSDS-REQ-0320` **Field can be accessed with keyboard navigation.** Using only a keyboard, you’re able to tab into and out of the text input field associated with the input prefix-suffix.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Input prefix-suffix does not trap keyboard focus.** When you access the text input area with a keyboard, you can easily move in and out to get to other content.
+- <a id="psds-test-0298"></a>`PSDS-TEST-0298` <a id="psds-req-0321"></a>`PSDS-REQ-0321` **Input prefix-suffix does not trap keyboard focus.** When you access the text input area with a keyboard, you can easily move in and out to get to other content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus indicators are clearly visible.** When you use a keyboard to navigate through the input prefix-suffix, there will be a visible outline or other clear indication around each element where the focus is.
+- <a id="psds-test-0299"></a>`PSDS-TEST-0299` <a id="psds-req-0322"></a>`PSDS-REQ-0322` **Focus indicators are clearly visible.** When you use a keyboard to navigate through the input prefix-suffix, there will be a visible outline or other clear indication around each element where the focus is.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -229,16 +231,16 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Images are hidden from screen readers.** When using a screen reader, you hear no indication nor description of an icon.
+- <a id="psds-test-0300"></a>`PSDS-TEST-0300` <a id="psds-req-0323"></a>`PSDS-REQ-0323` **Images are hidden from screen readers.** When using a screen reader, you hear no indication nor description of an icon.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.1.1 Non-text content](https://www.w3.org/TR/WCAG21/#non-text-content)
 
-- **Screen reader announces text, label or supportive text.** When interacting with the input prefix-suffix with a screen reader, you hear the field labels, text related to the field, and whether or not the field is required.
+- <a id="psds-test-0301"></a>`PSDS-TEST-0301` <a id="psds-req-0324"></a>`PSDS-REQ-0324` **Screen reader announces text, label or supportive text.** When interacting with the input prefix-suffix with a screen reader, you hear the field labels, text related to the field, and whether or not the field is required.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Each icon has a consistent meaning across pages.** When you use a screen reader or view a input prefix-suffix icon, the icon’s meaning is the same across all pages.
+- <a id="psds-test-0302"></a>`PSDS-TEST-0302` <a id="psds-req-0325"></a>`PSDS-REQ-0325` **Each icon has a consistent meaning across pages.** When you use a screen reader or view a input prefix-suffix icon, the icon’s meaning is the same across all pages.
 
   WCAG [3.2.4 Consistent identification](https://www.w3.org/TR/WCAG21/#consistent-identification)

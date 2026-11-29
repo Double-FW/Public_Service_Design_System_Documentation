@@ -1,5 +1,7 @@
 # Header
 
+Document ID: `PSDS-DOC-0024`
+
 A header helps users identify where they are and provides a quick, organised way to reach the main sections of a website.
 
 ## When to use a header component
@@ -838,47 +840,47 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Header content is consistent in mobile views.** When you view the page on a mobile device, the header is visible and works in both portrait and landscape settings.
+- <a id="psds-test-0214"></a>`PSDS-TEST-0214` <a id="psds-req-0237"></a>`PSDS-REQ-0237` **Header content is consistent in mobile views.** When you view the page on a mobile device, the header is visible and works in both portrait and landscape settings.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Text in header meets colour contrast requirements.** When you use a colour contrast checker to view the header, contrast between the text colour and background colour is at least 4.5:1.
+- <a id="psds-test-0215"></a>`PSDS-TEST-0215` <a id="psds-req-0238"></a>`PSDS-REQ-0238` **Text in header meets colour contrast requirements.** When you use a colour contrast checker to view the header, contrast between the text colour and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Search icon in header meets colour contrast requirements.** When you use a colour contrast checker to view the search icon, contrast between the icon and adjacent colours is at least 3:1.
+- <a id="psds-test-0216"></a>`PSDS-TEST-0216` <a id="psds-req-0239"></a>`PSDS-REQ-0239` **Search icon in header meets colour contrast requirements.** When you use a colour contrast checker to view the search icon, contrast between the icon and adjacent colours is at least 3:1.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Current page link has a distinct style.** When viewing the navigation link list, the current page has distinct styling that gives clear visual indication of where you are in the site.
+- <a id="psds-test-0217"></a>`PSDS-TEST-0217` <a id="psds-req-0240"></a>`PSDS-REQ-0240` **Current page link has a distinct style.** When viewing the navigation link list, the current page has distinct styling that gives clear visual indication of where you are in the site.
 
   WCAG [2.4.8 Location](https://www.w3.org/TR/WCAG21/#location)
 
-- **Header appears consistently.** The header appears in the same location on every page of your public service website.
+- <a id="psds-test-0218"></a>`PSDS-TEST-0218` <a id="psds-req-0241"></a>`PSDS-REQ-0241` **Header appears consistently.** The header appears in the same location on every page of your public service website.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [3.2.3 Consistent navigation](https://www.w3.org/TR/WCAG21/#consistent-navigation)
 
-- **The touch target on all interactive elements meets height and width requirements.** The size and spacing of the touch target are at least 24px wide and 24px tall.
+- <a id="psds-test-0219"></a>`PSDS-TEST-0219` <a id="psds-req-0242"></a>`PSDS-REQ-0242` **The touch target on all interactive elements meets height and width requirements.** The size and spacing of the touch target are at least 24px wide and 24px tall.
 
   WCAG [2.5.8 Target Size (WCAG 2.2)](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 
-- **Header is not the only way to navigate the site.** When navigating through the website, you understand there are other options for navigation, such as Search or an HTML site map.
+- <a id="psds-test-0220"></a>`PSDS-TEST-0220` <a id="psds-req-0243"></a>`PSDS-REQ-0243` **Header is not the only way to navigate the site.** When navigating through the website, you understand there are other options for navigation, such as Search or an HTML site map.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.5 Multiple ways](https://www.w3.org/TR/WCAG21/#multiple-ways)
 
-- **You can hover over header content.** When you move the pointer over an active header menu item, the header menu stays open.
+- <a id="psds-test-0221"></a>`PSDS-TEST-0221` <a id="psds-req-0244"></a>`PSDS-REQ-0244` **You can hover over header content.** When you move the pointer over an active header menu item, the header menu stays open.
 
   WCAG [1.4.13 Content on hover or focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus)
 
-- **Header menu can be dismissed without moving the mouse or keyboard focus away.** When you press the escape key while the header menu is active, the menu closes.
+- <a id="psds-test-0222"></a>`PSDS-TEST-0222` <a id="psds-req-0245"></a>`PSDS-REQ-0245` **Header menu can be dismissed without moving the mouse or keyboard focus away.** When you press the escape key while the header menu is active, the menu closes.
 
   WCAG [1.4.13 Content on hover or focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus)
 
-- **Header menus stay open until they are dismissed.** Header menus close only when you move focus away or press the escape key.
+- <a id="psds-test-0223"></a>`PSDS-TEST-0223` <a id="psds-req-0246"></a>`PSDS-REQ-0246` **Header menus stay open until they are dismissed.** Header menus close only when you move focus away or press the escape key.
 
   WCAG [1.4.13 Content on hover or focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus)
 
@@ -898,11 +900,11 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Header links are visible and functional when screen is magnified.** When you zoom in to 200%, header links are legible and properly sized.
+- <a id="psds-test-0224"></a>`PSDS-TEST-0224` <a id="psds-req-0247"></a>`PSDS-REQ-0247` **Header links are visible and functional when screen is magnified.** When you zoom in to 200%, header links are legible and properly sized.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Header remains visible and functional when screen is magnified.** When you zoom in to 400%, you can still see and use the header menu and navigation, and it doesn’t overlap with or get cut off by any other content.
+- <a id="psds-test-0225"></a>`PSDS-TEST-0225` <a id="psds-req-0248"></a>`PSDS-REQ-0248` **Header remains visible and functional when screen is magnified.** When you zoom in to 400%, you can still see and use the header menu and navigation, and it doesn’t overlap with or get cut off by any other content.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -918,39 +920,39 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Keyboard can access all elements in the header.** When you navigate through the header with a keyboard, you can interact with every element inside it.
+- <a id="psds-test-0226"></a>`PSDS-TEST-0226` <a id="psds-req-0249"></a>`PSDS-REQ-0249` **Keyboard can access all elements in the header.** When you navigate through the header with a keyboard, you can interact with every element inside it.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Header elements do not trap keyboard focus on desktop.** When you navigate with a keyboard in the desktop view, you can easily move into and out of the header.
+- <a id="psds-test-0227"></a>`PSDS-TEST-0227` <a id="psds-req-0250"></a>`PSDS-REQ-0250` **Header elements do not trap keyboard focus on desktop.** When you navigate with a keyboard in the desktop view, you can easily move into and out of the header.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Mobile menu navigation traps header focus.** When you access the header with a mobile device, you will need to take action to close the menu before proceeding to another action.
+- <a id="psds-test-0228"></a>`PSDS-TEST-0228` <a id="psds-req-0251"></a>`PSDS-REQ-0251` **Mobile menu navigation traps header focus.** When you access the header with a mobile device, you will need to take action to close the menu before proceeding to another action.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Keyboard can bypass header and navigation.** When you visit a page using the keyboard, you will find a “skip to main content” link at the top of the page, before the header navigation. The link allows you to navigate past the header and navigation into page content.
+- <a id="psds-test-0229"></a>`PSDS-TEST-0229` <a id="psds-req-0252"></a>`PSDS-REQ-0252` **Keyboard can bypass header and navigation.** When you visit a page using the keyboard, you will find a “skip to main content” link at the top of the page, before the header navigation. The link allows you to navigate past the header and navigation into page content.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.1 Bypass blocks](https://www.w3.org/TR/WCAG21/#bypass-blocks)
 
-- **Focus follows logical content order on desktop.** When you tab through the header with a keyboard, the focus stays in order of the content as intended.
+- <a id="psds-test-0230"></a>`PSDS-TEST-0230` <a id="psds-req-0253"></a>`PSDS-REQ-0253` **Focus follows logical content order on desktop.** When you tab through the header with a keyboard, the focus stays in order of the content as intended.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible.** When you use a keyboard to navigate through the header, there will be a visible outline or other clear indication where the focus is.
+- <a id="psds-test-0231"></a>`PSDS-TEST-0231` <a id="psds-req-0254"></a>`PSDS-REQ-0254` **Focus indicator is clearly visible.** When you use a keyboard to navigate through the header, there will be a visible outline or other clear indication where the focus is.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Header is at least partially visible when focus moves across other interactive elements.** When you use a keyboard and tab across elements in a header, focus on interactive elements may overlay the header, but header will always appear partially visible in background.
+- <a id="psds-test-0232"></a>`PSDS-TEST-0232` <a id="psds-req-0255"></a>`PSDS-REQ-0255` **Header is at least partially visible when focus moves across other interactive elements.** When you use a keyboard and tab across elements in a header, focus on interactive elements may overlay the header, but header will always appear partially visible in background.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.11 Focus Not Obscured (Minimum) (WCAG 2.2)](https://www.w3.org/TR/WCAG22/#focus-not-obscured-minimum)
 
-- **Focus indicator is clearly visible and consistent.** When you use a keyboard to navigate through the header, the focus indicator has the same sizing, contrast and perimeter, regardless of the element selected.
+- <a id="psds-test-0233"></a>`PSDS-TEST-0233` <a id="psds-req-0256"></a>`PSDS-REQ-0256` **Focus indicator is clearly visible and consistent.** When you use a keyboard to navigate through the header, the focus indicator has the same sizing, contrast and perimeter, regardless of the element selected.
 
   WCAG [2.4.13 Focus appearance (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html)
 
@@ -969,30 +971,30 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces header as a navigation landmark.** When you use a screen reader and access the header, “navigation region” is announced.
+- <a id="psds-test-0234"></a>`PSDS-TEST-0234` <a id="psds-req-0257"></a>`PSDS-REQ-0257` **Screen reader announces header as a navigation landmark.** When you use a screen reader and access the header, “navigation region” is announced.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces header elements in logical order.** When you use a screen reader and reach the header, elements will be announced in the order they appear visually.
+- <a id="psds-test-0235"></a>`PSDS-TEST-0235` <a id="psds-req-0258"></a>`PSDS-REQ-0258` **Screen reader announces header elements in logical order.** When you use a screen reader and reach the header, elements will be announced in the order they appear visually.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Magnifying glass icon in the header is only used to indicate “search” in every instance on the site.** When you see or tab to the magnifying glass icon in any header, it will always and only be used to indicate search.
+- <a id="psds-test-0236"></a>`PSDS-TEST-0236` <a id="psds-req-0259"></a>`PSDS-REQ-0259` **Magnifying glass icon in the header is only used to indicate “search” in every instance on the site.** When you see or tab to the magnifying glass icon in any header, it will always and only be used to indicate search.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [3.2.4 Consistent identification](https://www.w3.org/TR/WCAG21/#consistent-identification)
 
-- **Screen reader announces role values.** When you use a screen reader and access a button or text input option, you hear that the value of the role. For example: “button”, “text edit”.
+- <a id="psds-test-0237"></a>`PSDS-TEST-0237` <a id="psds-req-0260"></a>`PSDS-REQ-0260` **Screen reader announces role values.** When you use a screen reader and access a button or text input option, you hear that the value of the role. For example: “button”, “text edit”.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
 
-- **Screen reader announces current page.** When landing on any page in the header navigation, the role of “current” is announced.
+- <a id="psds-test-0238"></a>`PSDS-TEST-0238` <a id="psds-req-0261"></a>`PSDS-REQ-0261` **Screen reader announces current page.** When landing on any page in the header navigation, the role of “current” is announced.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
 
-- **Screen reader announces search field purpose.** When you use a screen reader and access a search field in a header, you can hear that you are able to edit what is in the search field. Note: Messaging varies, depending on which screen reader you use.
+- <a id="psds-test-0239"></a>`PSDS-TEST-0239` <a id="psds-req-0262"></a>`PSDS-REQ-0262` **Screen reader announces search field purpose.** When you use a screen reader and access a search field in a header, you can hear that you are able to edit what is in the search field. Note: Messaging varies, depending on which screen reader you use.
 
   WCAG [1.3.5 Identify input purpose](https://www.w3.org/TR/WCAG21/#identify-input-purpose)

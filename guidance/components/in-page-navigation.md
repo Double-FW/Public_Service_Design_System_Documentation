@@ -1,5 +1,7 @@
 # In-page navigation
 
+Document ID: `PSDS-DOC-0028`
+
 The in-page navigation allows navigation to specific sections on a lengthy content page
 
 ## About the in-page navigation component
@@ -619,9 +621,9 @@ The design system tested the in-page navigation component for accessibility. You
 
 Implementing the in-page navigation component requires a few additions and adjustments to your page’s markup.
 
-- A wrapper `div` with the class `ds-in-page-nav-container` must surround the `main` element of your page.
+- <a id="psds-req-0011"></a>`PSDS-REQ-0011` A wrapper `div` with the class `ds-in-page-nav-container` must surround the `main` element of your page.
 
-- A new sibling `aside` with the class `ds-in-page-nav` must precede the `main` element.
+- <a id="psds-req-0012"></a>`PSDS-REQ-0012` A new sibling `aside` with the class `ds-in-page-nav` must precede the `main` element.
 
   The following is an example of the minimum markup your page would need to implement the in-page navigation component:
 
@@ -634,7 +636,7 @@ Implementing the in-page navigation component requires a few additions and adjus
   </div>
   ```
 
-- **Initialisation properties.** You can customise how the component builds during initialisation by adding any of the following properties to the `ds-in-page-nav` element. These properties must be set *before* the component is initialized.
+- <a id="psds-req-0013"></a>`PSDS-REQ-0013` **Initialisation properties.** You can customise how the component builds during initialisation by adding any of the following properties to the `ds-in-page-nav` element. These properties must be set *before* the component is initialized.
 
 - **Custom main content region selector.** The main content selector property (`data-main-content-selector`) allows you to define which element the component will look in to pull its list of headings. Set the property’s value to the `class` or `id` of your page’s main content region (for example, `data-main-content-selector=".main-content"` or `data-main-content-selector="#main-content"`). By default, the component will pull headings from the `<main>` element.
 
@@ -691,19 +693,19 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **In-page navigation adjusts on mobile.** When you rotate between portrait mode and landscape mode on a mobile device, in-page navigation is not restricted to a single view.
+- <a id="psds-test-0268"></a>`PSDS-TEST-0268` <a id="psds-req-0291"></a>`PSDS-REQ-0291` **In-page navigation adjusts on mobile.** When you rotate between portrait mode and landscape mode on a mobile device, in-page navigation is not restricted to a single view.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Colour is not the only method used to convey in-page navigation link states.** When you view the in-page navigation links, you can read text to understand what page you are on. There may also be underlining missing to indicate you are on the current page.
+- <a id="psds-test-0269"></a>`PSDS-TEST-0269` <a id="psds-req-0292"></a>`PSDS-REQ-0292` **Colour is not the only method used to convey in-page navigation link states.** When you view the in-page navigation links, you can read text to understand what page you are on. There may also be underlining missing to indicate you are on the current page.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **In-page navigation text and background meet colour contrast requirements.** When you use a colour contrast checker to view the in-page navigation, contrast between the text and background colours is at least 4.5:1.
+- <a id="psds-test-0270"></a>`PSDS-TEST-0270` <a id="psds-req-0293"></a>`PSDS-REQ-0293` **In-page navigation text and background meet colour contrast requirements.** When you use a colour contrast checker to view the in-page navigation, contrast between the text and background colours is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Navigation links clearly indicate location on the website.** When you view the in-page navigation, there is distinct styling that gives clear visual indication of where you are on the page. When using a screen reader, you will hear “current” as the indicator for location.
+- <a id="psds-test-0271"></a>`PSDS-TEST-0271` <a id="psds-req-0294"></a>`PSDS-REQ-0294` **Navigation links clearly indicate location on the website.** When you view the in-page navigation, there is distinct styling that gives clear visual indication of where you are on the page. When using a screen reader, you will hear “current” as the indicator for location.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -725,7 +727,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **In-page navigation text and links are visible and functional when screen is magnified.** When you zoom in to 200%, in-page links are still readable and legible and properly sized.
+- <a id="psds-test-0272"></a>`PSDS-TEST-0272` <a id="psds-req-0295"></a>`PSDS-REQ-0295` **In-page navigation text and links are visible and functional when screen is magnified.** When you zoom in to 200%, in-page links are still readable and legible and properly sized.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -741,23 +743,23 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Keyboard can access all in-page navigation links.** When you navigate through the in-page navigation with a keyboard, you can interact with every link inside it.
+- <a id="psds-test-0273"></a>`PSDS-TEST-0273` <a id="psds-req-0296"></a>`PSDS-REQ-0296` **Keyboard can access all in-page navigation links.** When you navigate through the in-page navigation with a keyboard, you can interact with every link inside it.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **In-page navigation content does not trap keyboard focus.** When you tab through in-page navigation links with a keyboard, you can easily move into and out to get to other content.
+- <a id="psds-test-0274"></a>`PSDS-TEST-0274` <a id="psds-req-0297"></a>`PSDS-REQ-0297` **In-page navigation content does not trap keyboard focus.** When you tab through in-page navigation links with a keyboard, you can easily move into and out to get to other content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus follows logical content order.** When you tab through the in-page navigation with a keyboard, the focus on the links moves in logical order in relation to the other links there.
+- <a id="psds-test-0275"></a>`PSDS-TEST-0275` <a id="psds-req-0298"></a>`PSDS-REQ-0298` **Focus follows logical content order.** When you tab through the in-page navigation with a keyboard, the focus on the links moves in logical order in relation to the other links there.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible for in-page navigation.** When you use a keyboard to tab into the in-page navigation, there will be a visible outline or other clear indication of focus on links.
+- <a id="psds-test-0276"></a>`PSDS-TEST-0276` <a id="psds-req-0299"></a>`PSDS-REQ-0299` **Focus indicator is clearly visible for in-page navigation.** When you use a keyboard to tab into the in-page navigation, there will be a visible outline or other clear indication of focus on links.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Heading order is the same as displayed on the page.** When you use the keyboard to access in-page navigation, headings are nested appropriately and match the header order as they appear on the page.
+- <a id="psds-test-0277"></a>`PSDS-TEST-0277` <a id="psds-req-0300"></a>`PSDS-REQ-0300` **Heading order is the same as displayed on the page.** When you use the keyboard to access in-page navigation, headings are nested appropriately and match the header order as they appear on the page.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -778,21 +780,21 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces in-page navigation region.** When using a screen reader to access the in-page navigation, you hear “complementary navigation region” or “complementary landmark”, identifying the navigation pane.
+- <a id="psds-test-0278"></a>`PSDS-TEST-0278` <a id="psds-req-0301"></a>`PSDS-REQ-0301` **Screen reader announces in-page navigation region.** When using a screen reader to access the in-page navigation, you hear “complementary navigation region” or “complementary landmark”, identifying the navigation pane.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces links in logical order.** When you use a screen reader and reach in-page navigation links, they will be announced in the order that matches the order of content on the page.
+- <a id="psds-test-0279"></a>`PSDS-TEST-0279` <a id="psds-req-0302"></a>`PSDS-REQ-0302` **Screen reader announces links in logical order.** When you use a screen reader and reach in-page navigation links, they will be announced in the order that matches the order of content on the page.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader provides clear description of links.** When you navigate to the in-page navigation with a screen reader, link titles are read aloud and match the text seen on screen.
+- <a id="psds-test-0280"></a>`PSDS-TEST-0280` <a id="psds-req-0303"></a>`PSDS-REQ-0303` **Screen reader provides clear description of links.** When you navigate to the in-page navigation with a screen reader, link titles are read aloud and match the text seen on screen.
 
   WCAG [2.4.4 Link purpose (in context)](https://www.w3.org/TR/WCAG21/#link-purpose-in-context)
 
-- **Link text provides direct location description.** You can read the text of any link in the in-page navigation to understand where the link will take you.
+- <a id="psds-test-0281"></a>`PSDS-TEST-0281` <a id="psds-req-0304"></a>`PSDS-REQ-0304` **Link text provides direct location description.** You can read the text of any link in the in-page navigation to understand where the link will take you.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

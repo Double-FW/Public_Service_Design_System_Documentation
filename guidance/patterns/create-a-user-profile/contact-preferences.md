@@ -1,5 +1,7 @@
 # Contact preferences
 
+Document ID: `PSDS-DOC-0060`
+
 The contact preferences design pattern allows users to easily indicate how they would like to be contacted in the future.
 
 ## About this pattern
@@ -129,5 +131,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Select and change each offered contact channel using keyboard and screen reader. The current state and any conditional contact fields are available.
-2. Remove an optional contact preference and save. The selection can be withdrawn without other profile values being reset.
+1. <a id="psds-test-0528"></a>`PSDS-TEST-0528` Select and change each offered contact channel using keyboard and screen reader. The current state and any conditional contact fields are available.
+2. <a id="psds-test-0529"></a>`PSDS-TEST-0529` Remove an optional contact preference and save. The selection can be withdrawn without other profile values being reset.

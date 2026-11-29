@@ -1,5 +1,7 @@
 # List
 
+Document ID: `PSDS-DOC-0033`
+
 A list organises information into discrete sequential sections.
 
 ### Reference implementation
@@ -128,7 +130,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Text retains functionality when screen is magnified.** When you zoom into 200%, you can still see all list content.
+- <a id="psds-test-0319"></a>`PSDS-TEST-0319` <a id="psds-req-0342"></a>`PSDS-REQ-0342` **Text retains functionality when screen is magnified.** When you zoom into 200%, you can still see all list content.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -147,18 +149,18 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces list.** When you listen to a list with a screen reader, the screen reader announces that it is a list and tells you how many items are in the list. For example, “List; four items.”
+- <a id="psds-test-0320"></a>`PSDS-TEST-0320` <a id="psds-req-0343"></a>`PSDS-REQ-0343` **Screen reader announces list.** When you listen to a list with a screen reader, the screen reader announces that it is a list and tells you how many items are in the list. For example, “List; four items.”
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces list items in the correct order.** When you listen to a list with a screen reader, the screen reader announces list items in the same order that they appear on the screen (e.g., top to bottom for English pages).
+- <a id="psds-test-0321"></a>`PSDS-TEST-0321` <a id="psds-req-0344"></a>`PSDS-REQ-0344` **Screen reader announces list items in the correct order.** When you listen to a list with a screen reader, the screen reader announces list items in the same order that they appear on the screen (e.g., top to bottom for English pages).
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader correctly reads unordered lists.** When you listen to an unordered list with a screen reader, you hear “bullet item name” or “bullet” before each list item.
+- <a id="psds-test-0322"></a>`PSDS-TEST-0322` <a id="psds-req-0345"></a>`PSDS-REQ-0345` **Screen reader correctly reads unordered lists.** When you listen to an unordered list with a screen reader, you hear “bullet item name” or “bullet” before each list item.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader correctly reads ordered lists.** When you listen to an ordered list with a screen reader, you hear the number announced before each list item (e.g., “Two; list item text”).
+- <a id="psds-test-0323"></a>`PSDS-TEST-0323` <a id="psds-req-0346"></a>`PSDS-REQ-0346` **Screen reader correctly reads ordered lists.** When you listen to an ordered list with a screen reader, you hear the number announced before each list item (e.g., “Two; list item text”).
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)

@@ -1,5 +1,7 @@
 # Input mask
 
+Document ID: `PSDS-DOC-0029`
+
 An input mask is a string expression that constrains input to support valid input values.
 
 ### Reference implementation
@@ -132,7 +134,7 @@ The design system tested the input mask component for accessibility. You should 
 
 ### Using the input mask component
 
-The examples in the Preview section, above, are common input masks, but you can adapt the code to meet the needs of your project. In order to extend the functionality of the input mask, you must include a `placeholder` attribute as the visible input mask, using the underscore `_` to represent a character the user should enter. You may use punctuation literals like `[space]`, `-`, `/`, or `(` to help format your mask, but these literals will not be included in the final submitted value. You also need a related `pattern` attribute on the `input` element, its value expressed as a regular expression that describes the intended format of the input data. Additionally, if the expected input is numeric, make sure to add the `inputmode="numeric"` attribute and setting so the numeric keypad is displayed. For example, an `input` with an input mask of three groups of three numerals, separated with spaces might have the following properties:
+<a id="psds-req-0014"></a>`PSDS-REQ-0014` The examples in the Preview section, above, are common input masks, but you can adapt the code to meet the needs of your project. In order to extend the functionality of the input mask, you must include a `placeholder` attribute as the visible input mask, using the underscore `_` to represent a character the user should enter. You may use punctuation literals like `[space]`, `-`, `/`, or `(` to help format your mask, but these literals will not be included in the final submitted value. You also need a related `pattern` attribute on the `input` element, its value expressed as a regular expression that describes the intended format of the input data. Additionally, if the expected input is numeric, make sure to add the `inputmode="numeric"` attribute and setting so the numeric keypad is displayed. For example, an `input` with an input mask of three groups of three numerals, separated with spaces might have the following properties:
 
     placeholder="___ ___ ___"
     pattern="\d\d\d \d\d\d \d\d\d"
@@ -166,7 +168,7 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Input mask heading is clear and descriptive.** When you view the input mask, the headings and hint text are clear and concise.
+- <a id="psds-test-0282"></a>`PSDS-TEST-0282` <a id="psds-req-0305"></a>`PSDS-REQ-0305` **Input mask heading is clear and descriptive.** When you view the input mask, the headings and hint text are clear and concise.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
@@ -186,7 +188,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Input mask remains visible and functional when screen is magnified.** When you zoom in to 200%, the input mask is still readable, legible, usable and properly sized.
+- <a id="psds-test-0283"></a>`PSDS-TEST-0283` <a id="psds-req-0306"></a>`PSDS-REQ-0306` **Input mask remains visible and functional when screen is magnified.** When you zoom in to 200%, the input mask is still readable, legible, usable and properly sized.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -202,15 +204,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **The input mask is operable using only a keyboard.** Using only a keyboard, you can navigate to the input mask, type in it, and navigate away from it.
+- <a id="psds-test-0284"></a>`PSDS-TEST-0284` <a id="psds-req-0307"></a>`PSDS-REQ-0307` **The input mask is operable using only a keyboard.** Using only a keyboard, you can navigate to the input mask, type in it, and navigate away from it.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Input mask does not trap focus.** When you navigate with a keyboard, you can easily move into and out of the input mask.
+- <a id="psds-test-0285"></a>`PSDS-TEST-0285` <a id="psds-req-0308"></a>`PSDS-REQ-0308` **Input mask does not trap focus.** When you navigate with a keyboard, you can easily move into and out of the input mask.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Tabbing into the input mask doesn’t trigger a change of context.** When using a keyboard to access the input mask, there is no change until you activate it with the enter key or spacebar. For example, entering text doesn’t cause the focus to jump to the next field.
+- <a id="psds-test-0286"></a>`PSDS-TEST-0286` <a id="psds-req-0309"></a>`PSDS-REQ-0309` **Tabbing into the input mask doesn’t trigger a change of context.** When using a keyboard to access the input mask, there is no change until you activate it with the enter key or spacebar. For example, entering text doesn’t cause the focus to jump to the next field.
 
   WCAG [3.2.1 On Focus](https://www.w3.org/TR/WCAG21/#on-focus)
 
@@ -229,18 +231,18 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces field purpose.** When using a screen reader to access the input mask field, you hear the field label, text related to the field, and whether or not the field is required.
+- <a id="psds-test-0287"></a>`PSDS-TEST-0287` <a id="psds-req-0310"></a>`PSDS-REQ-0310` **Screen reader announces field purpose.** When using a screen reader to access the input mask field, you hear the field label, text related to the field, and whether or not the field is required.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Clear feedback is provided.** When you type into the input mask and make a mistake, you receive clear instructions about how to fix your mistake. This feedback should be shown on the page and announced through screen readers.
+- <a id="psds-test-0288"></a>`PSDS-TEST-0288` <a id="psds-req-0311"></a>`PSDS-REQ-0311` **Clear feedback is provided.** When you type into the input mask and make a mistake, you receive clear instructions about how to fix your mistake. This feedback should be shown on the page and announced through screen readers.
 
   WCAG [3.3.3 Error suggestion](https://www.w3.org/TR/WCAG21/#error-suggestion)
 
-- **Screen readers announce the field’s purpose.** When using a screen reader, you hear the purpose of the input mask field. For example, you hear “Enter your this country telephone number.”
+- <a id="psds-test-0289"></a>`PSDS-TEST-0289` <a id="psds-req-0312"></a>`PSDS-REQ-0312` **Screen readers announce the field’s purpose.** When using a screen reader, you hear the purpose of the input mask field. For example, you hear “Enter your this country telephone number.”
 
   WCAG [1.3.5 Identify input purpose](https://www.w3.org/TR/WCAG21/#identify-input-purpose)
 
-- **Instructions and hint text are read by a screen reader.** When you access an input mask with a screen reader, the instructions, example, and hint text are announced. You can also hear if the field is required.
+- <a id="psds-test-0290"></a>`PSDS-TEST-0290` <a id="psds-req-0313"></a>`PSDS-REQ-0313` **Instructions and hint text are read by a screen reader.** When you access an input mask with a screen reader, the instructions, example, and hint text are announced. You can also hear if the field is required.
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)

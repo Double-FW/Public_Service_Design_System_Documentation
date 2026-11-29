@@ -1,5 +1,7 @@
 # Keep a record
 
+Document ID: `PSDS-DOC-0056`
+
 Help users feel confident in their form submission by providing a record to download or print. A printed or downloaded record of their answers provides a reference for future use, and helps users confirm their successful form submission.
 
 ## About this pattern
@@ -111,5 +113,5 @@ Render the record after a successful submission. Provide an accessible download 
 
 These are suggested checks for the integrated design.
 
-1. Submit successfully and find the confirmation, reference and next steps using a screen reader. The confirmation can be revisited through the permitted route.
-2. Download or print the permitted record. Retain meaningful headings and reading order and omit sensitive details that are unnecessary for the record.
+1. <a id="psds-test-0520"></a>`PSDS-TEST-0520` Submit successfully and find the confirmation, reference and next steps using a screen reader. The confirmation can be revisited through the permitted route.
+2. <a id="psds-test-0521"></a>`PSDS-TEST-0521` Download or print the permitted record. Retain meaningful headings and reading order and omit sensitive details that are unnecessary for the record.

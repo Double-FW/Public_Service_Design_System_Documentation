@@ -1,5 +1,7 @@
 # Password reset form
 
+Document ID: `PSDS-DOC-0078`
+
 Reset a password.
 
 ### Reference implementation
@@ -107,5 +109,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Request a reset using synthetic known and unknown accounts. The page provides the same public confirmation and a clear route back to sign-in.
-2. Use a keyboard and screen reader to check the input, error handling, confirmation and pass-through into the reset flow.
+1. <a id="psds-test-0590"></a>`PSDS-TEST-0590` Request a reset using synthetic known and unknown accounts. The page provides the same public confirmation and a clear route back to sign-in.
+2. <a id="psds-test-0591"></a>`PSDS-TEST-0591` Use a keyboard and screen reader to check the input, error handling, confirmation and pass-through into the reset flow.

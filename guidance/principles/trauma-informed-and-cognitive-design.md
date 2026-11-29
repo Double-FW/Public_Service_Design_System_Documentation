@@ -42,11 +42,11 @@ A council page explains funeral support, the application deadline and how to spe
 
 Invite people with relevant lived experience to shape the language, choices and handoffs. Offer a fictional scenario, accessible participation options and the freedom to pause, skip questions or stop. People can evaluate the service without recounting a traumatic event.
 
-- Start from a search result. Can the person find the right service and explain their next step before disclosing personal details?
-- Pause at a sensitive question. Can they tell why it is asked, who will see the answer and what happens if they leave it blank?
-- Interrupt a draft and return later. Can they recognise what was saved, what was submitted and what remains to do?
-- Walk through a handoff with frontline staff using fictional details. Does the receiving team get only the information described to the person? Can the person get help without repeating an account already available to that team?
-- Ask where the person felt uncertain, rushed or exposed. Record the barrier, the change and the result of retesting. Completion alone tells the team little about how the process felt.
+- <a id="psds-test-0577"></a>`PSDS-TEST-0577` Start from a search result. Can the person find the right service and explain their next step before disclosing personal details?
+- <a id="psds-test-0578"></a>`PSDS-TEST-0578` Pause at a sensitive question. Can they tell why it is asked, who will see the answer and what happens if they leave it blank?
+- <a id="psds-test-0579"></a>`PSDS-TEST-0579` Interrupt a draft and return later. Can they recognise what was saved, what was submitted and what remains to do?
+- <a id="psds-test-0580"></a>`PSDS-TEST-0580` Walk through a handoff with frontline staff using fictional details. Does the receiving team get only the information described to the person? Can the person get help without repeating an account already available to that team?
+- <a id="psds-test-0581"></a>`PSDS-TEST-0581` Ask where the person felt uncertain, rushed or exposed. Record the barrier, the change and the result of retesting. Completion alone tells the team little about how the process felt.
 
 ## Further guidance
 

@@ -1,5 +1,7 @@
 # Data visualisations
 
+Document ID: `PSDS-DOC-0018`
+
 Data visualisations help communicate patterns and relationships in a data set.
 
 ## General guidance
@@ -154,7 +156,7 @@ Use this structure for the line or bar view. Render the graphic and the visible 
 
 These are suggested checks for the integrated design.
 
-1. Use keyboard and touch alone to find the same values, trends and filters as a mouse user. No essential value requires hover.
-2. With a screen reader, find the chart title, summary, series, units and data table. Header associations and reading order make the figures interpretable.
-3. Use greyscale and forced colours. Lines or groups remain distinguishable by labels, shape, pattern or line style.
-4. Change a filter and compare chart, summary and table. All representations show the same selection and values.
+1. <a id="psds-test-0145"></a>`PSDS-TEST-0145` Use keyboard and touch alone to find the same values, trends and filters as a mouse user. No essential value requires hover.
+2. <a id="psds-test-0146"></a>`PSDS-TEST-0146` With a screen reader, find the chart title, summary, series, units and data table. Header associations and reading order make the figures interpretable.
+3. <a id="psds-test-0147"></a>`PSDS-TEST-0147` Use greyscale and forced colours. Lines or groups remain distinguishable by labels, shape, pattern or line style.
+4. <a id="psds-test-0148"></a>`PSDS-TEST-0148` Change a filter and compare chart, summary and table. All representations show the same selection and values.

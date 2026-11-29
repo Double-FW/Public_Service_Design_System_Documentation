@@ -1,5 +1,7 @@
 # Tooltip
 
+Document ID: `PSDS-DOC-0052`
+
 A tooltip is a short descriptive message that appears when a user hovers or focuses on an element.
 
 ### Reference implementation
@@ -222,27 +224,27 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to communicate the purpose of the tooltip.** When you view the tooltip, the text, and never colour alone, convey its purpose.
+- <a id="psds-test-0499"></a>`PSDS-TEST-0499` <a id="psds-req-0520"></a>`PSDS-REQ-0520` **Colour is not the only method used to communicate the purpose of the tooltip.** When you view the tooltip, the text, and never colour alone, convey its purpose.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Appropriate colour contrast between tooltip text and background.** When you view the tooltip and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the background and text is at least 4:5:1.
+- <a id="psds-test-0500"></a>`PSDS-TEST-0500` <a id="psds-req-0521"></a>`PSDS-REQ-0521` **Appropriate colour contrast between tooltip text and background.** When you view the tooltip and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the background and text is at least 4:5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Appropriate colour contrast between tooltip and page background.** When you view the tooltip and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the tooltip component itself and any adjacent background content is at least 3:1.
+- <a id="psds-test-0501"></a>`PSDS-TEST-0501` <a id="psds-req-0522"></a>`PSDS-REQ-0522` **Appropriate colour contrast between tooltip and page background.** When you view the tooltip and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the tooltip component itself and any adjacent background content is at least 3:1.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **You can hover over tooltip content.** When you move the pointer over an active tooltip, the tooltip stays open.
+- <a id="psds-test-0502"></a>`PSDS-TEST-0502` <a id="psds-req-0523"></a>`PSDS-REQ-0523` **You can hover over tooltip content.** When you move the pointer over an active tooltip, the tooltip stays open.
 
   WCAG [1.4.13 Content on hover or focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus)
 
-- **Active tooltips can be dismissed without moving the mouse or keyboard focus away from the tooltip trigger.** When you press the `escape` key while the tooltip is active, the tooltip closes.
+- <a id="psds-test-0503"></a>`PSDS-TEST-0503` <a id="psds-req-0524"></a>`PSDS-REQ-0524` **Active tooltips can be dismissed without moving the mouse or keyboard focus away from the tooltip trigger.** When you press the `escape` key while the tooltip is active, the tooltip closes.
 
   WCAG [1.4.13 Content on hover or focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus)
 
-- **Active tooltips stay open until they are dismissed.** Active tooltips close only when you move focus away from the tooltip trigger or press the `escape` key.
+- <a id="psds-test-0504"></a>`PSDS-TEST-0504` <a id="psds-req-0525"></a>`PSDS-REQ-0525` **Active tooltips stay open until they are dismissed.** Active tooltips close only when you move focus away from the tooltip trigger or press the `escape` key.
 
   WCAG [1.4.13 Content on hover or focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus)
 
@@ -262,11 +264,11 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Using zoom does not obstruct the tooltip or other content.** When you zoom to 200%, the tooltip content remains visible and does not overlap with other content.
+- <a id="psds-test-0505"></a>`PSDS-TEST-0505` <a id="psds-req-0526"></a>`PSDS-REQ-0526` **Using zoom does not obstruct the tooltip or other content.** When you zoom to 200%, the tooltip content remains visible and does not overlap with other content.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Tooltip remains visible and functional when screen is magnified.** When you zoom to 200%, you can still read content in the tooltip and surrounding area easily.
+- <a id="psds-test-0506"></a>`PSDS-TEST-0506` <a id="psds-req-0527"></a>`PSDS-REQ-0527` **Tooltip remains visible and functional when screen is magnified.** When you zoom to 200%, you can still read content in the tooltip and surrounding area easily.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -282,15 +284,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Tooltips can be accessed with only a keyboard.** When you tab to an element that has a tooltip, the tooltip activates.
+- <a id="psds-test-0507"></a>`PSDS-TEST-0507` <a id="psds-req-0528"></a>`PSDS-REQ-0528` **Tooltips can be accessed with only a keyboard.** When you tab to an element that has a tooltip, the tooltip activates.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **The tooltip does not trap the user or move the user around the page unwillingly.** When you open a tooltip, you can navigate in and out of the trigger component without difficulty.
+- <a id="psds-test-0508"></a>`PSDS-TEST-0508` <a id="psds-req-0529"></a>`PSDS-REQ-0529` **The tooltip does not trap the user or move the user around the page unwillingly.** When you open a tooltip, you can navigate in and out of the trigger component without difficulty.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus indicator is clearly visible around trigger element.** When you tab into an element with a tooltip, a visible focus indicator appears around that element.
+- <a id="psds-test-0509"></a>`PSDS-TEST-0509` <a id="psds-req-0530"></a>`PSDS-REQ-0530` **Focus indicator is clearly visible around trigger element.** When you tab into an element with a tooltip, a visible focus indicator appears around that element.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -309,10 +311,10 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces tooltip content.** When you focus on the tooltip trigger, the screen reader announces the tooltip content.
+- <a id="psds-test-0510"></a>`PSDS-TEST-0510` <a id="psds-req-0531"></a>`PSDS-REQ-0531` **Screen reader announces tooltip content.** When you focus on the tooltip trigger, the screen reader announces the tooltip content.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Tooltip content is read in a logical order.** When you listen to the tooltip with a screen reader, you first hear the trigger element content, then the tooltip content, followed by the next content on the page.
+- <a id="psds-test-0511"></a>`PSDS-TEST-0511` <a id="psds-req-0532"></a>`PSDS-REQ-0532` **Tooltip content is read in a logical order.** When you listen to the tooltip with a screen reader, you first hear the trigger element content, then the tooltip content, followed by the next content on the page.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)

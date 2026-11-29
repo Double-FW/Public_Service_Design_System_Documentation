@@ -1,5 +1,7 @@
 # Language selector
 
+Document ID: `PSDS-DOC-0031`
+
 The consistent placement, interface, and behaviour of the language selection component allows users to easily find and access content in the language the user is most comfortable in.
 
 ## Language selector pattern guidance
@@ -51,7 +53,7 @@ Give users the ability to select their preferred language when visiting a websit
 
 - **There should be enough colour contrast between the button, the text inside the button, and the background to ensure readability.**
 - **The language of each page should be identified using the HTML lang attribute (`<html lang="en">`, for example).** Please see [H57: Using the language attribute on the HTML element](https://www.w3.org/WAI/WCAG21/Techniques/html/H57.html).
-- **All logically related items/links must be presented as an HTML unordered list.** Please see [H48: Using ol, ul and dl for lists or groups of links](https://www.w3.org/WAI/WCAG21/Techniques/html/H48.html).
+- <a id="psds-req-0016"></a>`PSDS-REQ-0016` **All logically related items/links must be presented as an HTML unordered list.** Please see [H48: Using ol, ul and dl for lists or groups of links](https://www.w3.org/WAI/WCAG21/Techniques/html/H48.html).
 - **Language links should contain a span element with the lang attribute.** Every language link in the language selector dropdown that is different from content of the current page, should be defined using the lang attribute on a `<span>` tag wrapping the relevant text (e.g., `<span lang="es">Hola</span> means Hello.`). Please see [H58: Using language attributes to identify changes in the human language](https://www.w3.org/WAI/WCAG21/Techniques/html/H58.html).
 
 #### Using the language selector with three or more languages component
@@ -133,15 +135,15 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour alone is not used to convey information.** When viewing the language selector, you do not have to rely on colour alone to understand information.
+- <a id="psds-test-0303"></a>`PSDS-TEST-0303` <a id="psds-req-0326"></a>`PSDS-REQ-0326` **Colour alone is not used to convey information.** When viewing the language selector, you do not have to rely on colour alone to understand information.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Language selector meets colour contrast requirements.** When you view the language selector on a page and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the button background and text is at least 4.5:1.
+- <a id="psds-test-0304"></a>`PSDS-TEST-0304` <a id="psds-req-0327"></a>`PSDS-REQ-0327` **Language selector meets colour contrast requirements.** When you view the language selector on a page and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the button background and text is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **The purpose of the language selector is clear.** The button (toggle) or the link in the language dropdown for the language selector clearly indicates that the language of the page will change upon selection.
+- <a id="psds-test-0305"></a>`PSDS-TEST-0305` <a id="psds-req-0328"></a>`PSDS-REQ-0328` **The purpose of the language selector is clear.** The button (toggle) or the link in the language dropdown for the language selector clearly indicates that the language of the page will change upon selection.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
@@ -161,7 +163,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Using zoom does not obstruct the language selector.** When you zoom to 400%, you can see the language selector button and (if applicable) dropdown options. It does not overlap with other content and no scrolling is needed to see the dropdown has opened.
+- <a id="psds-test-0306"></a>`PSDS-TEST-0306` <a id="psds-req-0329"></a>`PSDS-REQ-0329` **Using zoom does not obstruct the language selector.** When you zoom to 400%, you can see the language selector button and (if applicable) dropdown options. It does not overlap with other content and no scrolling is needed to see the dropdown has opened.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -177,19 +179,19 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Content doesn’t change until the user takes an action to change it.** When using a screen reader to navigate to the language selector, if you don’t take a prompted action, the content stays the same.
+- <a id="psds-test-0307"></a>`PSDS-TEST-0307` <a id="psds-req-0330"></a>`PSDS-REQ-0330` **Content doesn’t change until the user takes an action to change it.** When using a screen reader to navigate to the language selector, if you don’t take a prompted action, the content stays the same.
 
   WCAG [3.2.2 On Input](https://www.w3.org/TR/WCAG21/#on-input)
 
-- **All features of the language selector are keyboard operable.** When using a keyboard, you are able to tab into the language selector, arrow down to select an option, and hit enter to select.
+- <a id="psds-test-0308"></a>`PSDS-TEST-0308` <a id="psds-req-0331"></a>`PSDS-REQ-0331` **All features of the language selector are keyboard operable.** When using a keyboard, you are able to tab into the language selector, arrow down to select an option, and hit enter to select.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Language selector does not trap keyboard focus.** When you select elements in the language selector dropdown list with a keyboard, you can easily move in and out to get to other content.
+- <a id="psds-test-0309"></a>`PSDS-TEST-0309` <a id="psds-req-0332"></a>`PSDS-REQ-0332` **Language selector does not trap keyboard focus.** When you select elements in the language selector dropdown list with a keyboard, you can easily move in and out to get to other content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus indicators are clearly visible.** When you use a keyboard to tab into the language selector, the button and dropdown list have a visible outline or other clear indication of focus.
+- <a id="psds-test-0310"></a>`PSDS-TEST-0310` <a id="psds-req-0333"></a>`PSDS-REQ-0333` **Focus indicators are clearly visible.** When you use a keyboard to tab into the language selector, the button and dropdown list have a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -208,18 +210,18 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces elements to match visual order on screen.** When you use a screen reader to tab into the language selector, elements are announced in the same order that they appear on the page.
+- <a id="psds-test-0311"></a>`PSDS-TEST-0311` <a id="psds-req-0334"></a>`PSDS-REQ-0334` **Screen reader announces elements to match visual order on screen.** When you use a screen reader to tab into the language selector, elements are announced in the same order that they appear on the page.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces label, role, and value for the language selector.** When using a screen reader with a language selector, you hear the label of the button, the role and the state. For example, the label is announced as “Languages”, the value is announced as “collapsed” or “expanded”. When tabbing into the language options the number of options in the list is verbalized. For example, “List, with eight items”.
+- <a id="psds-test-0312"></a>`PSDS-TEST-0312` <a id="psds-req-0335"></a>`PSDS-REQ-0335` **Screen reader announces label, role, and value for the language selector.** When using a screen reader with a language selector, you hear the label of the button, the role and the state. For example, the label is announced as “Languages”, the value is announced as “collapsed” or “expanded”. When tabbing into the language options the number of options in the list is verbalized. For example, “List, with eight items”.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
 
-- **Screen reader announces text, label or supportive text.** When interacting with the language selector with a screen reader, you hear the button label and link names for each language.
+- <a id="psds-test-0313"></a>`PSDS-TEST-0313` <a id="psds-req-0336"></a>`PSDS-REQ-0336` **Screen reader announces text, label or supportive text.** When interacting with the language selector with a screen reader, you hear the button label and link names for each language.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Assistive technology can identify the languages used in the language selector.** When using a screen reader to access the language selector, the screen reader is able to determine which language is being announced (example: Español, Arabic). The language is also declared in the code. For example “span lang=”ar” xml:lang=”ar””
+- <a id="psds-test-0314"></a>`PSDS-TEST-0314` <a id="psds-req-0337"></a>`PSDS-REQ-0337` **Assistive technology can identify the languages used in the language selector.** When using a screen reader to access the language selector, the screen reader is able to determine which language is being announced (example: Español, Arabic). The language is also declared in the code. For example “span lang=”ar” xml:lang=”ar””
 
   WCAG [3.1.2 Language of Parts](https://www.w3.org/TR/WCAG21/#language-of-parts)

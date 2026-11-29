@@ -1,5 +1,7 @@
 # Tag
 
+Document ID: `PSDS-DOC-0049`
+
 A tag draws attention to new or categorised content elements.
 
 ### Reference implementation
@@ -77,15 +79,15 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour alone is not used to convey meaning.** When viewing a tag, you never have to rely on colour alone to determine part of its meaning.
+- <a id="psds-test-0475"></a>`PSDS-TEST-0475` <a id="psds-req-0496"></a>`PSDS-REQ-0496` **Colour alone is not used to convey meaning.** When viewing a tag, you never have to rely on colour alone to determine part of its meaning.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Tag content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on a tag, the contrast between the text and background colour is at least 4.5:1.
+- <a id="psds-test-0476"></a>`PSDS-TEST-0476` <a id="psds-req-0497"></a>`PSDS-REQ-0497` **Tag content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on a tag, the contrast between the text and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Tag meets colour contrast requirements against the content background.** When you use ANDI colour contrast analyzer on a tag, the contrast between the tag and surrounding background is at least 3:1.
+- <a id="psds-test-0477"></a>`PSDS-TEST-0477` <a id="psds-req-0498"></a>`PSDS-REQ-0498` **Tag meets colour contrast requirements against the content background.** When you use ANDI colour contrast analyzer on a tag, the contrast between the tag and surrounding background is at least 3:1.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
@@ -105,6 +107,6 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Tags are visible and functional when screen is magnified.** When you zoom in to 200%, you can use the tag components with no loss of information.
+- <a id="psds-test-0478"></a>`PSDS-TEST-0478` <a id="psds-req-0499"></a>`PSDS-REQ-0499` **Tags are visible and functional when screen is magnified.** When you zoom in to 200%, you can use the tag components with no loss of information.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)

@@ -1,5 +1,7 @@
 # Site alert
 
+Document ID: `PSDS-DOC-0045`
+
 A site alert communicates urgent sitewide information.
 
 ## About the site alert component
@@ -270,21 +272,21 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour alone is not used to convey meaning.** When viewing a site alert, you never have to rely on colour alone to determine part of its meaning.
+- <a id="psds-test-0439"></a>`PSDS-TEST-0439` <a id="psds-req-0460"></a>`PSDS-REQ-0460` **Colour alone is not used to convey meaning.** When viewing a site alert, you never have to rely on colour alone to determine part of its meaning.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Site alert content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on the alert, the contrast between the text and background colour is at least 4.5:1.
+- <a id="psds-test-0440"></a>`PSDS-TEST-0440` <a id="psds-req-0461"></a>`PSDS-REQ-0461` **Site alert content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on the alert, the contrast between the text and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **All headings are clear and descriptive.** When you view the site alert, the heading is clear and concise.
+- <a id="psds-test-0441"></a>`PSDS-TEST-0441` <a id="psds-req-0462"></a>`PSDS-REQ-0462` **All headings are clear and descriptive.** When you view the site alert, the heading is clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **The site alert icon has a consistent meaning across pages.** When you use a screen reader or view the page, the site alert’s icon and layout convey similar meaning across all pages where its used.
+- <a id="psds-test-0442"></a>`PSDS-TEST-0442` <a id="psds-req-0463"></a>`PSDS-REQ-0463` **The site alert icon has a consistent meaning across pages.** When you use a screen reader or view the page, the site alert’s icon and layout convey similar meaning across all pages where its used.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -306,7 +308,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Site alert remains visible and functional when screen is magnified.** When you zoom to 400%, you can still read content in the alert and surrounding area easily.
+- <a id="psds-test-0443"></a>`PSDS-TEST-0443` <a id="psds-req-0464"></a>`PSDS-REQ-0464` **Site alert remains visible and functional when screen is magnified.** When you zoom to 400%, you can still read content in the alert and surrounding area easily.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -325,19 +327,19 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces the site alert in logical order.** When you use a screen reader and reach the site alert, the content in the alert follows the visual location on the page and is not announced out of order. Note: By default the site alert should be the first thing heard and coded with `role="alert"` or `aria-live="assertive"`.
+- <a id="psds-test-0444"></a>`PSDS-TEST-0444` <a id="psds-req-0465"></a>`PSDS-REQ-0465` **Screen reader announces the site alert in logical order.** When you use a screen reader and reach the site alert, the content in the alert follows the visual location on the page and is not announced out of order. Note: By default the site alert should be the first thing heard and coded with `role="alert"` or `aria-live="assertive"`.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces site alert region.** When using a screen reader to access a site alert, you hear the role of the region or landmark announced.
+- <a id="psds-test-0445"></a>`PSDS-TEST-0445` <a id="psds-req-0466"></a>`PSDS-REQ-0466` **Screen reader announces site alert region.** When using a screen reader to access a site alert, you hear the role of the region or landmark announced.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.6 Identify purpose](https://www.w3.org/TR/WCAG21/#identify-purpose)
 
-- **Screen reader announces role values.** When you use a screen reader to access a site alert, you hear the appropriate role announced. For example, time-sensitive alerts with `role="alert"` will announce “alert”.
+- <a id="psds-test-0446"></a>`PSDS-TEST-0446` <a id="psds-req-0467"></a>`PSDS-REQ-0467` **Screen reader announces role values.** When you use a screen reader to access a site alert, you hear the appropriate role announced. For example, time-sensitive alerts with `role="alert"` will announce “alert”.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

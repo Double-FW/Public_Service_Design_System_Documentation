@@ -1,5 +1,7 @@
 # Modal
 
+Document ID: `PSDS-DOC-0035`
+
 A modal disables page content and focuses the user’s attention on a single task or message.
 
 ## About the modal component
@@ -351,7 +353,7 @@ The design system tested the modal component for accessibility. You should test 
 
 ### Using the modal component
 
-- **Use unique ids.** Each `.ds-modal` must have a unique `id` so that openers can associate them with their `aria-controls` attribute.
+- <a id="psds-req-0017"></a>`PSDS-REQ-0017` **Use unique ids.** Each `.ds-modal` must have a unique `id` so that openers can associate them with their `aria-controls` attribute.
 
 - **Openers.** A single modal can have multiple openers. Each opener requires `data-open-modal` and `aria-controls=”[modal_id]”` attributes. Openers can be coded as either `<button>` or `<a>` elements. Using `<a>` helps link to modals in the event JavaScript fails.
 
@@ -389,19 +391,19 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Modal is visible in multiple screen orientations.** When you view a modal on mobile, the modal is visible in portrait and landscape views.
+- <a id="psds-test-0336"></a>`PSDS-TEST-0336` <a id="psds-req-0359"></a>`PSDS-REQ-0359` **Modal is visible in multiple screen orientations.** When you view a modal on mobile, the modal is visible in portrait and landscape views.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Modal content meets colour contrast requirements.** When you use a colour contrast checker on modal elements, contrast between text and background colour is at least 4:5.1.
+- <a id="psds-test-0337"></a>`PSDS-TEST-0337` <a id="psds-req-0360"></a>`PSDS-REQ-0360` **Modal content meets colour contrast requirements.** When you use a colour contrast checker on modal elements, contrast between text and background colour is at least 4:5.1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Close icon meets colour contrast requirements.** When you use a colour contrast analyzer to look at the “close” icon, the colour of the “x” to close the modal against the background colour has a contrast of at least 3:1.
+- <a id="psds-test-0338"></a>`PSDS-TEST-0338` <a id="psds-req-0361"></a>`PSDS-REQ-0361` **Close icon meets colour contrast requirements.** When you use a colour contrast analyzer to look at the “close” icon, the colour of the “x” to close the modal against the background colour has a contrast of at least 3:1.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Headings and labels are descriptive.** When you view a modal, headings and interactive elements with labels are clear and concise.
+- <a id="psds-test-0339"></a>`PSDS-TEST-0339` <a id="psds-req-0362"></a>`PSDS-REQ-0362` **Headings and labels are descriptive.** When you view a modal, headings and interactive elements with labels are clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -423,7 +425,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Modal content is visible at 400% zoom.** When you zoom in at 400%, modal content is still visible.
+- <a id="psds-test-0340"></a>`PSDS-TEST-0340` <a id="psds-req-0363"></a>`PSDS-REQ-0363` **Modal content is visible at 400% zoom.** When you zoom in at 400%, modal content is still visible.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -439,31 +441,31 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Active modals can be dismissed without using the mouse.** When a modal is open, you can close it by pressing the escape key or by tabbing to the close button and activating it with “space” or “enter”.
+- <a id="psds-test-0341"></a>`PSDS-TEST-0341` <a id="psds-req-0364"></a>`PSDS-REQ-0364` **Active modals can be dismissed without using the mouse.** When a modal is open, you can close it by pressing the escape key or by tabbing to the close button and activating it with “space” or “enter”.
 
   WCAG [1.4.13 Content on hover or focus](https://www.w3.org/TR/WCAG21/#content-on-hover-or-focus)
 
-- **Modal content elements are accessible using a keyboard.** When you use a keyboard to navigate in a modal, you can interact with all elements and content within the modal.
+- <a id="psds-test-0342"></a>`PSDS-TEST-0342` <a id="psds-req-0365"></a>`PSDS-REQ-0365` **Modal content elements are accessible using a keyboard.** When you use a keyboard to navigate in a modal, you can interact with all elements and content within the modal.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Modal focus stays inside of the modal.** When you use a keyboard to navigate into a modal, focus stays inside the modal until you close the modal.
+- <a id="psds-test-0343"></a>`PSDS-TEST-0343` <a id="psds-req-0366"></a>`PSDS-REQ-0366` **Modal focus stays inside of the modal.** When you use a keyboard to navigate into a modal, focus stays inside the modal until you close the modal.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus returns to the expected element after the modal is closed.** When you use a keyboard to close a modal, focus returns to the element that triggered the modal.
+- <a id="psds-test-0344"></a>`PSDS-TEST-0344` <a id="psds-req-0367"></a>`PSDS-REQ-0367` **Focus returns to the expected element after the modal is closed.** When you use a keyboard to close a modal, focus returns to the element that triggered the modal.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus follows a logical order inside the modal.** When you tab inside a modal with your keyboard, focus on modal interactive elements stays in logical order in relation to other content. The close button is last focusable element.
+- <a id="psds-test-0345"></a>`PSDS-TEST-0345` <a id="psds-req-0368"></a>`PSDS-REQ-0368` **Focus follows a logical order inside the modal.** When you tab inside a modal with your keyboard, focus on modal interactive elements stays in logical order in relation to other content. The close button is last focusable element.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible.** When you use a keyboard to focus in a modal, interactive elements will have a visible outline or other clear indication of focus.
+- <a id="psds-test-0346"></a>`PSDS-TEST-0346` <a id="psds-req-0369"></a>`PSDS-REQ-0369` **Focus indicator is clearly visible.** When you use a keyboard to focus in a modal, interactive elements will have a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Focused content is always visible.** When you use a keyboard to navigate through a modal, the focused element is always at least partially visible.
+- <a id="psds-test-0347"></a>`PSDS-TEST-0347` <a id="psds-req-0370"></a>`PSDS-REQ-0370` **Focused content is always visible.** When you use a keyboard to navigate through a modal, the focused element is always at least partially visible.
 
   WCAG [2.4.11 Focus Not Obscured (Minimum) (WCAG 2.2)](https://www.w3.org/TR/WCAG22/#focus-not-obscured-minimum)
 
@@ -482,10 +484,10 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces modal headings.** When you use a screen reader and navigate through a modal, the modal heading level is announced to indicate the purpose of the modal.
+- <a id="psds-test-0348"></a>`PSDS-TEST-0348` <a id="psds-req-0371"></a>`PSDS-REQ-0371` **Screen reader announces modal headings.** When you use a screen reader and navigate through a modal, the modal heading level is announced to indicate the purpose of the modal.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces modal content in logical order.** When you use a screen reader and navigate through a modal, the announced content matches the visual presentation.
+- <a id="psds-test-0349"></a>`PSDS-TEST-0349` <a id="psds-req-0372"></a>`PSDS-REQ-0372` **Screen reader announces modal content in logical order.** When you use a screen reader and navigate through a modal, the announced content matches the visual presentation.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)

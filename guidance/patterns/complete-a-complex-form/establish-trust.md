@@ -1,5 +1,7 @@
 # Establish trust
 
+Document ID: `PSDS-DOC-0055`
+
 Help users understand the purpose of a form and the time commitment needed to complete it, feel confident they have what they need, and trust that the information they provide will be safeguarded and used responsibly.
 
 ## About this pattern
@@ -166,5 +168,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Before sharing sensitive information, locate the service owner, purpose, help and data-use explanation with keyboard or screen reader.
-2. Simulate an interruption and check that the interface distinguishes saved and unsaved responses using text.
+1. <a id="psds-test-0518"></a>`PSDS-TEST-0518` Before sharing sensitive information, locate the service owner, purpose, help and data-use explanation with keyboard or screen reader.
+2. <a id="psds-test-0519"></a>`PSDS-TEST-0519` Simulate an interruption and check that the interface distinguishes saved and unsaved responses using text.

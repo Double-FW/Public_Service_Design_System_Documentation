@@ -1,5 +1,7 @@
 # Name
 
+Document ID: `PSDS-DOC-0064`
+
 The name pattern makes it as easy as possible for users to enter their name in the format required. This pattern is often used to validate identity and helps collect name elements in the most effective and least intrusive manner possible.
 
 ## About this pattern
@@ -149,5 +151,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Enter single-word, long, hyphenated and accented names and names written in different scripts. Supported names are preserved and redisplayed faithfully.
-2. Complete the form with browser autofill and keyboard only. Labels remain explicit and input order matches the service context.
+1. <a id="psds-test-0539"></a>`PSDS-TEST-0539` Enter single-word, long, hyphenated and accented names and names written in different scripts. Supported names are preserved and redisplayed faithfully.
+2. <a id="psds-test-0540"></a>`PSDS-TEST-0540` Complete the form with browser autofill and keyboard only. Labels remain explicit and input order matches the service context.

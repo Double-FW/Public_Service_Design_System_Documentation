@@ -1,5 +1,7 @@
 # Alert
 
+Document ID: `PSDS-DOC-0008`
+
 An alert keeps users informed of important and sometimes time-sensitive changes.
 
 ### Reference implementation
@@ -233,7 +235,7 @@ Example: Success alert</td>
 <td data-title="Attribute"><code>role="region"</code></td>
 <td data-title="Use Case">Messages that provide information the user would want to be able to easily find, but are not important enough to interrupt user workflow.<br />
 Example: Informative or warning alert<br />
-Note: you must add an appropriate <code>aria-label</code> or <code>aria-labelledby</code> attribute when using this role.</td>
+<a id="psds-req-0003"></a>`PSDS-REQ-0003` Note: you must add an appropriate <code>aria-label</code> or <code>aria-labelledby</code> attribute when using this role.</td>
 </tr>
 </tbody>
 </table>
@@ -283,21 +285,21 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour alone is not used to convey meaning.** When viewing an alert, you never have to rely on colour alone to determine part of its meaning.
+- <a id="psds-test-0026"></a>`PSDS-TEST-0026` <a id="psds-req-0056"></a>`PSDS-REQ-0056` **Colour alone is not used to convey meaning.** When viewing an alert, you never have to rely on colour alone to determine part of its meaning.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Alert content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on the alert, the contrast between the text and background colour is at least 4.5:1.
+- <a id="psds-test-0027"></a>`PSDS-TEST-0027` <a id="psds-req-0057"></a>`PSDS-REQ-0057` **Alert content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on the alert, the contrast between the text and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **All headings are clear and descriptive.** When you view the alert, the heading is clear and concise.
+- <a id="psds-test-0028"></a>`PSDS-TEST-0028` <a id="psds-req-0058"></a>`PSDS-REQ-0058` **All headings are clear and descriptive.** When you view the alert, the heading is clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Each alert and alert icon has a consistent meaning across pages.** When you use a screen reader or view the page, the alert icon and layout mean the same thing across all pages where an alert is used. No other alert or element uses the same icon or layout. For example, when you see a “warning” alert, the exclamation point icon and yellow design, supporting ARIA labels, headings and alt text are solely used to show a warning on the page.
+- <a id="psds-test-0029"></a>`PSDS-TEST-0029` <a id="psds-req-0059"></a>`PSDS-REQ-0059` **Each alert and alert icon has a consistent meaning across pages.** When you use a screen reader or view the page, the alert icon and layout mean the same thing across all pages where an alert is used. No other alert or element uses the same icon or layout. For example, when you see a “warning” alert, the exclamation point icon and yellow design, supporting ARIA labels, headings and alt text are solely used to show a warning on the page.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -319,7 +321,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Alert remains visible and functional when screen is magnified.** When you zoom to 400%, you can still read content in the alert and surrounding area easily.
+- <a id="psds-test-0030"></a>`PSDS-TEST-0030` <a id="psds-req-0060"></a>`PSDS-REQ-0060` **Alert remains visible and functional when screen is magnified.** When you zoom to 400%, you can still read content in the alert and surrounding area easily.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -338,25 +340,25 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces the alert in logical order.** When you use a screen reader and navigate to the alert, the content in the alert follows the visual location on the page.
+- <a id="psds-test-0031"></a>`PSDS-TEST-0031` <a id="psds-req-0061"></a>`PSDS-REQ-0061` **Screen reader announces the alert in logical order.** When you use a screen reader and navigate to the alert, the content in the alert follows the visual location on the page.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces alert region.** When using a screen reader to access an alert, you hear the role of the region or landmark announced.
+- <a id="psds-test-0032"></a>`PSDS-TEST-0032` <a id="psds-req-0062"></a>`PSDS-REQ-0062` **Screen reader announces alert region.** When using a screen reader to access an alert, you hear the role of the region or landmark announced.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.6 Identify purpose](https://www.w3.org/TR/WCAG21/#identify-purpose)
 
-- **Screen reader announces role values.** When you use a screen reader to access an alert, you hear the appropriate role announced. For example, time-sensitive alerts with `role="alert"` will announce “alert”.
+- <a id="psds-test-0033"></a>`PSDS-TEST-0033` <a id="psds-req-0063"></a>`PSDS-REQ-0063` **Screen reader announces role values.** When you use a screen reader to access an alert, you hear the appropriate role announced. For example, time-sensitive alerts with `role="alert"` will announce “alert”.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
 
-- **Status alerts are announced by screen readers.** When triggered, assertive alert (i.e., warning status) content and status message is announced to screen reader users.
+- <a id="psds-test-0034"></a>`PSDS-TEST-0034` <a id="psds-req-0064"></a>`PSDS-REQ-0064` **Status alerts are announced by screen readers.** When triggered, assertive alert (i.e., warning status) content and status message is announced to screen reader users.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

@@ -1,5 +1,7 @@
 # Colour
 
+Document ID: `PSDS-DOC-0084`
+
 Change the colour of text and the background colour of an item.
 
 ## CSS properties
@@ -411,5 +413,5 @@ In the following table, family indicates a specific unquoted system colour famil
 
 These are suggested checks for the integrated design.
 
-1. Check computed foreground and background pairs in each state against the applicable contrast requirement. Verify state remains intelligible without colour.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+1. <a id="psds-test-0607"></a>`PSDS-TEST-0607` Check computed foreground and background pairs in each state against the applicable contrast requirement. Verify state remains intelligible without colour.
+2. <a id="psds-test-0608"></a>`PSDS-TEST-0608` Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.

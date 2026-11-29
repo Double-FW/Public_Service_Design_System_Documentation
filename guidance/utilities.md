@@ -1,5 +1,7 @@
 # Utilities
 
+Document ID: `PSDS-DOC-0096`
+
 Utilities are simple HTML classes typically scoped to a single CSS property, like `border-style` or `background-color`. Utilities can be used additively to style an object from scratch or to override a style defined in component CSS.
 
 ## Introducing utilities
@@ -105,7 +107,7 @@ You can further customise utility output with the design system settings. Add se
 | Utility breakpoints      | "desktop"                           | true                                 | boolean  | Starts at `1024px`. |
 | Utility breakpoints      | "desktop-lg"                        | false                                | boolean  | Starts at `1200px`. |
 | Utility breakpoints      | "widescreen"                        | false                                | boolean  | Starts at `1400px`. |
-| Custom breakpoints       | `$theme-utility-breakpoints-custom` |                                      | map      | Set additional custom mobile-first breakpoints to be output for the utilities. Values must be passed in with `px` values inside a Sass map.   |
+| <a id="psds-req-0032"></a>`PSDS-REQ-0032` Custom breakpoints       | `$theme-utility-breakpoints-custom` |                                      | map      | Set additional custom mobile-first breakpoints to be output for the utilities. Values must be passed in with `px` values inside a Sass map.   |
 | Global colour palettes   | `$global-color-palettes`            |                                      | palettes | Any palettes added to this list will output in the following utilities: `background-color`, `border-color`, `color`, `text-decoration-color`. |
 | Utility settings         | `$[utility-module]-settings`        |                                      | map      | Control the output of a \[utility-module\] and its responsive and state variants.                                                             |
 | Utility settings         | "output"                            | —                                    | boolean  | Output the utility.                                                                                                                           |
@@ -214,5 +216,5 @@ The size of each module will change based on its module settings. For instance, 
 
 These are suggested checks for the integrated design.
 
-1. Use one utility in each intended display state and breakpoint. The computed styling is scoped as intended and reading order and keyboard access remain intact.
-2. Combine the utilities with component styles and verify custom text spacing, zoom and forced colours at the page level.
+1. <a id="psds-test-0656"></a>`PSDS-TEST-0656` Use one utility in each intended display state and breakpoint. The computed styling is scoped as intended and reading order and keyboard access remain intact.
+2. <a id="psds-test-0657"></a>`PSDS-TEST-0657` Combine the utilities with component styles and verify custom text spacing, zoom and forced colours at the page level.

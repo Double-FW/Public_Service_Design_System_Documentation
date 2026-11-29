@@ -1,5 +1,7 @@
 # Typography
 
+Document ID: `PSDS-DOC-0053`
+
 Public-service websites need clear headings, readable body text and controls with legible labels. Use Verdana as the core typeface for headings, body text and interface labels, with the fallback and token settings in [Font size and family](../utilities/font-size-and-family.md#choose-the-family-and-fallback). Check readability with the intended audience, content and language.
 
 ## Typesetting with the design system
@@ -89,13 +91,13 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Text meets colour contrast requirements.** When you view text on a page and use ANDI or a colour contrast analyzer to look at the hex colours, the font colour meets WCAG colour contrast of at least 4.5:1. Large text has a colour contrast ratio of at least 3:1.
+- <a id="psds-test-0512"></a>`PSDS-TEST-0512` <a id="psds-req-0533"></a>`PSDS-REQ-0533` **Text meets colour contrast requirements.** When you view text on a page and use ANDI or a colour contrast analyzer to look at the hex colours, the font colour meets WCAG colour contrast of at least 4.5:1. Large text has a colour contrast ratio of at least 3:1.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Headings are present, appropriate, and follow logical order.** When you view text on a page, headings summarise the content under them and have unique styles. `h1`-`h6` levels are nested in a logical order (e.g., levels don’t get skipped).
+- <a id="psds-test-0513"></a>`PSDS-TEST-0513` <a id="psds-req-0534"></a>`PSDS-REQ-0534` **Headings are present, appropriate, and follow logical order.** When you view text on a page, headings summarise the content under them and have unique styles. `h1`-`h6` levels are nested in a logical order (e.g., levels don’t get skipped).
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -117,6 +119,6 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Text can be resized without loss of information.** When you zoom to 200%, the text format stays consistent, and words don’t get obscured.
+- <a id="psds-test-0514"></a>`PSDS-TEST-0514` <a id="psds-req-0535"></a>`PSDS-REQ-0535` **Text can be resized without loss of information.** When you zoom to 200%, the text format stays consistent, and words don’t get obscured.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)

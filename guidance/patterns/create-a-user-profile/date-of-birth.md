@@ -1,5 +1,7 @@
 # Date of birth
 
+Document ID: `PSDS-DOC-0061`
+
 Date of birth, and other memorable dates, can be an essential piece of information used to validate identity or eligibility for services or benefits. This pattern allows users to enter their date of birth or another memorable date (such as, birth of child, death of loved one) without friction.
 
 ## About this pattern
@@ -147,5 +149,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Enter a valid date and a date with an impossible day. Group labelling identifies the date and the error explains what to correct.
-2. Return to the form after an error. Each day, month and year value stays associated with its label and is restored.
+1. <a id="psds-test-0530"></a>`PSDS-TEST-0530` Enter a valid date and a date with an impossible day. Group labelling identifies the date and the error explains what to correct.
+2. <a id="psds-test-0531"></a>`PSDS-TEST-0531` Return to the form after an error. Each day, month and year value stays associated with its label and is restored.

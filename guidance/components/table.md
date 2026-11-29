@@ -1,5 +1,7 @@
 # Table
 
+Document ID: `PSDS-DOC-0048`
+
 A table shows information in columns and rows.
 
 Tables help logically organise information and group like things together, and they make it easier to understand complex content, as explained on service.example.org. They’re especially useful for showing long lists of sequential or structured content. Users read tables one row or column at a time, making it easy to digest and compare information.
@@ -2267,9 +2269,9 @@ The design system tested the table component for accessibility. You should test 
 - **Simple tables can have up to two rows of headers.** Each header cell should have `scope="col"` or `scope="row"`.
 - **Complex tables have more than two levels of headers.** Each header should have a unique `id` and each data cell should have a `headers` attribute with each related header cell’s `id` listed.
 - **Add title and attribution in a caption.** When adding a title, attribution, or a last-updated date to a table, include it in the `<caption>` tag inside of the `<table>` element.
-- **Add an `aria-live` region to the page when enabling row sorting.** An `aria-live` region immediately following the `<table>` element automatically announces when the sort state changes for visitors using screen readers, but it must be added to the HTML document before load: `<div class="ds-sr-only ds-table__announcement-region" aria-live="polite"></div>`
+- <a id="psds-req-0019"></a>`PSDS-REQ-0019` **Add an `aria-live` region to the page when enabling row sorting.** An `aria-live` region immediately following the `<table>` element automatically announces when the sort state changes for visitors using screen readers, but it must be added to the HTML document before load: `<div class="ds-sr-only ds-table__announcement-region" aria-live="polite"></div>`
 - **Don’t add `aria-label` attributes to sortable column headers.** Enabling row sorting automatically adds `aria-label` attributes to the sortable column headers and their toggle sort buttons via JavaScript. These labels are updated to reflect each column’s current sort state (ascending, descending, or unsorted) whenever sort changes.
-- **Scrollable tables need to be focusable.** When you use the `.ds-table-container--scrollable` variant with a table, you must add the `tabindex="0"` attribute to the scrollable element. This attribute assures that users navigating with a keyboard are able to select and scroll the table. `tabindex="0"` enables focus on elements that do not get focus by default. This attribute does not change the tab order. It places the element in the logical navigation flow.
+- <a id="psds-req-0020"></a>`PSDS-REQ-0020` **Scrollable tables need to be focusable.** When you use the `.ds-table-container--scrollable` variant with a table, you must add the `tabindex="0"` attribute to the scrollable element. This attribute assures that users navigating with a keyboard are able to select and scroll the table. `tabindex="0"` enables focus on elements that do not get focus by default. This attribute does not change the tab order. It places the element in the logical navigation flow.
 
 ### Using the table component
 
@@ -2308,7 +2310,7 @@ The design system tested the table component for accessibility. You should test 
 | ` $theme-table-sorted-header-background-color ` | Defines a background colour for the sorted column header.                                                                                                                                                         |
 | ` $theme-table-sorted-icon-color `              | Defines a fill colour for the activated sort button in a sortable column header. A value of `default` uses either the default text or reverse text colour depending on the sorted column header background color. |
 | ` $theme-table-sorted-stripe-background-color ` | Defines a background colour for the alternating horizontal stripes applied to cells of the sorted column.                                                                                                         |
-| ` $theme-table-sticky-top-offset `              | Defines the top offset for sticky headers. This setting value must include the CSS unit type, for example `10px` or `2rem`.                                                                                       |
+| <a id="psds-req-0021"></a>`PSDS-REQ-0021` ` $theme-table-sticky-top-offset `              | Defines the top offset for sticky headers. This setting value must include the CSS unit type, for example `10px` or `2rem`.                                                                                       |
 | ` $theme-table-stripe-background-color `        | Defines a background colour for alternating horizontal stripes in the striped table variant.                                                                                                                      |
 | ` $theme-table-stripe-text-color `              | Defines a text colour for alternating horizontal stripes in the striped table variant. A value of `default` uses either the default text or reverse text colour depending on the stripe background color.         |
 | ` $theme-table-text-color `                     | Defines a text colour for table cells. A value of `default` uses either the default text or reverse text colour depending on the site background color.                                                           |
@@ -2321,8 +2323,8 @@ The design system tested the table component for accessibility. You should test 
 | `.ds-table--borderless`                       | Removes the outer table borders, retaining only a single bottom border on each row. Best for tables with more text than numbers.                                                                                                                                                                                                                     |
 | `.ds-table--compact`                          | Reduces the row height and vertical spacing to display more table rows within a limited space. Should only be used with dense, numerical data, not text content. Pairs well with scrollable and striped variants, but is not suitable for use with stacked variants.                                                                                 |
 | `.ds-table-container--scrollable > .ds-table` | Add the `ds-table-container--scrollable` class to a container around any `ds-table` to apply a horizontal scrollbar if the columns exceed the available width. Ideal for dense tables with many columns.                                                                                                                                             |
-| `.ds-table--stacked`                          | Stacks the table cells on narrow screens. Ideal for tables that contain more text information than numerical data. If you use this variant, you must ensure there is a `data-label` attribute on each cell of the table that matches the column header.                                                                                              |
-| `.ds-table--stacked-header`                   | Stacks the table cells on narrow screens and visually promotes the first cell of every row into a “header” for that group. Preferred for directories and other lists where the first cell of every row is a name. If you use this variant, you must ensure there is a data-label attribute on each cell of the table that matches the column header. |
+| <a id="psds-req-0022"></a>`PSDS-REQ-0022` `.ds-table--stacked`                          | Stacks the table cells on narrow screens. Ideal for tables that contain more text information than numerical data. If you use this variant, you must ensure there is a `data-label` attribute on each cell of the table that matches the column header.                                                                                              |
+| <a id="psds-req-0023"></a>`PSDS-REQ-0023` `.ds-table--stacked-header`                   | Stacks the table cells on narrow screens and visually promotes the first cell of every row into a “header” for that group. Preferred for directories and other lists where the first cell of every row is a name. If you use this variant, you must ensure there is a data-label attribute on each cell of the table that matches the column header. |
 | `.ds-table--sticky-header`                    | Allows the table header element to stick to the top of the page as the user scrolls. Preferred for long tables with many rows. This variant is not compatible with the scrollable and stacked table variants.                                                                                                                                        |
 | `.ds-table--striped`                          | Applies alternating horizontal striping to help the eye track across table rows. Pairs well with the scrollable variant for tables with many columns.                                                                                                                                                                                                |
 
@@ -2337,11 +2339,11 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to convey meaning in a table.** When viewing the table, you never have to rely on colour alone to understand the table’s meaning.
+- <a id="psds-test-0464"></a>`PSDS-TEST-0464` <a id="psds-req-0485"></a>`PSDS-REQ-0485` **Colour is not the only method used to convey meaning in a table.** When viewing the table, you never have to rely on colour alone to understand the table’s meaning.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Table content meets colour contrast requirements.** When you view the content in a table and use ANDI or a colour contrast analyzer to look at the hex colours, contrast between the table background and text is at least 4.5:1.
+- <a id="psds-test-0465"></a>`PSDS-TEST-0465` <a id="psds-req-0486"></a>`PSDS-REQ-0486` **Table content meets colour contrast requirements.** When you view the content in a table and use ANDI or a colour contrast analyzer to look at the hex colours, contrast between the table background and text is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
@@ -2361,7 +2363,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Table content is visible and functional when screen is magnified.** When you zoom to 200%, content in the table remains visible and does not overlap with other content.
+- <a id="psds-test-0466"></a>`PSDS-TEST-0466` <a id="psds-req-0487"></a>`PSDS-REQ-0487` **Table content is visible and functional when screen is magnified.** When you zoom to 200%, content in the table remains visible and does not overlap with other content.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -2377,15 +2379,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Table elements can be navigated by keyboard without special cues.** When using a keyboard to navigate a table, you can navigate using arrow keys or the tab key with no unexpected instruction.
+- <a id="psds-test-0467"></a>`PSDS-TEST-0467` <a id="psds-req-0488"></a>`PSDS-REQ-0488` **Table elements can be navigated by keyboard without special cues.** When using a keyboard to navigate a table, you can navigate using arrow keys or the tab key with no unexpected instruction.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Table cells do not trap focus.** When using a screen reader and keyboard keystrokes to navigate a table, you can easily navigate in and out of the table cells using only keystrokes.
+- <a id="psds-test-0468"></a>`PSDS-TEST-0468` <a id="psds-req-0489"></a>`PSDS-REQ-0489` **Table cells do not trap focus.** When using a screen reader and keyboard keystrokes to navigate a table, you can easily navigate in and out of the table cells using only keystrokes.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus indicator is clear on interactive items in tables.** When using a keyboard to navigate a table, a focus indicator appears around all interactive elements (e.g., arrows for sorting, links).
+- <a id="psds-test-0469"></a>`PSDS-TEST-0469` <a id="psds-req-0490"></a>`PSDS-REQ-0490` **Focus indicator is clear on interactive items in tables.** When using a keyboard to navigate a table, a focus indicator appears around all interactive elements (e.g., arrows for sorting, links).
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -2404,22 +2406,22 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Table cells are read one at a time and provide context for each cell.** When using a screen reader to navigate a table, the screen reader speaks one cell at a time and explains where each cell is in the table. Tip: When using JAWS, press the `ctrl` + `alt` keys to navigate within the table.
+- <a id="psds-test-0470"></a>`PSDS-TEST-0470` <a id="psds-req-0491"></a>`PSDS-REQ-0491` **Table cells are read one at a time and provide context for each cell.** When using a screen reader to navigate a table, the screen reader speaks one cell at a time and explains where each cell is in the table. Tip: When using JAWS, press the `ctrl` + `alt` keys to navigate within the table.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Table cells are read in logical order.** When using a screen reader to navigate a table, you hear the table cells for an entire row read in the correct order (e.g., from left to right for English) before moving down to the next row.
+- <a id="psds-test-0471"></a>`PSDS-TEST-0471` <a id="psds-req-0492"></a>`PSDS-REQ-0492` **Table cells are read in logical order.** When using a screen reader to navigate a table, you hear the table cells for an entire row read in the correct order (e.g., from left to right for English) before moving down to the next row.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Merged table headers are correctly associated with table cells.** When using a screen reader to navigate a table with merged header cells, you can understand which lower-level data is organised under merged header cells.
+- <a id="psds-test-0472"></a>`PSDS-TEST-0472` <a id="psds-req-0493"></a>`PSDS-REQ-0493` **Merged table headers are correctly associated with table cells.** When using a screen reader to navigate a table with merged header cells, you can understand which lower-level data is organised under merged header cells.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **The table has a header, and it is associated with the correct table cells.** When using a screen reader to navigate a table, you can clearly hear which column header the data falls under.
+- <a id="psds-test-0473"></a>`PSDS-TEST-0473` <a id="psds-req-0494"></a>`PSDS-REQ-0494` **The table has a header, and it is associated with the correct table cells.** When using a screen reader to navigate a table, you can clearly hear which column header the data falls under.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Table elements have the appropriate name, role, and state.** When using a screen reader to navigate a table, the screen reader announces the name and role of interactive elements such as scrolling, sorting, and clicking. For sortable tables, you hear whether the column is sorted and how it is sorted.
+- <a id="psds-test-0474"></a>`PSDS-TEST-0474` <a id="psds-req-0495"></a>`PSDS-REQ-0495` **Table elements have the appropriate name, role, and state.** When using a screen reader to navigate a table, the screen reader announces the name and role of interactive elements such as scrolling, sorting, and clicking. For sortable tables, you hear whether the column is sorted and how it is sorted.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)

@@ -1,12 +1,14 @@
 # Icon
 
+Document ID: `PSDS-DOC-0026`
+
 Icons help communicate meaning, actions, status, or feedback.
 
 ## About the icon component
 
 Icons are simple symbols that attract attention, aid navigation, signal an action, add emphasis, or provide feedback. Icons serve as recognisable cues that users can understand easily — typically without thinking too hard.
 
-Icons must be used consistently across a site or service in order to accomplish their purpose well. For example, using an envelope icon for both email and a mailing address would likely confuse people. Viewers should be able to trust that a certain icon always means the same thing, no matter where it’s used.
+<a id="psds-req-0009"></a>`PSDS-REQ-0009` Icons must be used consistently across a site or service in order to accomplish their purpose well. For example, using an envelope icon for both email and a mailing address would likely confuse people. Viewers should be able to trust that a certain icon always means the same thing, no matter where it’s used.
 
 ### Reference implementation
 
@@ -11276,7 +11278,7 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 ### Usability guidance
 
 - **Combine icons with text.** Only a few icons are consistently understood across the digital-using public of the world, among them home (), print (), and search (). Combine icons with text to improve clarity, and test your icons for recognition and memorability with your particular audience.
-- **Be consistent with icon meaning.** Icons used more than once in an application or site must be used to represent the same thing, and have the same text description in every instance. For example, if an icon of a blank piece of paper means “new document” on most screens, choose a different icon to communicate “reformat document.” Consistency helps people with some cognitive disabilities, helps people who might be distracted or scanning, and creates a better user experience for all.
+- <a id="psds-req-0010"></a>`PSDS-REQ-0010` **Be consistent with icon meaning.** Icons used more than once in an application or site must be used to represent the same thing, and have the same text description in every instance. For example, if an icon of a blank piece of paper means “new document” on most screens, choose a different icon to communicate “reformat document.” Consistency helps people with some cognitive disabilities, helps people who might be distracted or scanning, and creates a better user experience for all.
 - **Combine interactive icons with other components.** If the icon is part of an interactive element, it should be implemented within another functional component. For example, make an icon part of a button or list.
 
 ### Accessibility guidance
@@ -11358,19 +11360,19 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to convey icon information.** When you view an icon paired with text, the text, and never colour alone, conveys the icon’s meaning.
+- <a id="psds-test-0247"></a>`PSDS-TEST-0247` <a id="psds-req-0270"></a>`PSDS-REQ-0270` **Colour is not the only method used to convey icon information.** When you view an icon paired with text, the text, and never colour alone, conveys the icon’s meaning.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Icons meet colour contrast requirements.** When you view the icon on a page and use ANDI or a colour contrast analyzer to look at the hex colours, contrast between the icon and background is at least 3:1.
+- <a id="psds-test-0248"></a>`PSDS-TEST-0248` <a id="psds-req-0271"></a>`PSDS-REQ-0271` **Icons meet colour contrast requirements.** When you view the icon on a page and use ANDI or a colour contrast analyzer to look at the hex colours, contrast between the icon and background is at least 3:1.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Each icon has a consistent meaning across pages.** When you use a screen reader or view the page, the icon’s meaning, and the way it is announced, are the same across all pages.
+- <a id="psds-test-0249"></a>`PSDS-TEST-0249` <a id="psds-req-0272"></a>`PSDS-REQ-0272` **Each icon has a consistent meaning across pages.** When you use a screen reader or view the page, the icon’s meaning, and the way it is announced, are the same across all pages.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -11388,7 +11390,7 @@ Run these checks on a representative page using the component. Include each supp
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Focus indicators are clearly visible on interactive icons.** When you use a keyboard to tab into an interactive icon, you see an indicator around the icon.
+- <a id="psds-test-0250"></a>`PSDS-TEST-0250` <a id="psds-req-0273"></a>`PSDS-REQ-0273` **Focus indicators are clearly visible on interactive icons.** When you use a keyboard to tab into an interactive icon, you see an indicator around the icon.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -11409,7 +11411,7 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Icons provide a text alternative for screen readers when needed.** When you use a screen reader and navigate to a non-decorative icon, you hear an appropriate description of the icon. If the icon is purely decorative, you should not hear a description.
+- <a id="psds-test-0251"></a>`PSDS-TEST-0251` <a id="psds-req-0274"></a>`PSDS-REQ-0274` **Icons provide a text alternative for screen readers when needed.** When you use a screen reader and navigate to a non-decorative icon, you hear an appropriate description of the icon. If the icon is purely decorative, you should not hear a description.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

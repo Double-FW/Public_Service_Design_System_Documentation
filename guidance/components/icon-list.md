@@ -1,5 +1,7 @@
 # Icon list
 
+Document ID: `PSDS-DOC-0025`
+
 An icon list reinforces the meaning and visibility of individual list items with a leading icon.
 
 ### Reference implementation
@@ -539,31 +541,31 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Descriptive alt text identifies icon purpose.** When you view icons in an icon list component, you can mouse over an icon to see its meaning or purpose. Decorative icons will have no alt text.
+- <a id="psds-test-0240"></a>`PSDS-TEST-0240` <a id="psds-req-0263"></a>`PSDS-REQ-0263` **Descriptive alt text identifies icon purpose.** When you view icons in an icon list component, you can mouse over an icon to see its meaning or purpose. Decorative icons will have no alt text.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.1.1 Non-text content](https://www.w3.org/TR/WCAG21/#non-text-content)
 
-- **Colour alone is not used to convey information.** When you view an icon list, you never have to rely on colour alone to understand the meaning of the icons being used.
+- <a id="psds-test-0241"></a>`PSDS-TEST-0241` <a id="psds-req-0264"></a>`PSDS-REQ-0264` **Colour alone is not used to convey information.** When you view an icon list, you never have to rely on colour alone to understand the meaning of the icons being used.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Icons meet colour contrast requirements.** When you look at an icon list and use ANDI or another colour contrast analyzer to look at the hex numbers, contrast between the icons and the background is at least 3:1.
+- <a id="psds-test-0242"></a>`PSDS-TEST-0242` <a id="psds-req-0265"></a>`PSDS-REQ-0265` **Icons meet colour contrast requirements.** When you look at an icon list and use ANDI or another colour contrast analyzer to look at the hex numbers, contrast between the icons and the background is at least 3:1.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Icon list content is written in plain language.** When you read the content in the icon list, the information is easy to understand. Content is written at the appropriate level for the audience.
+- <a id="psds-test-0243"></a>`PSDS-TEST-0243` <a id="psds-req-0266"></a>`PSDS-REQ-0266` **Icon list content is written in plain language.** When you read the content in the icon list, the information is easy to understand. Content is written at the appropriate level for the audience.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [3.1.5 Reading level](https://www.w3.org/TR/WCAG21/#reading-level)
 
-- **Icons used in an icon list are used the same way across the site.** When you see or tab to any icon list, icons used will always be represent the same thing in other lists on other parts of the website.
+- <a id="psds-test-0244"></a>`PSDS-TEST-0244` <a id="psds-req-0267"></a>`PSDS-REQ-0267` **Icons used in an icon list are used the same way across the site.** When you see or tab to any icon list, icons used will always be represent the same thing in other lists on other parts of the website.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -585,7 +587,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Text and icons retain functionality when screen is magnified.** When you zoom in to 200%, icons and text are readable and retain all of their functionality.
+- <a id="psds-test-0245"></a>`PSDS-TEST-0245` <a id="psds-req-0268"></a>`PSDS-REQ-0268` **Text and icons retain functionality when screen is magnified.** When you zoom in to 200%, icons and text are readable and retain all of their functionality.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -604,7 +606,7 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces icon meaning and purpose when needed.** When you listen to icon descriptions in a list using a screen reader, you can understand their meaning. Alt text descriptions indicate purpose.
+- <a id="psds-test-0246"></a>`PSDS-TEST-0246` <a id="psds-req-0269"></a>`PSDS-REQ-0269` **Screen reader announces icon meaning and purpose when needed.** When you listen to icon descriptions in a list using a screen reader, you can understand their meaning. Alt text descriptions indicate purpose.
 
   **This test is only relevant if your icons have meaning and you choose to expose them to screen readers. Visit [icon list accessibility guidance](#accessibility-guidance) for more information.** Be sure to test this in your project.
 

@@ -1,5 +1,7 @@
 # Create a user profile
 
+Document ID: `PSDS-DOC-0068`
+
 Help a user to create their profile
 
 ## Why this matters
@@ -52,5 +54,5 @@ Help users to provide their Social Security Number.
 
 These are suggested checks for the integrated design.
 
-1. Complete the profile with only required fields and synthetic values. Optional demographic questions can be skipped.
-2. After validation fails elsewhere, verify saved answers and field labels remain available and review what information is visible to other users.
+1. <a id="psds-test-0550"></a>`PSDS-TEST-0550` Complete the profile with only required fields and synthetic values. Optional demographic questions can be skipped.
+2. <a id="psds-test-0551"></a>`PSDS-TEST-0551` After validation fails elsewhere, verify saved answers and field labels remain available and review what information is visible to other users.

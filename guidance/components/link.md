@@ -1,5 +1,7 @@
 # Link
 
+Document ID: `PSDS-DOC-0032`
+
 A link connects users to a different page or further information.
 
 ## About the link component
@@ -279,11 +281,11 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to indicate links.** When you view the link and determine what your link’s location is, you can tell where the link is without relying on color.
+- <a id="psds-test-0315"></a>`PSDS-TEST-0315` <a id="psds-req-0338"></a>`PSDS-REQ-0338` **Colour is not the only method used to indicate links.** When you view the link and determine what your link’s location is, you can tell where the link is without relying on color.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Both the purpose and destination of the link are clearly indicated by the text.** When viewing the link, you can determine the link’s purpose and where the link will take you.
+- <a id="psds-test-0316"></a>`PSDS-TEST-0316` <a id="psds-req-0339"></a>`PSDS-REQ-0339` **Both the purpose and destination of the link are clearly indicated by the text.** When viewing the link, you can determine the link’s purpose and where the link will take you.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -301,10 +303,10 @@ Run these checks on a representative page using the component. Include each supp
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **The link is operable using the enter and spacebar keys.** When you use your tab key for navigation and press `enter` or `spacebar` for interaction, the link gets selected.
+- <a id="psds-test-0317"></a>`PSDS-TEST-0317` <a id="psds-req-0340"></a>`PSDS-REQ-0340` **The link is operable using the enter and spacebar keys.** When you use your tab key for navigation and press `enter` or `spacebar` for interaction, the link gets selected.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Focus indicator is clearly visible on links.** When using the tab key and navigating between links, a focus indicator appears around each link that gets selected.
+- <a id="psds-test-0318"></a>`PSDS-TEST-0318` <a id="psds-req-0341"></a>`PSDS-REQ-0341` **Focus indicator is clearly visible on links.** When using the tab key and navigating between links, a focus indicator appears around each link that gets selected.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)

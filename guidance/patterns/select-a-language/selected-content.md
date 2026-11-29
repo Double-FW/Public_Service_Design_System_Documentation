@@ -1,5 +1,7 @@
 # Selected multilingual content
 
+Document ID: `PSDS-DOC-0071`
+
 This pattern helps users, especially those with limited English proficiency, find content in their preferred language when only selected pieces of content have been translated. For example, the site may be available in several languages, but specific information — fact sheets, overviews, videos, instructions — might be available in additional languages.
 
 ## About this pattern
@@ -123,7 +125,7 @@ Use this pattern when your site supports three or more languages, but offers a l
 - **Customization.** As you customise, make sure you follow [accessibility guidelines for buttons](../../components/button.md#guidance).
 - If the text will be visually presented as a button but coded as a link, it is recommended to **add ARIA role=”button” so that screen readers announce it as a button**. Additionally, JavaScript will also need to be added so that keyboard users can activate the button using both the Enter and Spacebar keys. See [Understanding Success Criterion 4.1.2 - Understanding WCAG 2.0](https://www.w3.org/TR/UNDERSTANDING-WCAG20/ensure-compat-rsv.html) for more information.
 - **Use the HTML `lang` attributes** to set the language of the page (`<html lang='en'>`, for example). See [H57: Using the language attribute on the HTML element](https://www.w3.org/WAI/WCAG21/Techniques/html/H57.html) for more information.
-- All logically related items/links must be presented as an **HTML unordered list**.
+- <a id="psds-req-0027"></a>`PSDS-REQ-0027` All logically related items/links must be presented as an **HTML unordered list**.
 
 ## Related components, patterns, and templates
 
@@ -136,5 +138,5 @@ Use this pattern when your site supports three or more languages, but offers a l
 
 These are suggested checks for the integrated design.
 
-1. Follow a link to a translated extract. Its language, destination and available alternative are clear before and after navigation.
-2. Return to the primary content with the keyboard. A user can reach the rest of the journey even if an equivalent translation is unavailable.
+1. <a id="psds-test-0556"></a>`PSDS-TEST-0556` Follow a link to a translated extract. Its language, destination and available alternative are clear before and after navigation.
+2. <a id="psds-test-0557"></a>`PSDS-TEST-0557` Return to the primary content with the keyboard. A user can reach the rest of the journey even if an equivalent translation is unavailable.

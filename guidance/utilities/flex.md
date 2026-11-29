@@ -1,5 +1,7 @@
 # Flex
 
+Document ID: `PSDS-DOC-0085`
+
 Use flexbox to arrange items along one axis. It suits groups of actions, service summaries and content that needs to wrap as space changes. Use the [Layout grid](layout-grid.md) when items need to align across both rows and columns.
 
 - [Choose a direction and wrap](#choose-a-direction-and-wrap) for the group.
@@ -229,8 +231,8 @@ See [shared utility configuration](../utilities.md#configure-utility-output) for
 
 | Check | Procedure | Expected result |
 |---|---|---|
-| Wrapping actions | In the first example, make the containing area narrow and enlarge text. Tab through both links. | Actions wrap without overlapping or disappearing. Tab reaches Continue before Get help, and both focus indicators remain visible. |
-| Flexible panel sizes | Use the second example above and below 42 rem of container width. Repeat at 320 CSS pixels and with enlarged text. | Panels sit side by side when wide and stack when narrow. The reference wraps without clipping or forcing horizontal page scroll. |
-| Reading order | Read both examples with a screen reader and then disable CSS and read their content in source order. Repeat on an integrated page if it uses `order` or a reverse direction. | The content remains meaningful. Instructions precede the controls they describe, and actions that depend on each other remain in a usable order. |
-| Localisation and direction | Repeat the wrap and panel tests with longer translated text and a right-to-left page where supported. | Labels remain readable, inline start follows the writing direction, and alignment preserves the intended content relationships. |
-| Alignment and focus | Test aligned actions with different label lengths at the narrowest supported width. Tab forward and backwards. | Targets remain distinct, labels are readable and no focus indicator is clipped. |
+| <a id="psds-test-0609"></a>`PSDS-TEST-0609` Wrapping actions | In the first example, make the containing area narrow and enlarge text. Tab through both links. | <a id="psds-req-0552"></a>`PSDS-REQ-0552` Actions wrap without overlapping or disappearing. Tab reaches Continue before Get help, and both focus indicators remain visible. |
+| <a id="psds-test-0610"></a>`PSDS-TEST-0610` Flexible panel sizes | Use the second example above and below 42 rem of container width. Repeat at 320 CSS pixels and with enlarged text. | <a id="psds-req-0553"></a>`PSDS-REQ-0553` Panels sit side by side when wide and stack when narrow. The reference wraps without clipping or forcing horizontal page scroll. |
+| <a id="psds-test-0611"></a>`PSDS-TEST-0611` Reading order | Read both examples with a screen reader and then disable CSS and read their content in source order. Repeat on an integrated page if it uses `order` or a reverse direction. | <a id="psds-req-0554"></a>`PSDS-REQ-0554` The content remains meaningful. Instructions precede the controls they describe, and actions that depend on each other remain in a usable order. |
+| <a id="psds-test-0612"></a>`PSDS-TEST-0612` Localisation and direction | Repeat the wrap and panel tests with longer translated text and a right-to-left page where supported. | <a id="psds-req-0555"></a>`PSDS-REQ-0555` Labels remain readable, inline start follows the writing direction, and alignment preserves the intended content relationships. |
+| <a id="psds-test-0613"></a>`PSDS-TEST-0613` Alignment and focus | Test aligned actions with different label lengths at the narrowest supported width. Tab forward and backwards. | <a id="psds-req-0556"></a>`PSDS-REQ-0556` Targets remain distinct, labels are readable and no focus indicator is clipped. |

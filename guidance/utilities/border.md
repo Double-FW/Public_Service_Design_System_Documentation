@@ -1,5 +1,7 @@
 # Border
 
+Document ID: `PSDS-DOC-0081`
+
 Set width, colour, style, and radius of an item’s borders
 
 ## CSS properties
@@ -920,5 +922,5 @@ In the following table, family indicates a specific unquoted system colour famil
 
 These are suggested checks for the integrated design.
 
-1. At default, hover, focus and error states, verify border styling preserves a clear control boundary and exposes state without relying on colour alone.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+1. <a id="psds-test-0597"></a>`PSDS-TEST-0597` At default, hover, focus and error states, verify border styling preserves a clear control boundary and exposes state without relying on colour alone.
+2. <a id="psds-test-0598"></a>`PSDS-TEST-0598` Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.

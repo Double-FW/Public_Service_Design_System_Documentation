@@ -57,5 +57,5 @@ The design system is flexible, and we expect you to adapt it as you adopt it. Us
 
 These are suggested checks for the integrated design.
 
-1. Integrate one component using the host tokens and test its normal, focus and error states in a real service page.
-2. Verify that the adopted component continues to work when combined with other patterns and that any host adjustments are documented.
+1. <a id="psds-test-0582"></a>`PSDS-TEST-0582` Integrate one component using the host tokens and test its normal, focus and error states in a real service page.
+2. <a id="psds-test-0583"></a>`PSDS-TEST-0583` Verify that the adopted component continues to work when combined with other patterns and that any host adjustments are documented.

@@ -1,5 +1,7 @@
 # Display
 
+Document ID: `PSDS-DOC-0083`
+
 Use these utilities to control how service content is laid out, shown, scrolled and positioned.
 
 - [Layout and visibility](#layout-and-visibility) explains display modes, hidden content and opacity.
@@ -239,8 +241,8 @@ The value-based families use a default palette named `palette-<family>-default`,
 
 | Check | Procedure | Expected result |
 |---|---|---|
-| Visibility and focus | Open and close content that contains a focusable control. Tab forward and back and check the screen-reader reading order. Repeat at a breakpoint that changes visibility. | Unavailable controls are absent from tab and reading order. If a focused control is hidden, focus moves to a meaningful visible location. |
-| Keyboard scrolling | Run the documents example. Tab to the region, scroll it with the keyboard, then continue tabbing. Repeat within the host page. | All three paragraphs can be read. The focus indicator is visible and the next Tab reaches the link after the region. |
-| Sticky behaviour | Scroll the review region and tab to each Change link at ordinary and enlarged text sizes, including a short or narrow viewport. | The heading sticks only when there is space for it. The focused control and its indicator remain visible. |
-| Fixed elements and overlap | In the host page, use keyboard navigation with any fixed controls, banners or other layers present. Repeat at zoom with content wrapped across lines. | All controls remain reachable and visible, including when a fixed element and a sticky element overlap the same area. |
-| Transparency and clipping | Inspect normal, hover, focus and unavailable states with keyboard and pointer. Repeat with enlarged text. | An invisible control never receives focus or pointer input when unavailable. Text and controls stay readable without critical content or focus indicators being clipped. |
+| <a id="psds-test-0602"></a>`PSDS-TEST-0602` Visibility and focus | Open and close content that contains a focusable control. Tab forward and back and check the screen-reader reading order. Repeat at a breakpoint that changes visibility. | <a id="psds-req-0547"></a>`PSDS-REQ-0547` Unavailable controls are absent from tab and reading order. If a focused control is hidden, focus moves to a meaningful visible location. |
+| <a id="psds-test-0603"></a>`PSDS-TEST-0603` Keyboard scrolling | Run the documents example. Tab to the region, scroll it with the keyboard, then continue tabbing. Repeat within the host page. | <a id="psds-req-0548"></a>`PSDS-REQ-0548` All three paragraphs can be read. The focus indicator is visible and the next Tab reaches the link after the region. |
+| <a id="psds-test-0604"></a>`PSDS-TEST-0604` Sticky behaviour | Scroll the review region and tab to each Change link at ordinary and enlarged text sizes, including a short or narrow viewport. | <a id="psds-req-0549"></a>`PSDS-REQ-0549` The heading sticks only when there is space for it. The focused control and its indicator remain visible. |
+| <a id="psds-test-0605"></a>`PSDS-TEST-0605` Fixed elements and overlap | In the host page, use keyboard navigation with any fixed controls, banners or other layers present. Repeat at zoom with content wrapped across lines. | <a id="psds-req-0550"></a>`PSDS-REQ-0550` All controls remain reachable and visible, including when a fixed element and a sticky element overlap the same area. |
+| <a id="psds-test-0606"></a>`PSDS-TEST-0606` Transparency and clipping | Inspect normal, hover, focus and unavailable states with keyboard and pointer. Repeat with enlarged text. | <a id="psds-req-0551"></a>`PSDS-REQ-0551` An invisible control never receives focus or pointer input when unavailable. Text and controls stay readable without critical content or focus indicators being clipped. |

@@ -1,5 +1,7 @@
 # 404 page
 
+Document ID: `PSDS-DOC-0075`
+
 A 404 page informs users that a requested page doesn’t exist.
 
 ## About the 404 page template
@@ -832,5 +834,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Request an unavailable page. The server returns 404 and the visible page title, heading and main message identify the problem.
-2. Reach the recovery links with keyboard and screen reader. Confirm search, home or support can continue the task and focus remains visible.
+1. <a id="psds-test-0584"></a>`PSDS-TEST-0584` Request an unavailable page. The server returns 404 and the visible page title, heading and main message identify the problem.
+2. <a id="psds-test-0585"></a>`PSDS-TEST-0585` Reach the recovery links with keyboard and screen reader. Confirm search, home or support can continue the task and focus remains visible.

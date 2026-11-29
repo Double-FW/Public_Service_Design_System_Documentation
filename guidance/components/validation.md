@@ -1,5 +1,7 @@
 # Validation
 
+Document ID: `PSDS-DOC-0054`
+
 Stating validation requirements up front, with live feedback, means users won’t be left guessing.
 
 ## About the validation component
@@ -104,6 +106,6 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Enter a value that changes the requirement status. The change is available without relying on colour and the announcement does not repeat on every keystroke.
-2. Submit invalid content with a keyboard. Show an actionable message, retain input and support correction and resubmission.
-3. Enter a valid value. The interface clears obsolete error messages and states.
+1. <a id="psds-test-0515"></a>`PSDS-TEST-0515` Enter a value that changes the requirement status. The change is available without relying on colour and the announcement does not repeat on every keystroke.
+2. <a id="psds-test-0516"></a>`PSDS-TEST-0516` Submit invalid content with a keyboard. Show an actionable message, retain input and support correction and resubmission.
+3. <a id="psds-test-0517"></a>`PSDS-TEST-0517` Enter a valid value. The interface clears obsolete error messages and states.

@@ -1,5 +1,7 @@
 # List reset
 
+Document ID: `PSDS-DOC-0090`
+
 Remove default list styling while retaining list semantics.
 
 ## Examples and usage
@@ -147,6 +149,6 @@ This utility does not support custom values.
 
 ## Accessibility tests
 
-1. With CSS enabled, verify that the markers and indentation are removed and that the links still look like a group.
-2. With a screen reader, verify that the list and both items are available, including in Safari with VoiceOver if that pairing is supported.
-3. Tab through both links and activate them. Each link reaches its matching heading and keyboard focus remains visible.
+1. <a id="psds-test-0633"></a>`PSDS-TEST-0633` With CSS enabled, verify that the markers and indentation are removed and that the links still look like a group.
+2. <a id="psds-test-0634"></a>`PSDS-TEST-0634` With a screen reader, verify that the list and both items are available, including in Safari with VoiceOver if that pairing is supported.
+3. <a id="psds-test-0635"></a>`PSDS-TEST-0635` Tab through both links and activate them. Each link reaches its matching heading and keyboard focus remains visible.

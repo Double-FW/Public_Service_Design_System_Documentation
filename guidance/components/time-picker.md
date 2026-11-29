@@ -1,5 +1,7 @@
 # Time picker
 
+Document ID: `PSDS-DOC-0051`
+
 A time picker helps users select a specific time.
 
 ### Reference implementation
@@ -76,7 +78,7 @@ The design system tested the time picker component for accessibility. You should
   |---------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
   | `data-filter` | .usa-time-picker | The time picker will use this regular expression to filter the time picker options. You are declaring a case insensitive match over the entire option text, which means `^` and `$` are added automatically. You can specify the inputted query with `{{query}}`. You can also declare a custom query filter as a data property as well, which can be used in the custom filter (`data-number-filter="[0-9]"` and then using `data-filter="{{numberFilter}}.*"`). The default filter is `.*{{query}}.*`, which is a simple “find anywhere within the option” text. |
 
-- **Initialisation properties.** The following properties update the component during initialization. These properties must be set before the component is initialised in order to have an effect.
+- <a id="psds-req-0025"></a>`PSDS-REQ-0025` **Initialisation properties.** The following properties update the component during initialization. These properties must be set before the component is initialised in order to have an effect.
 
   | Property        | Element          | Description                                                                                       |
   |-----------------|------------------|---------------------------------------------------------------------------------------------------|
@@ -111,15 +113,15 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Time picker display is consistent in mobile views.** When you view the time picker component on mobile devices and tablets, it displays in both portrait and landscape orientation with no loss of functionality.
+- <a id="psds-test-0488"></a>`PSDS-TEST-0488` <a id="psds-req-0509"></a>`PSDS-REQ-0509` **Time picker display is consistent in mobile views.** When you view the time picker component on mobile devices and tablets, it displays in both portrait and landscape orientation with no loss of functionality.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Colour alone is not used to convey information.** When viewing the time picker, you do not have to rely on colour alone to understand information.
+- <a id="psds-test-0489"></a>`PSDS-TEST-0489` <a id="psds-req-0510"></a>`PSDS-REQ-0510` **Colour alone is not used to convey information.** When viewing the time picker, you do not have to rely on colour alone to understand information.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Instructions for the time picker are clear.** When you view the time picker, you find clear, simple instructions on how to select a time and what type of time format is expected.
+- <a id="psds-test-0490"></a>`PSDS-TEST-0490` <a id="psds-req-0511"></a>`PSDS-REQ-0511` **Instructions for the time picker are clear.** When you view the time picker, you find clear, simple instructions on how to select a time and what type of time format is expected.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -141,11 +143,11 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Time picker elements are visible and functional when screen is magnified.** When you zoom in to 200%, the time picker is still readable, legible and properly sized.
+- <a id="psds-test-0491"></a>`PSDS-TEST-0491` <a id="psds-req-0512"></a>`PSDS-REQ-0512` **Time picker elements are visible and functional when screen is magnified.** When you zoom in to 200%, the time picker is still readable, legible and properly sized.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Using zoom does not obstruct the time picker.** When you zoom to 400%, you can see the time picker and options. It does not overlap with other content and no scrolling is needed.
+- <a id="psds-test-0492"></a>`PSDS-TEST-0492` <a id="psds-req-0513"></a>`PSDS-REQ-0513` **Using zoom does not obstruct the time picker.** When you zoom to 400%, you can see the time picker and options. It does not overlap with other content and no scrolling is needed.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -161,15 +163,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Keyboard can operate the time picker.** When you navigate through the time picker with a keyboard, you can interact with every element inside it.
+- <a id="psds-test-0493"></a>`PSDS-TEST-0493` <a id="psds-req-0514"></a>`PSDS-REQ-0514` **Keyboard can operate the time picker.** When you navigate through the time picker with a keyboard, you can interact with every element inside it.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Focus indicator is clearly visible.** When you use a keyboard to navigate through the time picker, there will be a visible outline or other clear indication around each element where the focus is.
+- <a id="psds-test-0494"></a>`PSDS-TEST-0494` <a id="psds-req-0515"></a>`PSDS-REQ-0515` **Focus indicator is clearly visible.** When you use a keyboard to navigate through the time picker, there will be a visible outline or other clear indication around each element where the focus is.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Tabbing into the time picker doesn’t trigger a change of context.** When you use a keyboard to access the time picker, there is no change until you activate with enter key or spacebar.
+- <a id="psds-test-0495"></a>`PSDS-TEST-0495` <a id="psds-req-0516"></a>`PSDS-REQ-0516` **Tabbing into the time picker doesn’t trigger a change of context.** When you use a keyboard to access the time picker, there is no change until you activate with enter key or spacebar.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -190,14 +192,14 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces all instructions.** When you use a screen reader and navigate through a time picker, you hear every instruction for how to select a time and for any options available.
+- <a id="psds-test-0496"></a>`PSDS-TEST-0496` <a id="psds-req-0517"></a>`PSDS-REQ-0517` **Screen reader announces all instructions.** When you use a screen reader and navigate through a time picker, you hear every instruction for how to select a time and for any options available.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces elements to match visual order on screen.** When you use a screen reader to tab into the time picker, elements are announced in the same order that they appear on the page.
+- <a id="psds-test-0497"></a>`PSDS-TEST-0497` <a id="psds-req-0518"></a>`PSDS-REQ-0518` **Screen reader announces elements to match visual order on screen.** When you use a screen reader to tab into the time picker, elements are announced in the same order that they appear on the page.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces time picker component and time selection status.** When you use a screen reader with the time picker combo box, you hear the element labels, the role and the state. If there is a time already selected, you hear the selection.
+- <a id="psds-test-0498"></a>`PSDS-TEST-0498` <a id="psds-req-0519"></a>`PSDS-REQ-0519` **Screen reader announces time picker component and time selection status.** When you use a screen reader with the time picker combo box, you hear the element labels, the role and the state. If there is a time already selected, you hear the selection.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)

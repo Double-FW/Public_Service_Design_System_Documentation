@@ -1,5 +1,7 @@
 # Prose
 
+Document ID: `PSDS-DOC-0039`
+
 Format a block of running text.
 
 ### Reference implementation
@@ -310,7 +312,7 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Content is written in plain language.** Content is easy to understand. It is written at the appropriate [grade level](https://www.w3.org/TR/WCAG21/#reading-level). Complex words are defined by a glossary or other method.
+- <a id="psds-test-0368"></a>`PSDS-TEST-0368` <a id="psds-req-0389"></a>`PSDS-REQ-0389` **Content is written in plain language.** Content is easy to understand. It is written at the appropriate [grade level](https://www.w3.org/TR/WCAG21/#reading-level). Complex words are defined by a glossary or other method.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -332,7 +334,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Text retains functionality when screen is magnified.** When you zoom in to 200%, text and tables with text retain all of their functionality.
+- <a id="psds-test-0369"></a>`PSDS-TEST-0369` <a id="psds-req-0390"></a>`PSDS-REQ-0390` **Text retains functionality when screen is magnified.** When you zoom in to 200%, text and tables with text retain all of their functionality.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -348,7 +350,7 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Users can navigate between sections using only a keyboard.** You can navigate easily among headings, text sections, and links, even without a mouse.
+- <a id="psds-test-0370"></a>`PSDS-TEST-0370` <a id="psds-req-0391"></a>`PSDS-REQ-0391` **Users can navigate between sections using only a keyboard.** You can navigate easily among headings, text sections, and links, even without a mouse.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
@@ -367,7 +369,7 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Heading levels are logical.** All header tags contain appropriate heading text that describes the content nested below it. Headings are nested appropriately. For example, there is only one `h1` per page, and no heading levels get skipped (e.g., no `h4`s nested directly under `h2`s without an `h3` between them).
+- <a id="psds-test-0371"></a>`PSDS-TEST-0371` <a id="psds-req-0392"></a>`PSDS-REQ-0392` **Heading levels are logical.** All header tags contain appropriate heading text that describes the content nested below it. Headings are nested appropriately. For example, there is only one `h1` per page, and no heading levels get skipped (e.g., no `h4`s nested directly under `h2`s without an `h3` between them).
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

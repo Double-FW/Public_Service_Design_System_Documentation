@@ -1,5 +1,7 @@
 # Collection
 
+Document ID: `PSDS-DOC-0016`
+
 A collection displays a compact list of multiple related items like articles or events. The list links each item to its original source.
 
 ## About the collection component
@@ -757,27 +759,27 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Headings are structured in a logical order.** When you interact with a collection using a screen reader, you hear headings move in a logical order. For example, headings move from `h2` to `h3`.
+- <a id="psds-test-0116"></a>`PSDS-TEST-0116` <a id="psds-req-0146"></a>`PSDS-REQ-0146` **Headings are structured in a logical order.** When you interact with a collection using a screen reader, you hear headings move in a logical order. For example, headings move from `h2` to `h3`.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Collection works on mobile devices.** When you use a mobile device or tablet, collection content is visible in both portrait and landscape views with no loss of functionality.
+- <a id="psds-test-0117"></a>`PSDS-TEST-0117` <a id="psds-req-0147"></a>`PSDS-REQ-0147` **Collection works on mobile devices.** When you use a mobile device or tablet, collection content is visible in both portrait and landscape views with no loss of functionality.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Colour is not the only method used to convey meaning.** When you view collection content, links, tags and other text all help establish context.
+- <a id="psds-test-0118"></a>`PSDS-TEST-0118` <a id="psds-req-0148"></a>`PSDS-REQ-0148` **Colour is not the only method used to convey meaning.** When you view collection content, links, tags and other text all help establish context.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Links, text and tags in the collection meet colour contrast requirements.** When you use a colour contrast checker to view a collection, contrast between links, text and tag colours against the background is at least 4.5:1.
+- <a id="psds-test-0119"></a>`PSDS-TEST-0119` <a id="psds-req-0149"></a>`PSDS-REQ-0149` **Links, text and tags in the collection meet colour contrast requirements.** When you use a colour contrast checker to view a collection, contrast between links, text and tag colours against the background is at least 4.5:1.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **All headings are clear and descriptive.** When you view the collection, the headings are clear and concise.
+- <a id="psds-test-0120"></a>`PSDS-TEST-0120` <a id="psds-req-0150"></a>`PSDS-REQ-0150` **All headings are clear and descriptive.** When you view the collection, the headings are clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -795,19 +797,19 @@ Run these checks on a representative page using the component. Include each supp
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Collection content is accessible using only keyboard.** When you use a keyboard, you can navigate to links, buttons and content, and navigate away.
+- <a id="psds-test-0121"></a>`PSDS-TEST-0121` <a id="psds-req-0151"></a>`PSDS-REQ-0151` **Collection content is accessible using only keyboard.** When you use a keyboard, you can navigate to links, buttons and content, and navigate away.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Collection content does not trap keyboard focus.** When you tab through collection content with a keyboard, you can easily move in and out of collection elements to get to other content.
+- <a id="psds-test-0122"></a>`PSDS-TEST-0122` <a id="psds-req-0152"></a>`PSDS-REQ-0152` **Collection content does not trap keyboard focus.** When you tab through collection content with a keyboard, you can easily move in and out of collection elements to get to other content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus follows logical content order.** When you tab through a collection with a keyboard, focus on links and other interactive elements stays in logical order in relation to the other content.
+- <a id="psds-test-0123"></a>`PSDS-TEST-0123` <a id="psds-req-0153"></a>`PSDS-REQ-0153` **Focus follows logical content order.** When you tab through a collection with a keyboard, focus on links and other interactive elements stays in logical order in relation to the other content.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible.** When you use a keyboard to focus on a collection, you will see a visible outline or other clear indication of focus for interactive elements.
+- <a id="psds-test-0124"></a>`PSDS-TEST-0124` <a id="psds-req-0154"></a>`PSDS-REQ-0154` **Focus indicator is clearly visible.** When you use a keyboard to focus on a collection, you will see a visible outline or other clear indication of focus for interactive elements.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -826,21 +828,21 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Icons or graphics provide a text alternative for screen readers when needed.** When you use a screen reader and navigate to a non-decorative icon or graphic, you hear an appropriate description of the icon. If the icon is purely decorative, you should not hear a description.
+- <a id="psds-test-0125"></a>`PSDS-TEST-0125` <a id="psds-req-0155"></a>`PSDS-REQ-0155` **Icons or graphics provide a text alternative for screen readers when needed.** When you use a screen reader and navigate to a non-decorative icon or graphic, you hear an appropriate description of the icon. If the icon is purely decorative, you should not hear a description.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.1.1 Non-text content](https://www.w3.org/TR/WCAG21/#non-text-content)
 
-- **Screen reader announces collection region.** When using a screen reader to access a collection, you hear the hierarchy of headings, lists and links as they are presented on the page. You can also use shortcut keys in the screen reader to navigate the items in the collection.
+- <a id="psds-test-0126"></a>`PSDS-TEST-0126` <a id="psds-req-0156"></a>`PSDS-REQ-0156` **Screen reader announces collection region.** When using a screen reader to access a collection, you hear the hierarchy of headings, lists and links as they are presented on the page. You can also use shortcut keys in the screen reader to navigate the items in the collection.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Collection content is read in the same order that it appears on the page.** When you use a screen reader and navigate through a collection, you hear each piece of content in the same order in which it appears on the page (e.g., left to right and top to bottom for English pages).
+- <a id="psds-test-0127"></a>`PSDS-TEST-0127` <a id="psds-req-0157"></a>`PSDS-REQ-0157` **Collection content is read in the same order that it appears on the page.** When you use a screen reader and navigate through a collection, you hear each piece of content in the same order in which it appears on the page (e.g., left to right and top to bottom for English pages).
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader provides direct description of links.** When you navigate to a link in a collection with a screen reader, you can understand where the link will take you.
+- <a id="psds-test-0128"></a>`PSDS-TEST-0128` <a id="psds-req-0158"></a>`PSDS-REQ-0158` **Screen reader provides direct description of links.** When you navigate to a link in a collection with a screen reader, you can understand where the link will take you.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
