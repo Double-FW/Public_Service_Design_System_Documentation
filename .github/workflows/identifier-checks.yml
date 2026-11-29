@@ -1,0 +1,19 @@
+name: Check guidance identifiers
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  registers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: node scripts/principle-ids.mjs --check
+      - run: node scripts/repository-ids.mjs --check
+      - name: Check published relationships
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git show "$BASE_SHA:guidance/identifier-register.json" > "$RUNNER_TEMP/base-register.json"
+          node scripts/repository-ids.mjs --check "$RUNNER_TEMP/base-register.json"

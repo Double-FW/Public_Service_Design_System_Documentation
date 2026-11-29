@@ -18,11 +18,13 @@
       "related_guides": [
         {
           "path": "guidance/principles/strategies-in-accessibility-testing.md",
-          "heading": "Plan a shared-device reminder test"
+          "heading": "Plan a shared-device reminder test",
+          "document_id": "PSDS-DOC-0005"
         },
         {
           "path": "guidance/principles/testing-techniques.md",
-          "heading": "Check a declined reminder"
+          "heading": "Check a declined reminder",
+          "document_id": "PSDS-DOC-0006"
         }
       ],
       "verification_method": "Exercise both reminder choices with fictional drafts and inspect the return journey and test delivery log.",

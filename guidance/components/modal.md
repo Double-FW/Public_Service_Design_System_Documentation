@@ -385,6 +385,8 @@ To add `service-design-system-init` to your site, simply copy `service-design-sy
 - **Package usage:** `@forward "ds-modal";`
 - **Dependencies:** `service-design-system-fonts`, `ds-button`
 
+See the [worked component semantics contract](../templates/component-semantics-contract.md#modal-pilot--discard-changes).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.
