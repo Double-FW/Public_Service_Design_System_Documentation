@@ -11,6 +11,8 @@ jobs:
           fetch-depth: 0
       - run: node scripts/principle-ids.mjs --check
       - run: node scripts/repository-ids.mjs --check
+      - name: Follow published agent retrieval routes
+        run: python3 scripts/check-agent-routes.py
       - name: Check published relationships
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
