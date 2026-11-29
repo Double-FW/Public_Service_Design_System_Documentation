@@ -4,6 +4,8 @@ Document ID: `PSDS-DOC-0075`
 
 A 404 page informs users that a requested page doesn’t exist.
 
+The examples in this guide are adapted from the [USWDS 404 page template](https://designsystem.digital.gov/templates/404-page/). The inline padlock SVG comes from the [USWDS Banner component](https://designsystem.digital.gov/components/banner/).
+
 ## About the 404 page template
 
 A 404 page informs users that a requested page doesn’t exist. This kind of error can be frustrating or confusing. Straightforward plain language can help. Use a 404 page to explain the error and instruct the user what to do next.

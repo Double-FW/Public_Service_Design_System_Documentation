@@ -11317,7 +11317,7 @@ The design system tested the icon component for accessibility. You should test y
 
 ### Using the icon component
 
-- **Don’t alter icons.** You shouldn’t customise, combine, or change the design system icons (other than updating the colour) due to their licence.
+- **Check the licence for your icon set.** The examples reference icons supplied by the host service. If you use Google Material Icons from USWDS, Apache 2.0 permits modification and redistribution. When redistributing them, include the licence, retain the applicable notices and mark any files you changed. If you choose another icon set, follow its licence terms. See the [USWDS licence and attribution details](https://github.com/uswds/uswds/blob/develop/LICENSE.md) and the [Apache 2.0 redistribution terms](https://www.apache.org/licenses/LICENSE-2.0#redistribution).
 - **Active icons are found in `dist/img/ds-icons`.** The icons in this directory will be packaged into an SVG sprite. The complete set of available icons are located in two directories: `dist/img/material-icons` and `dist/img/service-design-system-icons`. Copy icons into a `ds-icons` directory within your project images directory, and rebuild the SVG sprite using the design system-compile.
 - **Using colour in icons.** Icons use `currentColor`, so the colour of the icon will be the text colour of its parent element. Change colours with the [colour utility](../utilities/colour.md).
 - **Relative to font size.** By default, icons will scale with font size. If you want to specify an icon size, use one of the component’s size variants.

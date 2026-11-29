@@ -4,6 +4,14 @@ Document ID: `PSDS-DOC-0097`
 
 Design guidance and accessibility checks for public-service websites and applications. Each guide has a stable document ID. Resolve its path at the revision you are using. Component test pages are incorporated into the corresponding guides. The examples use synthetic content and British English.
 
+## Acknowledgements
+
+The [U.S. Web Design System (USWDS)](https://designsystem.digital.gov/) provided the foundation for the component, pattern and utility guidance in this repository.
+
+Thank you to the people at 18F and the U.S. Digital Service who created USWDS, and to the maintainers at the U.S. General Services Administration and the wider open-source community who have built, tested and documented it over the years. You can read more about the [project’s history](https://designsystem.digital.gov/about/) and the [USWDS community](https://designsystem.digital.gov/about/community/).
+
+Double FW maintains this independent adaptation. We have adapted the examples for a wider public-service context and added accessibility testing and guidance for design, implementation and assurance.
+
 ## Start here for agents
 
 1. Pin the repository commit and use the [agent instructions](AGENTS.md) to select the task and scope.
@@ -67,4 +75,4 @@ The examples depend on the host for routes, assets, tokens and interaction code 
 
 ## Licence
 
-See [LICENSE](LICENSE) for original work in this repository. The underlying public-domain material carries its existing CC0 dedication.
+See [LICENSE](LICENSE) for the MIT licence covering Double FW’s original contributions. Material adapted from the U.S. Web Design System documentation retains its [CC0 1.0 Universal public-domain dedication](https://github.com/uswds/uswds-site/blob/main/LICENSE.md).

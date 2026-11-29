@@ -2,7 +2,7 @@
 
 Document ID: `PSDS-DOC-0084`
 
-The US government design system palette below is an example. A service can use its own brand palette. Approve each foreground, background and state in the component where people use it. A swatch has no contrast ratio on its own.
+The example palette below comes from the [U.S. Web Design System colour tokens](https://designsystem.digital.gov/design-tokens/color/overview/). A service can use its own brand palette. Approve each foreground, background and state in the component where people use it. A swatch has no contrast ratio on its own.
 
 ## Map the brand palette to roles
 
