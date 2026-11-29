@@ -481,6 +481,8 @@ The design system tested the button component for accessibility. You should test
 - **Package usage:** `@forward "ds-button";`
 - **Dependencies:** `service-design-system-fonts`
 
+See the [worked component semantics contract](../templates/component-semantics-contract.md#button-pilot--save-a-draft).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

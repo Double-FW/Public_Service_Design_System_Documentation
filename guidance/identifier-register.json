@@ -492,6 +492,11 @@
       "path": "AGENTS.md"
     },
     {
+      "id": "PSDS-DOC-0099",
+      "title": "Component semantics contract",
+      "path": "guidance/templates/component-semantics-contract.md"
+    },
+    {
       "id": "psds-optional-draft-reminder",
       "title": "How can someone decline a reminder and still return to a saved draft?",
       "path": "guidance/principles/trauma-informed-and-cognitive-design.md",

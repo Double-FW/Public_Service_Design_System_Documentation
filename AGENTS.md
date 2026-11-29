@@ -4,11 +4,11 @@ Document ID: `PSDS-DOC-0098`
 
 ## Scope and retrieval
 
-Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Treat the current paths as document IDs. Keep the H1 with every section retrieved from the same document. Use principle, component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
+Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Store the stable document ID and source commit. Resolve paths and anchors at that revision. Keep the H1 with every section retrieved from the same document. Use principle, component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
 
 1. Classify the task by user goal, surface, variant and required behaviour. Retrieve the most specific guide, then follow relevant in-set links for dependencies.
-2. Record the relevant guide paths and sections, test conditions, applicability and WCAG criteria where stated. Keep test procedures together with expected results. Keep complete fenced code blocks with their variant heading and any stated dependencies.
-3. Write an implementation contract with the host design system, visible and accessible names, semantics, focus, input methods, states, error recovery, data requirements and equivalent outputs. Prefer native elements when they satisfy the contract.
+2. Record source IDs, revision, resolved paths and sections, test conditions, applicability and WCAG criteria where stated. Keep test procedures together with expected results. Keep complete fenced code blocks with their variant heading and any stated dependencies.
+3. Complete the [component semantics contract](guidance/templates/component-semantics-contract.md) for each behaviourally distinct variant with the host design system, visible and accessible names, semantics, focus, input methods, states, error recovery, data requirements and equivalent outputs. Prefer native elements when they satisfy the contract.
 4. Translate the HTML and styling examples into host components, routes, tokens and assets. Map state, event and focus handling explicitly. Treat an example’s styling or JavaScript dependency as part of the integration work.
 5. Run the relevant tests against the implemented journey. Record the build, variant, browser, input method, assistive technology and outcome. Label checks that are unrun, blocked or inapplicable. Report a pass only when the expected outcome was observed.
 
@@ -18,7 +18,7 @@ Read the [governance map](guidance/principles/governance-map.json) when importin
 
 ## Training and governance
 
-- Keep guide text, code examples and test procedures connected through the guide path and section headings. Create an evaluation split by guide or closely related family to avoid leakage from near-duplicate variants.
+- Keep guide text, code examples and test procedures connected through stable IDs and the imported revision, retaining resolved paths and section headings. Create an evaluation split by guide or closely related family to avoid leakage from near-duplicate variants.
 - Treat examples as adapted guidance. Use the applicable version of the normative standard for conformance decisions. A component check alone cannot establish whole-service conformance.
 - Exclude service records, credentials, National Insurance numbers and identifying demographic data. Use clearly synthetic values in examples and fixtures.
 - Keep imported checklist procedures distinct from evidence collected against a host. Added checks marked as suggested are local verification guidance.
@@ -46,4 +46,4 @@ Resolve document, requirement and test IDs through the [repository register](gui
 
 Keep identifiers through renames and clarifications. For materially different obligations or outcomes allocate a fresh identifier. Retain the retired source entry with a retirement note and successor ID. Requirements from the reminder pilot apply when the service adopts the decision. Ordinary examples remain part of their guide.
 
-Run `node scripts/principle-ids.mjs` from the repository root to regenerate the register. Then run `node scripts/repository-ids.mjs` to regenerate the repository register. Run both commands with `--check` to verify the published outputs. Allocate the next unused number for each kind and retain the ID in the source when moving text.
+Run `node scripts/principle-ids.mjs` from the repository root to regenerate the register. Then run `node scripts/repository-ids.mjs` to regenerate the repository register. Maintain test-to-requirement links in `guidance/test-requirements.json`. Resolve tests for a decision by looking up records whose verifies field matches its requirement IDs. Run both commands with `--check` to verify the published outputs. Allocate the next unused number for each kind and retain the ID in the source when moving text.

@@ -6,6 +6,10 @@ Design guidance and accessibility checks for public-service websites and applica
 
 Use the [repository identifier register](guidance/identifier-register.json) to look up a document, requirement or test at a particular revision.
 
+## From a decision to evidence
+
+For a shared-phone application, the service owner records whether to offer an optional reminder. The designer and developer use the [component semantics contract](guidance/templates/component-semantics-contract.md) to agree how saving works and what feedback the person receives. QA follows the reminder decision to PSDS-TEST-0001 for delivery and PSDS-TEST-0002 for draft recovery. The adopting service records each result with its build, source commit and local decision.
+
 ## Find a guide
 
 ### Which guide do I need?
