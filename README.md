@@ -10,6 +10,10 @@ Use the [repository identifier register](guidance/identifier-register.json) to l
 
 For a shared-phone application, the service owner records whether to offer an optional reminder. The designer and developer use the [component semantics contract](guidance/templates/component-semantics-contract.md) to agree how saving works and what feedback the person receives. QA follows the reminder decision to PSDS-TEST-0001 for delivery and PSDS-TEST-0002 for draft recovery. The adopting service records each result with its build, source commit and local decision.
 
+## Procurement and internal delivery
+
+Suppliers can use the [vendor checklist](guidance/vendor-procurement/delivery-checklist.md) and [jurisdiction profiles](guidance/vendor-procurement/jurisdiction-and-reporting.md) to prepare tender responses and maintain release evidence. Service owners can use the [internal workflow](guidance/internal-delivery/service-workflow.md) to assess the deployed journey and route sprint findings.
+
 ## Find a guide
 
 ### Which guide do I need?
