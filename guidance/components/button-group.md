@@ -422,7 +422,7 @@ Run these checks on a representative page using the component. Include each supp
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- <a id="psds-test-0064"></a>`PSDS-TEST-0064` <a id="psds-req-0094"></a>`PSDS-REQ-0094` **Button group content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on a button in a group, the contrast between the text and background colour is at least 4:5:1.
+- <a id="psds-test-0064"></a>`PSDS-TEST-0064` <a id="psds-req-0094"></a>`PSDS-REQ-0094` **Button group content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on a button in a group, the contrast between the text and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 

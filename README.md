@@ -14,6 +14,10 @@ For a shared-phone application, the service owner records whether to offer an op
 
 Suppliers can use the [vendor checklist](guidance/vendor-procurement/delivery-checklist.md) and [jurisdiction profiles](guidance/vendor-procurement/jurisdiction-and-reporting.md) to prepare tender responses and maintain release evidence. Service owners can use the [internal workflow](guidance/internal-delivery/service-workflow.md) to assess the deployed journey and route sprint findings.
 
+## Adapt a service brand
+
+Choose the core family and fallback order using [Font size and family](guidance/utilities/font-size-and-family.md#choose-the-family-and-fallback). Map brand colours to semantic roles and verify component states and Windows contrast themes using [Colour](guidance/utilities/example_colours.md#map-the-brand-palette-to-roles). Record the tested combinations in the host service.
+
 ## Find a guide
 
 ### Which guide do I need?

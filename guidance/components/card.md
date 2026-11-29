@@ -440,7 +440,7 @@ Run these checks on a representative page using the component. Include each supp
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- <a id="psds-test-0086"></a>`PSDS-TEST-0086` <a id="psds-req-0116"></a>`PSDS-REQ-0116` **Card content meets colour contrast requirements.** When you look at a card and use a colour contrast analyzer, contrast between the text and background colour is at least 4:5:1.
+- <a id="psds-test-0086"></a>`PSDS-TEST-0086` <a id="psds-req-0116"></a>`PSDS-REQ-0116` **Card content meets colour contrast requirements.** When you look at a card and use a colour contrast analyzer, contrast between the text and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 

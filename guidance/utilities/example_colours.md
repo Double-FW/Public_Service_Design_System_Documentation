@@ -2,11 +2,42 @@
 
 Document ID: `PSDS-DOC-0084`
 
-Change the colour of text and the background colour of an item.
+The US government design system palette below is an example. A service can use its own brand palette. Approve each foreground, background and state in the component where people use it. A swatch has no contrast ratio on its own.
+
+## Map the brand palette to roles
+
+Name tokens by purpose, such as page surface, body text, link, action background, action text, focus indicator and error text. Map brand values to these roles once in the theme. For example, a pale brand colour can fill an information panel when paired with sufficiently dark text. Keep the panel heading or icon label meaningful when the fill disappears.
+
+For each light and dark theme, record the component, state, foreground, actual adjacent background, measured ratio and outcome. Check default, hover, focus, selected, pressed and error states. Include translucent layers, gradients and images at the least favourable position where text can appear. If a pairing fails, change the role value, weight or surface and retest every component using it.
+
+- Regular text needs at least 4.5:1 contrast. Large text (at least 18 pt regular or 14 pt bold) needs at least 3:1. Apply the criterion’s exceptions where relevant. [WCAG contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+- Visual information needed to identify a control or its state, and meaningful parts of graphics, generally need at least 3:1 against adjacent colours. Check focus visibility and whether focus is obscured in the integrated page. [WCAG non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
+- Underline links in running text, label errors and use a check mark or another discernible cue for selection. Check that removing colour preserves the meaning.
+
+## Support Windows contrast themes
+
+Windows High Contrast Mode (WHCM), called *contrast themes* in Windows 11, lets people select their own colours. Keep native controls and allow the browser to apply that palette. Shadows and background fills can disappear. Give essential boundaries and focus indicators an outline or border. Use text or shapes for state and `currentColor` for single-colour SVG icons. Leave forced colour adjustment enabled by default.
+
+```css
+@media (forced-colors: active) {
+  .service-action {
+    color: ButtonText;
+    background-color: ButtonFace;
+    border: 1px solid ButtonText;
+  }
+
+  .service-action:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}
+```
+
+Use developer-tools emulation for an early check. For acceptance, enable a Windows contrast theme on a supported Windows browser. Try both a light and a dark contrast theme. Tab through links, buttons, inputs and dialogs. Trigger an error, select an option and inspect icons and chart keys. Verify that focus, selection, current location, errors and control boundaries remain identifiable. Check that text is readable on the user’s chosen surfaces and controls still work. Record the theme, browser, component, state and observed result. [CSS forced colours](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors)
 
 ## CSS properties
 
-background-color colour
+`background-color` and `color`
 
 ## Examples and usage
 
@@ -14,7 +45,7 @@ Utilities, values, and variants may be activated and deactivated in [advanced se
 
 ### Text colour
 
-CSS property: colour
+CSS property: `color`
 
 - responsive
 - active

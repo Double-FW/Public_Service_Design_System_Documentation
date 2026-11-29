@@ -246,7 +246,7 @@ Run these checks on a representative page using the component. Include each supp
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- <a id="psds-test-0500"></a>`PSDS-TEST-0500` <a id="psds-req-0521"></a>`PSDS-REQ-0521` **Appropriate colour contrast between tooltip text and background.** When you view the tooltip and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the background and text is at least 4:5:1.
+- <a id="psds-test-0500"></a>`PSDS-TEST-0500` <a id="psds-req-0521"></a>`PSDS-REQ-0521` **Appropriate colour contrast between tooltip text and background.** When you view the tooltip and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the background and text is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
