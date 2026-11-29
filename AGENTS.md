@@ -2,13 +2,17 @@
 
 ## Scope and retrieval
 
-Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Treat the current paths as document IDs. Keep the H1 with every section retrieved from the same document. Use component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
+Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Treat the current paths as document IDs. Keep the H1 with every section retrieved from the same document. Use principle, component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
 
 1. Classify the task by user goal, surface, variant and required behaviour. Retrieve the most specific guide, then follow relevant in-set links for dependencies.
 2. Record the relevant guide paths and sections, test conditions, applicability and WCAG criteria where stated. Keep test procedures together with expected results. Keep complete fenced code blocks with their variant heading and any stated dependencies.
 3. Write an implementation contract with the host design system, visible and accessible names, semantics, focus, input methods, states, error recovery, data requirements and equivalent outputs. Prefer native elements when they satisfy the contract.
 4. Translate the HTML and styling examples into host components, routes, tokens and assets. Map state, event and focus handling explicitly. Treat an example’s styling or JavaScript dependency as part of the integration work.
 5. Run the relevant tests against the implemented journey. Record the build, variant, browser, input method, assistive technology and outcome. Label checks that are unrun, blocked or inapplicable. Report a pass only when the expected outcome was observed.
+
+## Import principle decisions
+
+Read the [governance map](guidance/principles/governance-map.json) when importing principles into a service governance system. Version 1 covers the shared-device reminder pilot. Resolve paths from the repository root at the revision being imported. Match records by stable ID, record the source commit and map the suggested role to a local decision owner. Keep local approvals and observed test results in the service’s records. An import creates guidance with verification pending. Revisit the local decision when its source or applicability changes.
 
 ## Training and governance
 
