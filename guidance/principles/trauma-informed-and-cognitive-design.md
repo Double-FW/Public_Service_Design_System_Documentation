@@ -16,6 +16,8 @@ Use short sections with descriptive headings. Keep instructions beside the quest
 
 Tell people whether work is saved, where they can return and when a draft expires. On return, show what is complete and the next action. On a shared device, saving a sensitive draft or sending a reminder can expose someone's circumstances. Explain the choices before saving or sending, including what appears in the message. Offer a way to continue without a reminder. [Progress easily](../patterns/complete-a-complex-form/progress-easily.md)
 
+Use the person’s choice about reminders to plan a test of both the return journey and the delivery system. [Plan a shared-device reminder test](strategies-in-accessibility-testing.md#plan-a-shared-device-reminder-test)
+
 ## Explain how information will be handled
 
 For each sensitive field, agree its purpose, who needs access, who receives it and how long it is kept. Remove fields the team cannot justify. Give a short explanation where people make the decision and a route to fuller information. Check what the service actually stores and shares before promising confidentiality. Keep personal accounts out of analytics, session recordings and test fixtures. Ask what support would help and give people control over optional sharing with another organisation.
