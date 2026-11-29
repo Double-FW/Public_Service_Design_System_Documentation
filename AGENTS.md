@@ -16,6 +16,10 @@ Use guidance/**/*.md as the document set. Use each named Markdown file as the gu
 
 Read the [governance map](guidance/principles/governance-map.json) when importing principles into a service governance system. Version 1 covers the shared-device reminder pilot. Resolve paths from the repository root at the revision being imported. Match records by stable ID, record the source commit and map the suggested role to a local decision owner. Keep local approvals and observed test results in the service’s records. An import creates guidance with verification pending. Revisit the local decision when its source or applicability changes.
 
+## Procurement and delivery workflows
+
+For a supplier response, retrieve the [vendor checklist](guidance/vendor-procurement/delivery-checklist.md) and [market profiles](guidance/vendor-procurement/jurisdiction-and-reporting.md). For local acceptance and management reporting, retrieve the [internal delivery workflow](guidance/internal-delivery/service-workflow.md). Use workflow as the document kind for these guides. Pin evidence to the assessed build. Draft tickets and report rows within the host permissions and route unresolved claims to the named reviewer.
+
 ## Training and governance
 
 - Keep guide text, code examples and test procedures connected through stable IDs and the imported revision, retaining resolved paths and section headings. Create an evaluation split by guide or closely related family to avoid leakage from near-duplicate variants.

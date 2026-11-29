@@ -497,6 +497,21 @@
       "path": "guidance/templates/component-semantics-contract.md"
     },
     {
+      "id": "PSDS-DOC-0100",
+      "title": "Supplier checklist for third-sector procurement",
+      "path": "guidance/vendor-procurement/delivery-checklist.md"
+    },
+    {
+      "id": "PSDS-DOC-0101",
+      "title": "Jurisdiction and reporting profiles",
+      "path": "guidance/vendor-procurement/jurisdiction-and-reporting.md"
+    },
+    {
+      "id": "PSDS-DOC-0102",
+      "title": "Integrate accessibility evidence into internal delivery",
+      "path": "guidance/internal-delivery/service-workflow.md"
+    },
+    {
       "id": "psds-optional-draft-reminder",
       "title": "How can someone decline a reminder and still return to a saved draft?",
       "path": "guidance/principles/trauma-informed-and-cognitive-design.md",
