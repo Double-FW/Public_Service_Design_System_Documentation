@@ -1,5 +1,7 @@
 # Testing techniques
 
+Document ID: `PSDS-DOC-0006`
+
 Use this guide to run accessibility checks on a public-service website, inspect the results and record what you observed. Use [Strategies in accessibility testing](strategies-in-accessibility-testing.md) to choose tasks and test conditions, and [Integrated accessibility](integrated-accessibility.md) to assign checks and manage findings.
 
 ## Set the baseline and sample
@@ -37,9 +39,19 @@ Run the checks on the sampled pages and task states. Use the detailed checks in 
 
 ### Check a declined reminder
 
-Save a fictional draft, decline the optional reminder and leave the service. Advance the test to the end of the reminder delivery window. Check the test delivery log for that draft. Confirm that no reminder was sent. Return by the route given when saving. Check that the saved answers are present, the draft is clearly marked as unsubmitted and the next step is identifiable.
+#### PSDS-TEST-0001 Verify reminder delivery
 
-Use a separate fictional draft that opts in to confirm the delivery path ran. If the positive check fails or the log is unavailable, record reminder delivery as unverified. Record the return journey separately. [Record evidence and hand off findings](integrated-accessibility.md#record-evidence-and-hand-off-findings)
+Verifies `PSDS-REQ-0001`.
+
+Save a fictional draft, decline the optional reminder and leave the service. Advance the test to the end of the reminder delivery window. Check the test delivery log for that draft. Confirm that no reminder was sent.
+
+Use a separate fictional draft that opts in to confirm the delivery path ran. If the positive check fails or the log is unavailable, record reminder delivery as unverified. Record the delivery outcome.
+
+#### PSDS-TEST-0002 Verify draft recovery
+
+Verifies `PSDS-REQ-0002`.
+
+Save a fictional draft, decline the reminder and leave. Return using the instructions given when saving. Check that the saved answers are present, the draft is clearly marked as unsubmitted and the next step is identifiable. [Record evidence and hand off findings](integrated-accessibility.md#record-evidence-and-hand-off-findings)
 
 ## Use automation for repeatable checks
 
