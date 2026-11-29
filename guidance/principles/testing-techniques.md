@@ -35,6 +35,12 @@ Run the checks on the sampled pages and task states. Use the detailed checks in 
 | **Media** | Check the player controls and verify the alternatives that apply to the media type and target level. Play the media while checking synchronisation and completeness. | Users can operate the player and obtain the relevant information through appropriate captions, transcripts or audio description. [Planning accessible audio and video](https://www.w3.org/WAI/media/av/planning/) |
 | **Restricted conditions** | Simulate a slow connection, missing images or failure of an enhancement where relevant. Temporarily disabling CSS or JavaScript can help isolate a dependency. | Essential information and the agreed recovery or fallback route remain available where the service promises them. Record dependencies and failures that affect the task. |
 
+### Check a declined reminder
+
+Save a fictional draft, decline the optional reminder and leave the service. Advance the test to the end of the reminder delivery window. Check the test delivery log for that draft. Confirm that no reminder was sent. Return by the route given when saving. Check that the saved answers are present, the draft is clearly marked as unsubmitted and the next step is identifiable.
+
+Use a separate fictional draft that opts in to confirm the delivery path ran. If the positive check fails or the log is unavailable, record reminder delivery as unverified. Record the return journey separately. [Record evidence and hand off findings](integrated-accessibility.md#record-evidence-and-hand-off-findings)
+
 ## Use automation for repeatable checks
 
 Use a browser extension for a quick scan or a rules engine such as [axe-core](https://github.com/dequelabs/axe-core) in a supported browser test to detect regressions. Run checks after the states they need to inspect are visible. Use linting for code-level patterns and an inspector to diagnose specific results.

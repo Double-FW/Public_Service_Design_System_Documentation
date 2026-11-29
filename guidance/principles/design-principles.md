@@ -44,6 +44,8 @@ Record which task is affected, who encounters the barrier, whether a usable alte
 
 ## Earn trust
 
+Before asking for sensitive information, agree why it is needed, who will receive it and how to explain this at the point of collection. [Explain how information will be handled](trauma-informed-and-cognitive-design.md#explain-how-information-will-be-handled)
+
 **Trust has to be earned every time.** public service websites and digital services can’t assume it. Trust is about understanding and meeting or exceeding expectations, a process that can be established quickly and maintained over continued interactions but is easily damaged. Be reliable, consistent, and honest. Reduce the impact of failure with solid design and engineering. Be a good steward of your audience’s data, resources, and time.
 
 ### Key considerations
@@ -110,11 +112,11 @@ The following are practical actions you can take:
 - **Use service provider resources.** Reach out to your service provider’s accessibility team, and build a relationship with them.
 - **Learn about assistive technology.** Visit the Web Accessibility Initiative website to get familiar with the basic ways people use assistive technology and [how people with disabilities use the web](https://www.w3.org/WAI/people-use-web/).
 - **Follow accessibility standards.** Use the service’s applicable accessibility baseline and verify the implementation against [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
-- **Work from existing resources.** Consult applicable service.example.org, the service team, and the service team Accessibility Guide.
+- **Work from existing resources.** Ask the service owner which accessibility guidance and support routes apply.
 - **Develop accessible code.** Ensure front-end code is written accessibly and conducts manual and automated testing.
 - **Write accessible content.** Ensure content is written in plain language and headings, images, and links are accurately labelled.
 - **Build accessible designs.** Ensure designs are accessible, pages are laid out in a logical order, and content meets color-contrast requirements.
-- **Test broadly.** Test with a broad range of users and abilities throughout the design and development process, including manual accessibility testing using the Trusted Tester and ICT Testing Baseline.
+- **Test broadly.** Test with a broad range of users and abilities throughout the design and development process, using manual checks appropriate to the service’s agreed accessibility baseline. If the organisation has adopted Trusted Tester or the ICT Testing Baseline, record where that method applies.
 - **Be responsive.** Fix accessibility issues when you discover them.
 - **Contract for accessibility.** Use the Accessibility Requirements Tool (ART) to incorporate accessibility requirements into your contracts.
 
@@ -191,7 +193,7 @@ The following are practical actions you can take:
 - **Actively collect issues.** Offer users a mechanism to report bugs and issues, and be responsive to these reports.
 - **Collect direct feedback.** Actively collect, review, and address feedback about your product or service through methods like surveys or customer emails.
 - **Analyse analytics data.** Implement both the public service-wide Digital Analytics Program (DAP) and service provider-specific analytics services, and analyse the data.
-- **Analyse search results.** Include a search function on your site (through service.example.org or another tool), and analyse the search data.
+- **Analyse search results.** Include a search function on your site, and analyse the search data.
 - **Analyse social media data.** If you use social media platforms, analyse the data from these platforms.
 - **Publish metrics.** Publish metrics internally and externally.
 - **Coordinate large projects with service design.** Conduct a service design analysis when designing, coordinating, or consolidating large sites or services.

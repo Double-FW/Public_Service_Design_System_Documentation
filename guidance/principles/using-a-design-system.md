@@ -12,6 +12,10 @@ Identify the host design system and framework. Use the available implementation 
 
 Create wireframes and prototypes using the host design assets. Check common states with users, including keyboard operation, error recovery and how information is presented.
 
+### Service owners, content designers and frontline staff
+
+Walk through the task from the first question to the response the person receives. For each pattern, ask what the service team still needs to decide and test. A form can collect a contact preference. The service owner decides which reminders are optional, the content designer explains the choice and frontline staff check that the same choice carries through an assisted application. [Make pausing safe](trauma-informed-and-cognitive-design.md#make-pausing-safe)
+
 ## Before adoption
 
 Identify the navigation, forms, feedback and content structures the service needs. Confirm the accessibility and service requirements that apply. Compare their needs with component and pattern coverage before selecting or extending the system.

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "id": "psds-optional-draft-reminder",
+      "source_path": "guidance/principles/trauma-informed-and-cognitive-design.md",
+      "source_heading": "Make pausing safe",
+      "applies_when": "A service offers optional reminders for a saved application.",
+      "delivery_stage": [
+        "service design",
+        "implementation",
+        "verification"
+      ],
+      "decision": "How can someone decline a reminder and still return to a saved draft?",
+      "expected_outcome": "The person can decline, receives no reminder and can resume at the next step.",
+      "suggested_owner_role": "Service owner",
+      "guidance_status": "Design recommendation",
+      "related_guides": [
+        {
+          "path": "guidance/principles/strategies-in-accessibility-testing.md",
+          "heading": "Plan a shared-device reminder test"
+        },
+        {
+          "path": "guidance/principles/testing-techniques.md",
+          "heading": "Check a declined reminder"
+        }
+      ],
+      "verification_method": "Exercise both reminder choices with fictional drafts and inspect the return journey and test delivery log.",
+      "expected_evidence": "Record the observed delivery outcome for each choice and whether the returning user could identify the draft and next action.",
+      "data_handling": "Use fictional contact details and a test delivery channel. Keep personal disclosures out of evidence."
+    }
+  ]
+}
