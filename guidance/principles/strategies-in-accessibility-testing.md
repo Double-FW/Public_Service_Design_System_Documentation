@@ -34,6 +34,10 @@ Image alternatives depend on purpose. Check that informative images convey their
 3. **Match the method to the question.** Use automated checks for repeatable signals, manual checks for behaviour and context, and research with disabled people for how the task works in practice. Use readability scores as editorial prompts and review actual comprehension through tasks. Record limitations in the evidence, including what a small qualitative study can tell you about the people and tasks observed.
 4. **Test the combination.** For a user who reads through a screen reader and Braille output on an intermittent connection, submit an incomplete form, correct the error and retry after an interrupted response where the service supports recovery. Check that the error identifies the field and correction, valid answers are retained, and the user can tell whether the submission succeeded. Record the conditions, observed result and barriers. [Integrated accessibility](integrated-accessibility.md#record-evidence-and-hand-off-findings)
 
+### Plan a shared-device reminder test
+
+A person using a shared phone wants to save an application and return without receiving a reminder. Treat an unwanted message as a priority because it could disclose contact with the service. Use a fictional application and a test delivery channel. The person must be able to decline, return and recognise the next step, and the service must honour their choice. Record any channel or assisted route outside the sample. [Check a declined reminder](testing-techniques.md#check-a-declined-reminder)
+
 ## Prioritise barriers and coverage
 
 Start with essential journeys and their failure and recovery states. Include valuable routes that are seldom used, such as a time-sensitive appeal or a way to recover an account. Prioritise the effect on the task, the consequences, who encounters the barrier and whether a usable alternative exists. When time is limited, record untested scenarios and the implication for the release. Automated results can help find regressions. Triage them using the effect on people alongside findings from manual testing and research.
