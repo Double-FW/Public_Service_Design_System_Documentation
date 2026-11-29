@@ -102,6 +102,24 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 - **Package usage:** `@forward "ds-validation";`
 - **Dependencies:** `ds-form`, `ds-fieldset`, `ds-legend`, `ds-alert`, `ds-checklist`, `ds-label`, `ds-input`, `ds-button`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Correct a field before submission. Source: PSDS-DOC-0054 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Associate the error with its field, expose invalid state and explain how to correct the value. Link any summary entry to the field.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Submit an invalid value | Retain the answer, identify the affected field and allow keyboard navigation to it. | Exercise this scenario in the host service and compare the observed result. |
+| Correct the value | Remove stale error text and invalid state while preserving the corrected answer. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0516](#psds-test-0516) — Submit invalid content with a keyboard. Show an actionable message, retain input and support correction and resubmission.
+- [PSDS-TEST-0517](#psds-test-0517) — Enter a valid value. The interface clears obsolete error messages and states.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 These are suggested checks for the integrated design.

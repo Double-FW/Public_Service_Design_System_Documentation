@@ -129,6 +129,24 @@ Use the same destinations and semantic markup for the plain-text visual variant.
 
 - Specify equivalent cues, actions and state across modalities. Use structural semantics and test the supported input and output paths. [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX)
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Switch the service language. Source: PSDS-DOC-0031 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use language names in their own language with appropriate language metadata. Identify the current selection and use links when navigating to translations.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Select another language | Open the equivalent content where available and expose the new page language. | Exercise this scenario in the host service and compare the observed result. |
+| Translation is unavailable | Explain what is available and give a clear route back or to language support. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0313](#psds-test-0313) — Screen reader announces text, label or supportive text.
+- [PSDS-TEST-0314](#psds-test-0314) — Assistive technology can identify the languages used in the language selector.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

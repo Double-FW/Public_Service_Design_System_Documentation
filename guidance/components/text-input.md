@@ -80,6 +80,24 @@ The design system tested the text input component for accessibility. You should 
 - **Package usage:** `@forward "ds-input";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Enter a service reference. Source: PSDS-DOC-0050 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a visible label associated with a native input or textarea, and connect any hint or error. Choose the appropriate single-line or multiline variant.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Type, paste or revise | The value remains editable and the label stays available after entry. | Exercise this scenario in the host service and compare the observed result. |
+| Submit an invalid value | Retain it, identify the problem in text and allow the person to correct it. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0486](#psds-test-0486) — Screen reader announces field purpose.
+- [PSDS-TEST-0487](#psds-test-0487) — Screen reader announces field labels and instructions.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

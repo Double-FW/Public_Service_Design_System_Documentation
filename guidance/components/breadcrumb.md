@@ -248,6 +248,24 @@ The design system tested the breadcrumb component for accessibility. You should 
 - **Package usage:** `@forward "ds-breadcrumb";`
 - **Dependencies:** `service-design-system-fonts`, `ds-icon`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Return to the parent service section. Source: PSDS-DOC-0010 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a named navigation landmark containing an ordered list. Give ancestors descriptive links and identify the current page.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read the trail | The order runs from the broadest section to the current page. Decorative separators add no spoken content. | Exercise this scenario in the host service and compare the observed result. |
+| Activate a parent link | The destination matches the named section and its heading confirms arrival. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0061](#psds-test-0061) — Screen reader announces breadcrumb link titles and state of each link.
+- [PSDS-TEST-0062](#psds-test-0062) — Screen reader provides direct description of links.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

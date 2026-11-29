@@ -85,6 +85,24 @@ Letterspacing is the spacing between individual letterforms in a block of text. 
 
 - Check character distinction, script coverage, fallback metrics, line length and user overrides before setting tokens. Test with service content at the smallest and largest supported sizes. [Accessible typography for UX and brand systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems)
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Read service content at a comfortable size. Source: PSDS-DOC-0053 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use semantic headings and labels independently of their visual styling. Apply the service type settings and support user overrides.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read by heading or enlarge text | Heading structure remains meaningful. Labels and content remain visible at the enlarged size. | Exercise this scenario in the host service and compare the observed result. |
+| Override spacing or font | Text reflows without clipping and the reading order and controls remain usable. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0513](#psds-test-0513) — Headings are present, appropriate, and follow logical order.
+- [PSDS-TEST-0514](#psds-test-0514) — Text can be resized without loss of information.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

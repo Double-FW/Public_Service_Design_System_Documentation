@@ -239,6 +239,24 @@ The design system tested the checkbox component for accessibility. You should te
 - **Package usage:** `@forward "ds-checkbox";`
 - **Dependencies:** `service-design-system-fonts`, `ds-fieldset`, `ds-legend`, `ds-input-list`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose more than one contact method. Source: PSDS-DOC-0015 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use labelled native checkboxes grouped under the question in a fieldset with a legend.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Toggle one option with Space or its label | Its checked state changes and the other choices retain their state. | Exercise this scenario in the host service and compare the observed result. |
+| Review the group | Each selected method is identifiable by name and state before submission. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0114](#psds-test-0114) — Screen reader values for checkbox buttons match screen display.
+- [PSDS-TEST-0115](#psds-test-0115) — Screen reader announces all labels.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

@@ -687,6 +687,24 @@ Implementing the in-page navigation component requires a few additions and adjus
 
 - Specify equivalent cues, actions and state across modalities. Use structural semantics and test the supported input and output paths. [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX)
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Jump to a section of long guidance. Source: PSDS-DOC-0028 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a named navigation landmark with fragment links to uniquely identified sections. Match the link wording to each heading.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Activate a section link | The matching heading is visible and the reading position reaches the section. | Exercise this scenario in the host service and compare the observed result. |
+| Continue navigating | Reading and keyboard navigation continue from the destination in logical order. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0280](#psds-test-0280) — Screen reader provides clear description of links.
+- [PSDS-TEST-0281](#psds-test-0281) — Link text provides direct location description.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

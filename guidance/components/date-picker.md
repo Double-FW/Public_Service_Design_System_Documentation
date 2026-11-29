@@ -116,6 +116,24 @@ The design system tested the date picker component for accessibility. You should
 - **Package usage:** `@forward "ds-date-picker";`
 - **Dependencies:** `service-design-system-fonts`, `ds-icon`, `ds-input`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Enter an appointment date. Source: PSDS-DOC-0019 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Give the date field a label and format hint. Name the calendar opener and expose the selected date.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Type a date or choose one in the calendar | Both routes produce the same displayed and submitted date. Closing the calendar restores a usable focus position. | Exercise this scenario in the host service and compare the observed result. |
+| Enter an impossible date | Identify the field and explain the correction while preserving the attempted entry. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0163](#psds-test-0163) — Screen reader announces date picker fields and their purpose.
+- [PSDS-TEST-0164](#psds-test-0164) — Screen reader announces date picker component and date selection status.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

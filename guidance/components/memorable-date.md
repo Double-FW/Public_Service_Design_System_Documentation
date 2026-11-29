@@ -171,6 +171,24 @@ The design system tested the memorable date component for accessibility. You sho
 - **Package usage:** `@forward "ds-memorable-date";`
 - **Dependencies:** `service-design-system-fonts`, `ds-form-group`, `ds-input`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Enter a date of birth from memory. Source: PSDS-DOC-0034 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Group the day, month and year under a shared legend. Label each part and give an example matching the displayed order.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Enter each part | The intended unit and value are clear as focus moves through the group. | Exercise this scenario in the host service and compare the observed result. |
+| Enter an impossible combination | Retain the parts and identify what needs correcting at the group or relevant field. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0334](#psds-test-0334) — Screen reader announces example text, label or supportive text.
+- [PSDS-TEST-0335](#psds-test-0335) — Field labels, date values and formats are announced.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

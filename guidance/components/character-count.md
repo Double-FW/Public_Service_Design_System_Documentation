@@ -119,6 +119,24 @@ The design system tested the character count component for accessibility. You sh
 - **Package usage:** `@forward "ds-character-count";`
 - **Dependencies:** `service-design-system-core`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Write a supporting statement within a limit. Source: PSDS-DOC-0014 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Label the text area and associate the limit and error with it. Make the remaining allowance available in text.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Type or paste beyond the limit | Preserve the statement. Report how much needs removing without interrupting every keystroke. | Exercise this scenario in the host service and compare the observed result. |
+| Shorten the answer | Update the count and clear the obsolete error while keeping focus in the field. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0106](#psds-test-0106) — Screen reader announces violations of character limit.
+- [PSDS-TEST-0107](#psds-test-0107) — Users receive feedback about character count errors.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

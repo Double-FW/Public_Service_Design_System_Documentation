@@ -241,6 +241,24 @@ The design system tested the search component for accessibility. You should test
 - **Package usage:** `@forward "ds-search";`
 - **Dependencies:** `service-design-system-fonts`, `ds-button`, `ds-icon`, `ds-input`, `service-design-system-helpers`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Find a service by keyword. Source: PSDS-DOC-0042 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a search landmark with a labelled query field and a named submit button.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Submit the query | The results identify the search term and provide a meaningful heading. Keyboard submission and button activation agree. | Exercise this scenario in the host service and compare the observed result. |
+| Receive no results | Retain the query and offer a clear way to revise it or browse services. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0414](#psds-test-0414) — You hear the labels for “search” and “search button.”
+- [PSDS-TEST-0415](#psds-test-0415) — You hear the roles “button” and “text edit.”
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

@@ -229,6 +229,24 @@ The design system tested the side navigation component for accessibility. You sh
 - **Package usage:** `@forward "ds-sidenav";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Move between related service sections. Source: PSDS-DOC-0044 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a named navigation landmark, nested lists for hierarchy and an explicit current-page indication.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Find the current section | The active page and its place in the hierarchy are identifiable without colour. | Exercise this scenario in the host service and compare the observed result. |
+| Follow a sibling link | The destination heading and current-page state agree with the selected link. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0437](#psds-test-0437) — Screen reader provides direct description of links.
+- [PSDS-TEST-0438](#psds-test-0438) — Side navigation link titles and states of links are announced.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

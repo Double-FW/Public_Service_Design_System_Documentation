@@ -110,6 +110,24 @@ The design system tested the list component for accessibility. You should test y
 
 - **Package usage:** `@forward "ds-list";`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Read a sequence of required documents. Source: PSDS-DOC-0033 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use an ordered list when sequence matters and an unordered list for peers. Represent each item as a list item.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read item by item | List structure, order and nesting are available visually and to assistive technology. | Exercise this scenario in the host service and compare the observed result. |
+| Resize or reflow | Markers and item text remain associated and the sequence remains intact. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0322](#psds-test-0322) — Screen reader correctly reads unordered lists.
+- [PSDS-TEST-0323](#psds-test-0323) — Screen reader correctly reads ordered lists.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

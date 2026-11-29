@@ -89,6 +89,24 @@ The design system tested the range slider component for accessibility. You shoul
 - **Package usage:** `@forward "ds-range";`
 - **Dependencies:** `service-design-system-fonts`, `ds-label`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose an approximate distance. Source: PSDS-DOC-0041 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a labelled range control exposing its minimum, maximum, step and current value. Include units in the value description.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Adjust by keyboard or pointer | The displayed and accessible values change together within the supported range. | Exercise this scenario in the host service and compare the observed result. |
+| Reach a limit | The value stops at the boundary and the person can move focus onward. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0392](#psds-test-0392) — Screen readers announce the range slider component and its function in the form or page.
+- [PSDS-TEST-0393](#psds-test-0393) — Screen readers announce the value and limit of the range slider.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

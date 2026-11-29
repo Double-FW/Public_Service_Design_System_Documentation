@@ -306,6 +306,24 @@ The design system tested the prose component for accessibility. You should test 
 - **Package usage:** `@forward "ds-prose";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Read and navigate an explanation of eligibility. Source: PSDS-DOC-0039 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use paragraphs, meaningful headings, lists and native links matching the content structure.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Navigate by heading | The heading sequence conveys the structure and each section has a meaningful title. | Exercise this scenario in the host service and compare the observed result. |
+| Enlarge text or change spacing | The reading sequence is preserved and content remains readable without overlap. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0370](#psds-test-0370) — Users can navigate between sections using only a keyboard.
+- [PSDS-TEST-0371](#psds-test-0371) — Heading levels are logical.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

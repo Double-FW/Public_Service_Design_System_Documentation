@@ -146,6 +146,24 @@ The design system tested the input prefix/suffix component for accessibility. Yo
 - **Package usage:** `@forward "ds-input-prefix-suffix";`
 - **Dependencies:** `ds-input`, `ds-icon`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Enter an amount with the correct units. Source: PSDS-DOC-0030 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a labelled input whose label or description communicates the currency or unit. Keep decorative repeated symbols out of the accessible name.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Focus the field | The person can identify the expected quantity and unit before typing. | Exercise this scenario in the host service and compare the observed result. |
+| Review the entered value | The value retains its meaning when read aloud, enlarged or presented without visual alignment. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0301](#psds-test-0301) — Screen reader announces text, label or supportive text.
+- [PSDS-TEST-0302](#psds-test-0302) — Each icon has a consistent meaning across pages.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

@@ -535,6 +535,24 @@ The design system tested the icon list component for accessibility. You should t
 - **Package usage:** `@forward "ds-icon-list";`
 - **Dependencies:** `service-design-system-fonts`, `ds-input`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Read evidence requirements with supporting icons. Source: PSDS-DOC-0025 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a semantic list and visible text for each item. Hide redundant icons from assistive technology and supply text for any extra meaning.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read down the list | Each requirement is heard or read once, with any meaningful status attached to the correct item. | Exercise this scenario in the host service and compare the observed result. |
+| View without icons | The requirements and their order remain understandable. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0245](#psds-test-0245) — Text and icons retain functionality when screen is magnified.
+- [PSDS-TEST-0246](#psds-test-0246) — Screen reader announces icon meaning and purpose when needed.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

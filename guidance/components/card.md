@@ -410,6 +410,24 @@ The design system tested the card component for accessibility. You should test y
 - **Package usage:** `@forward "ds-card";`
 - **Dependencies:** `service-design-system-fonts`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose a service from a set of cards. Source: PSDS-DOC-0013 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Give the card a descriptive heading and the destination a native link. Any secondary action has its own control.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read the card in sequence | The heading, summary and actions make sense together without relying on the card border. | Exercise this scenario in the host service and compare the observed result. |
+| Activate a secondary action | Only its named action runs. Focus remains predictable and the main destination is still available. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0097](#psds-test-0097) — Card content is announced in the same order it appears on the page.
+- [PSDS-TEST-0098](#psds-test-0098) — Screen reader announces roles and states of links.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

@@ -394,6 +394,24 @@ The design system tested the button group component for accessibility. You shoul
 - **Package usage:** `@forward "ds-button-group";`
 - **Dependencies:** `ds-button`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Choose whether to submit or save. Source: PSDS-DOC-0011 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use separately named native buttons in a logical sequence. Where the group needs a name, derive it from a visible heading.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Tab through the actions | Focus follows the displayed order, with each action distinguishable by its name. | Exercise this scenario in the host service and compare the observed result. |
+| Activate Save draft | Only saving takes place. The feedback identifies what happened and how to return. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0074](#psds-test-0074) — Buttons are announced in the same order that they appear on the page.
+- [PSDS-TEST-0075](#psds-test-0075) — Screen reader announces labels and state of each element.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

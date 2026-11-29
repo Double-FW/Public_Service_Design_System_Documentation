@@ -275,6 +275,24 @@ The design system tested the link component for accessibility. You should test y
 - **Package usage:** `@forward "ds-link";`
 - **Dependencies:** `service-design-system-fonts`, `ds-icon`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Follow guidance about eligibility. Source: PSDS-DOC-0032 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a native link with an actual destination and meaningful text. Preserve browser link behaviour.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Focus and press Enter | The expected destination opens and the focus indicator is visible before activation. | Exercise this scenario in the host service and compare the observed result. |
+| Return using browser navigation | The person can locate the originating context and continue reading. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0317](#psds-test-0317) — The link is operable using the enter and spacebar keys.
+- [PSDS-TEST-0318](#psds-test-0318) — Focus indicator is clearly visible on links.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

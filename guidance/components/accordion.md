@@ -500,6 +500,24 @@ The design system tested the accordion component for accessibility. You should t
 - **Package usage:** `@forward "ds-accordion";`
 - **Dependencies:** `service-design-system-fonts`, `ds-icon`
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Find evidence needed for an application. Source: PSDS-DOC-0007 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use a heading containing a button named “Evidence you need”. Associate it with its panel and expose expanded state.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Activate with Enter, Space or touch | Reveal the panel, update the state and keep focus on the heading button. | Exercise this scenario in the host service and compare the observed result. |
+| Collapse and continue | Hide the panel from reading and tab order. The next Tab reaches the next available control. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0024](#psds-test-0024) — Screen reader announces “expanded” state with expected keys.
+- [PSDS-TEST-0025](#psds-test-0025) — Screen reader announces “collapsed” state with expected keys.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

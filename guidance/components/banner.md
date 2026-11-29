@@ -50,6 +50,24 @@ Use the same content and disclosure semantics if the host renders a custom eleme
 </service-verification-banner>
 ~~~
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Verify who operates the service. Source: PSDS-DOC-0009 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Use visible operator text. In the expandable variant, name the disclosure button and expose its expanded state.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Open the explanation | Retain focus on the button and expose the verification information immediately after it. | Exercise this scenario in the host service and compare the observed result. |
+| Close the explanation | Return the button to collapsed state and remove hidden links from the tab order. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0047](#psds-test-0047) — Screen reader does not announce decorative icons.
+- [PSDS-TEST-0048](#psds-test-0048) — Screen reader announces the lock icon inside the parentheses.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 Run these checks on a representative page using the component. Include each supported variant and record the observed result and test environment.

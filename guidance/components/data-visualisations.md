@@ -152,6 +152,24 @@ Use this structure for the line or bar view. Render the graphic and the visible 
 </figure>
 ~~~
 
+## Component semantics contract
+
+Version 1.0 for web services. **Task:** Compare service waiting times. Source: PSDS-DOC-0018 at `ab8621e2e9326e5ca323046429fa7aa69f5dbf0a`.
+
+Name the chart and provide its takeaway and underlying values in accessible text or a table. Label series independently of colour.
+
+| Trigger | Expected experience | Verification |
+|---|---|---|
+| Read without the graphic | The same periods, units and comparisons are available in the alternative representation. | Exercise this scenario in the host service and compare the observed result. |
+| Change a filter | Update the chart, summary and values together. The selected period and resulting comparison remain clear. | Repeat the journey through this state and record any difference. |
+
+Use these component checks alongside the two scenarios:
+
+- [PSDS-TEST-0147](#psds-test-0147) — Use greyscale and forced colours. Lines or groups remain distinguishable by labels, shape, pattern or line style.
+- [PSDS-TEST-0148](#psds-test-0148) — Change a filter and compare chart, summary and table. All representations show the same selection and values.
+
+Record the chosen variant, local decisions and build evidence using the [contract template](../templates/component-semantics-contract.md#copy-into-the-service-specification).
+
 ## Accessibility tests
 
 These are suggested checks for the integrated design.
