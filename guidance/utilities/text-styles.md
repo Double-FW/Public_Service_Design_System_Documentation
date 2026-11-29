@@ -13,7 +13,7 @@ Use text styles to make service content easier to read, compare and act on. Choo
 
 Use headings for structure, labels for fields, `strong` for importance and `em` for stress emphasis. When a price, date or status changes, name the old and new values in the text. A strikethrough can reinforce the change visually.
 
-Use the core family and tested weights from [Font size and family](font-size-and-family.md). In the Verdana-based configuration, use regular weight for running text and bold for short emphasis. Confirm that a requested weight or style is present in the font and that its fallback remains readable. Use italic and tighter letter spacing sparingly. Keep long instructions and action labels in sentence case. Check mixed-case identifiers and language-specific casing when a transformation is intentional. See [CSS text transformation](https://www.w3.org/TR/css-text-3/#text-transform-property).
+Use the core family and tested weights from [Font size and family](font-size-and-family.md). Use regular weight for running text and bold for short emphasis. Confirm that a requested weight or style is present in the font and that its fallback remains readable. Use italic and tighter letter spacing sparingly. Keep long instructions and action labels in sentence case. Check mixed-case identifiers and language-specific casing when a transformation is intentional. See [CSS text transformation](https://www.w3.org/TR/css-text-3/#text-transform-property).
 
 Keep links in running text visibly underlined so users can identify them without relying on colour. Check text and link contrast against their actual backgrounds, including hover and focus. Keep a separate, visible focus indicator. See [WCAG 2.2 Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) and [Outline](outline.md).
 
@@ -24,7 +24,7 @@ Paste the example into an HTML page. The instruction uses semantic emphasis. The
 ```html
 <style>
   .application-instructions {
-    font-family: Verdana, Tahoma, system-ui, sans-serif;
+    font-family: var(--service-font-stack, Verdana, sans-serif);
     line-height: 1.5;
     overflow-wrap: anywhere;
     max-inline-size: 66ch;
@@ -68,7 +68,7 @@ The table presents two charges and a total. Each amount includes its currency sy
     border-collapse: collapse;
     inline-size: 100%;
     max-inline-size: 28rem;
-    font-family: Verdana, Tahoma, system-ui, sans-serif;
+    font-family: var(--service-font-stack, Verdana, sans-serif);
   }
 
   .charge-summary caption {

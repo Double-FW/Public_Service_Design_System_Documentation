@@ -2,7 +2,7 @@
 
 Document ID: `PSDS-DOC-0087`
 
-Use Verdana as the core typeface for public-service body text, headings and interface labels. Choose size, weight and spacing for the task and check them in the actual service. A readable label, a long set of instructions and an application reference can need different treatments.
+Use Verdana by default or choose a tested brand typeface for public-service body text, headings and interface labels. Choose size, weight and spacing for the task and check them in the actual service. A readable label, a long set of instructions and an application reference can need different treatments.
 
 - [Choose the family and fallback](#choose-the-family-and-fallback).
 - [Set size and hierarchy](#set-size-and-hierarchy).
@@ -11,7 +11,7 @@ Use Verdana as the core typeface for public-service body text, headings and inte
 
 ## Choose the family and fallback
 
-Start with who will read the content, which languages and scripts the service supports, what users need to read or compare, and the devices and conditions in which they will do it. Verdana is the starting choice for the core roles. Evaluate whether it reads clearly at the intended sizes, whether its tone suits the service and whether it renders reliably. Assess those three questions separately.
+Start with who will read the content, which languages and scripts the service supports, what users need to read or compare, and the devices and conditions in which they will do it. Compare the proposed family with Verdana on those tasks. Candidates include Segoe UI, Calibri, Aptos and a Google Fonts family such as Noto Sans with coverage for the required scripts. Availability, licence and suitability vary by platform and language. Evaluate whether it reads clearly at the intended sizes, whether its tone suits the service and whether it renders reliably. Assess those three questions separately.
 
 ### Font family
 
@@ -19,17 +19,17 @@ Use the role tokens for service content so the family can be configured consiste
 
 | Role | Family-only class | Font choice |
 |---|---|---|
-| Body text and instructions | `.font-family-body` | Verdana first, with reviewed sans-serif fallbacks. |
+| Body text and instructions | `.font-family-body` | Approved service family if configured, then Verdana, then the system’s generic sans-serif. |
 | Headings | `.font-family-heading` | The same core stack. Establish hierarchy with size, weight, spacing and semantic heading levels. |
 | Controls, labels and errors | `.font-family-ui` | The same core stack. Check recognisable characters, legible labels and wrapping inside controls. |
 | Code and command examples | `.font-family-code` | The configured monospace stack where it helps users distinguish characters or read code. |
 | Alternate editorial treatment | `.font-family-alt` | The approved alternate family for the relevant content. Apply the same coverage and readability checks. |
 
-The family-only classes also accept the type tokens `sans`, `serif` and `mono`. In this guide the `sans` type carries the core Verdana stack. The other roles can retain the families appropriate to their purpose.
+The family-only classes also accept the type tokens `sans`, `serif` and `mono`. In this guide the `sans` type carries the core service stack. The other roles can retain the families appropriate to their purpose.
 
-Start with `Verdana, Tahoma, system-ui, sans-serif` for the core stack. The browser will use an available family that can render the text, and different characters can use different fonts. Compare the actual fallback with Verdana at the same intended size. Check differences in visible letter height, width and weight that can change wrapping or emphasis. Use a tested language-specific stack where the core stack lacks suitable coverage or shaping. Set the document language, mark passages where the language changes and specify the appropriate direction for right-to-left content. See [CSS font-family matching](https://www.w3.org/TR/css-fonts-4/#font-family-prop).
+Use `Verdana, sans-serif` by default. For example, a service that selects Segoe UI uses `"Segoe UI", Verdana, sans-serif`. The final CSS generic family selects the browser’s configured sans-serif. The browser will use an available family that can render the text, and different characters can use different fonts. Compare the actual fallback with the chosen primary at the same intended size. Check differences in visible letter height, width and weight that can change wrapping or emphasis. Use a tested language-specific stack where the core stack lacks suitable coverage or shaping. Set the document language, mark passages where the language changes and specify the appropriate direction for right-to-left content. See [CSS font-family matching](https://www.w3.org/TR/css-fonts-4/#font-family-prop).
 
-Use Verdana when it is installed. The example needs no font download. If the host plans to distribute font files, check its licence before packaging them.
+For a web font, keep text available while loading and test with the font request blocked. Respect browser font and spacing overrides. The example needs no font download. If the host plans to distribute font files, check its licence before packaging them.
 
 ## Set size and hierarchy
 
@@ -45,16 +45,16 @@ Set text sizes using relative units such as `rem`, and leave browser and user re
 | `.font-<type>-<size>` | Set a type-based family and its resolved font size. | `.font-sans-md` for a deliberate use of the core sans-serif type at `md`. |
 | `.font-family-<role>` or `.font-family-<type>` | Set the family while retaining the inherited or independently defined size. | `.font-family-ui` to apply the core interface family. |
 
-The existing role tokens are `alt`, `body`, `code`, `heading` and `ui`. The type tokens are `mono`, `sans` and `serif`. All eight families use the theme size suffixes `3xs`, `2xs`, `xs`, `sm`, `md`, `lg`, `xl`, `2xl` and `3xl`. Each combination remains available according to the configured palette. The rendered sizes can change with family metrics and theme settings. Use the compiled values from the Verdana configuration when documenting a service’s actual type scale.
+The existing role tokens are `alt`, `body`, `code`, `heading` and `ui`. The type tokens are `mono`, `sans` and `serif`. All eight families use the theme size suffixes `3xs`, `2xs`, `xs`, `sm`, `md`, `lg`, `xl`, `2xl` and `3xl`. Each combination remains available according to the configured palette. The rendered sizes can change with family metrics and theme settings. Use the compiled values from the deployed configuration when documenting a service’s actual type scale.
 
 ### Reference implementation for a service form
 
-Paste this example into an HTML page. The heading, instructions, label and field use the same family stack. The label stays distinct through weight and placement. Enlarge the text or remove Verdana from the stack to check that the explanation and field remain usable.
+Paste this example into an HTML page. The heading, instructions, label and field use the same family stack. The label stays distinct through weight and placement. Enlarge the text or disable the primary font and then Verdana to check that the explanation and field remain usable.
 
 ```html
 <style>
   .reference-entry {
-    --font-core: Verdana, Tahoma, system-ui, sans-serif;
+    --font-core: var(--service-font-stack, Verdana, sans-serif);
     box-sizing: border-box;
     max-inline-size: 66ch;
     font-family: var(--font-core);
@@ -114,12 +114,12 @@ The sample reference deliberately combines potentially confusable letters and di
 
 ## Advanced settings
 
-Set the core type once in the host’s typography configuration. Map the body, heading and UI roles to the core sans-serif type. For a Sass build exposing these settings, the equivalent configuration is shown below. Use the actual package name in the host and confirm the emitted family stack and size values.
+Set the core type once in the host’s typography configuration. Map the body, heading and UI roles to the core sans-serif type. The example uses the default Verdana configuration. When adopting a brand family, configure the host’s supported family token and set its fallback stack to Verdana and sans-serif. For a Sass build exposing these settings, the equivalent configuration is shown below. Use the actual package name in the host and confirm the emitted family stack and size values.
 
 ```scss
 @use "service-design-system-core" with (
   $theme-font-type-sans: "verdana",
-  $theme-font-sans-custom-stack: (Tahoma, system-ui, sans-serif),
+  $theme-font-sans-custom-stack: (sans-serif,),
   $theme-font-role-body: "sans",
   $theme-font-role-heading: "sans",
   $theme-font-role-ui: "sans",
@@ -160,7 +160,7 @@ For critical strings, compare `I`, `l`, `1`, `O` and `0`, punctuation, diacritic
 | Check | Procedure | Expected result |
 |---|---|---|
 | <a id="psds-test-0617"></a>`PSDS-TEST-0617` Hierarchy and labels | Inspect headings, body text, labels and errors at default size. Use a screen reader to find headings and read a form field with its hint. | <a id="psds-req-0557"></a>`PSDS-REQ-0557` Heading levels reflect the content hierarchy. The label and hint are associated with their field and remain visually distinguishable. |
-| <a id="psds-test-0618"></a>`PSDS-TEST-0618` Fallback and script coverage | Try the page without Verdana. Inspect the rendered font, then test real names, currencies, translated instructions and right-to-left text where supported. Test the weights used in the service. | <a id="psds-req-0558"></a>`PSDS-REQ-0558` Text remains readable. Required characters render, joining and direction work, and labels and controls still fit. |
+| <a id="psds-test-0618"></a>`PSDS-TEST-0618` Fallback and script coverage | Test the approved primary, block or disable it to exercise Verdana, then disable both to exercise the generic fallback. Inspect the rendered font, then test real names, currencies, translated instructions and right-to-left text where supported. Test the weights used in the service. | <a id="psds-req-0558"></a>`PSDS-REQ-0558` Text remains readable. Required characters render, joining and direction work, and labels and controls still fit. |
 | <a id="psds-test-0619"></a>`PSDS-TEST-0619` Character distinction | Ask representative readers to copy a reference or interpret a value using the smallest intended size and both the core and fallback families. | <a id="psds-req-0559"></a>`PSDS-REQ-0559` Record systematic misread characters and where users hesitate. Review the family, size or reference format if confusion affects the task. |
 | <a id="psds-test-0620"></a>`PSDS-TEST-0620` Resize text | Enlarge text to 200% on a representative page. Read the instructions and use the controls. [WCAG 2.2 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) | <a id="psds-req-0560"></a>`PSDS-REQ-0560` Text remains readable and functionality is available without clipping or overlap. |
 | <a id="psds-test-0621"></a>`PSDS-TEST-0621` Reflow | Set the viewport to 320 CSS pixels wide, or use an equivalent zoom set-up for horizontally written content. Check instructions, labels, errors and actions. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | <a id="psds-req-0561"></a>`PSDS-REQ-0561` The service content reflows without requiring horizontal page scrolling for ordinary text and controls. |

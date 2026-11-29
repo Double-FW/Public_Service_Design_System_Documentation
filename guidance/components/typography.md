@@ -2,7 +2,7 @@
 
 Document ID: `PSDS-DOC-0053`
 
-Public-service websites need clear headings, readable body text and controls with legible labels. Use Verdana as the core typeface for headings, body text and interface labels, with the fallback and token settings in [Font size and family](../utilities/font-size-and-family.md#choose-the-family-and-fallback). Check readability with the intended audience, content and language.
+Public-service websites need clear headings, readable body text and controls with legible labels. Use Verdana by default or a service-tested brand family for headings, body text and interface labels, with the fallback and token settings in [Font size and family](../utilities/font-size-and-family.md#choose-the-family-and-fallback). Check readability with the intended audience, content and language.
 
 ## Typesetting with the design system
 
