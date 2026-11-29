@@ -1,5 +1,7 @@
 # Integrated accessibility
 
+Document ID: `PSDS-DOC-0004`
+
 Build accessibility checks into decisions about design, content and implementation. Finding a barrier while the team can still change the design or component reduces avoidable rework. Everyone contributes to accessibility, and each check and fix needs a named owner.
 
 Use this guide with the repository’s principles, component checks and journey patterns. The design principles explain the outcomes to work towards. The pattern and component guides give checks for a particular journey or part of the interface. This guide helps a team decide who runs those checks, where they run them and what evidence to keep. [Design principles](design-principles.md#embrace-accessibility) · [Using a design system](using-a-design-system.md)
