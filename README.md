@@ -5,6 +5,7 @@ Design guidance and accessibility checks for public-service websites and applica
 ## Find a guide
 
 - [Design principles](guidance/principles/design-principles.md) and [using a design system](guidance/principles/using-a-design-system.md)
+- [Trauma-informed and cognitive design](guidance/principles/trauma-informed-and-cognitive-design.md)
 - [Integrated accessibility testing](guidance/principles/integrated-accessibility.md) and [strategies in accessibility testing](guidance/principles/strategies-in-accessibility-testing.md)
 - [Testing techniques](guidance/principles/testing-techniques.md)
 - [Components](guidance/components/overview.md)
