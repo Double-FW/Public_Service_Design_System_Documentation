@@ -4,10 +4,19 @@ Design guidance and accessibility checks for public-service websites and applica
 
 ## Find a guide
 
-- [Design principles](guidance/principles/design-principles.md) and [using a design system](guidance/principles/using-a-design-system.md)
-- [Trauma-informed and cognitive design](guidance/principles/trauma-informed-and-cognitive-design.md)
-- [Integrated accessibility testing](guidance/principles/integrated-accessibility.md) and [strategies in accessibility testing](guidance/principles/strategies-in-accessibility-testing.md)
-- [Testing techniques](guidance/principles/testing-techniques.md)
+### Which guide do I need?
+
+| When you need to… | Use this guide |
+|---|---|
+| Agree what a good service experience should deliver | [Design principles](guidance/principles/design-principles.md) |
+| Adopt or adapt a pattern for a service | [Using a design system](guidance/principles/using-a-design-system.md) |
+| Support someone under pressure or dealing with sensitive information | [Trauma-informed and cognitive design](guidance/principles/trauma-informed-and-cognitive-design.md) |
+| Assign responsibility for checks and handoffs | [Integrated accessibility](guidance/principles/integrated-accessibility.md) |
+| Choose journeys, conditions and priorities for testing | [Strategies in accessibility testing](guidance/principles/strategies-in-accessibility-testing.md) |
+| Run a check and interpret the result | [Testing techniques](guidance/principles/testing-techniques.md) |
+
+### Components, patterns and other guidance
+
 - [Components](guidance/components/overview.md)
 - [Patterns](guidance/patterns/intro.md) with guides for [creating a profile](guidance/patterns/create-a-user-profile.md), [completing a complex form](guidance/patterns/complete-a-complex-form.md) and [selecting a language](guidance/patterns/select-a-language.md)
 - [Utilities](guidance/utilities.md)
