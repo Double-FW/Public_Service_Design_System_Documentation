@@ -1,5 +1,7 @@
 # Height and width
 
+Document ID: `PSDS-DOC-0088`
+
 Set dimensions where they help users read, operate or recognise something. Let ordinary service content grow with its text, and set limits where they improve layout without cutting off information.
 
 - [Size content that needs to reflow](#size-content-that-needs-to-reflow).
@@ -198,8 +200,8 @@ Dimension and shape families that use spacing values have palettes named `palett
 
 | Check | Procedure | Expected result |
 |---|---|---|
-| Reflow | Run the notice at 320 CSS pixels wide for horizontal writing, or at an equivalent zoom. Include a long reference and translated link label. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | Ordinary text and controls wrap without loss or horizontal page scrolling. |
-| Enlarged text | Enlarge text to 200%. Check the heading, instructions and link. [WCAG 2.2 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) | The notice and link grow as needed. Text and focus indicators stay visible, and the link still works. |
-| Overflow and viewport sizing | Check host regions that use bounded or viewport-relative heights. Tab through the contents and open mobile browser controls and the on-screen keyboard where applicable. | Users can reach, read and operate all content, including the last control. Keyboard focus does not get clipped. |
-| Ratio and cropping | Resize the appointment card and inspect the shape. Repeat in the host with the actual media and at narrow widths. | The decorative frame preserves its intended proportions. Cropping meaningful media does not remove information users need. |
-| Status without decoration | Read the appointment card with a screen reader and inspect it without styling or with forced colours where supported. | The appointment status is still available as text. The decorations add no spoken content. |
+| <a id="psds-test-0624"></a>`PSDS-TEST-0624` Reflow | Run the notice at 320 CSS pixels wide for horizontal writing, or at an equivalent zoom. Include a long reference and translated link label. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | <a id="psds-req-0564"></a>`PSDS-REQ-0564` Ordinary text and controls wrap without loss or horizontal page scrolling. |
+| <a id="psds-test-0625"></a>`PSDS-TEST-0625` Enlarged text | Enlarge text to 200%. Check the heading, instructions and link. [WCAG 2.2 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) | <a id="psds-req-0565"></a>`PSDS-REQ-0565` The notice and link grow as needed. Text and focus indicators stay visible, and the link still works. |
+| <a id="psds-test-0626"></a>`PSDS-TEST-0626` Overflow and viewport sizing | Check host regions that use bounded or viewport-relative heights. Tab through the contents and open mobile browser controls and the on-screen keyboard where applicable. | <a id="psds-req-0566"></a>`PSDS-REQ-0566` Users can reach, read and operate all content, including the last control. Keyboard focus does not get clipped. |
+| <a id="psds-test-0627"></a>`PSDS-TEST-0627` Ratio and cropping | Resize the appointment card and inspect the shape. Repeat in the host with the actual media and at narrow widths. | <a id="psds-req-0567"></a>`PSDS-REQ-0567` The decorative frame preserves its intended proportions. Cropping meaningful media does not remove information users need. |
+| <a id="psds-test-0628"></a>`PSDS-TEST-0628` Status without decoration | Read the appointment card with a screen reader and inspect it without styling or with forced colours where supported. | <a id="psds-req-0568"></a>`PSDS-REQ-0568` The appointment status is still available as text. The decorations add no spoken content. |

@@ -1,5 +1,7 @@
 # Components
 
+Document ID: `PSDS-DOC-0036`
+
 The design system components are simple and consistent solutions to common user-interface needs.
 
 ## Component catalogue
@@ -196,5 +198,5 @@ Stating validation requirements up front, with live feedback, means users won’
 
 These are suggested checks for the integrated design.
 
-1. Follow each component link and confirm the title and expected component match.
-2. Find an appropriate component for a task using headings and a screen reader links list. Navigation links identify their destination.
+1. <a id="psds-test-0350"></a>`PSDS-TEST-0350` Follow each component link and confirm the title and expected component match.
+2. <a id="psds-test-0351"></a>`PSDS-TEST-0351` Find an appropriate component for a task using headings and a screen reader links list. Navigation links identify their destination.

@@ -6,7 +6,7 @@ The design system design principles support and reflect the important guidance c
 
 ## Start with real user needs
 
-**Real user needs should inform product decisions.** Whether your audience includes members of the public or public service employees, decision-makers must include real people from the beginning of the design process. Test your team’s assumptions and the products and services you build with real people to keep focused on what is most useful and important.
+<a id="psds-req-0029"></a>`PSDS-REQ-0029` **Real user needs should inform product decisions.** Whether your audience includes members of the public or public service employees, decision-makers must include real people from the beginning of the design process. Test your team’s assumptions and the products and services you build with real people to keep focused on what is most useful and important.
 
 ### Key considerations
 
@@ -212,5 +212,5 @@ The following are practical actions you can take:
 
 These are suggested checks for the integrated design.
 
-1. Trace one design decision to a user need and show the user research or feedback used to verify it.
-2. Complete the same task with keyboard, touch and a screen reader where supported. Verify continuity between steps and a usable feedback route.
+1. <a id="psds-test-0564"></a>`PSDS-TEST-0564` Trace one design decision to a user need and show the user research or feedback used to verify it.
+2. <a id="psds-test-0565"></a>`PSDS-TEST-0565` Complete the same task with keyboard, touch and a screen reader where supported. Verify continuity between steps and a usable feedback route.

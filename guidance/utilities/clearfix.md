@@ -1,5 +1,7 @@
 # Clearfix
 
+Document ID: `PSDS-DOC-0082`
+
 Contain floated content within its parent.
 
 ## Examples and usage
@@ -139,6 +141,6 @@ This utility does not support custom values.
 
 ## Accessibility tests
 
-1. Inspect the example with and without the clearfix class. With the class applied, the parent border encloses the floated label and the following paragraph starts below it.
-2. At a narrow width and with enlarged text, check that the label remains visible and the following paragraph is readable.
-3. Read the example with a screen reader. The status precedes the instruction and the clearing box contributes no content.
+1. <a id="psds-test-0599"></a>`PSDS-TEST-0599` Inspect the example with and without the clearfix class. With the class applied, the parent border encloses the floated label and the following paragraph starts below it.
+2. <a id="psds-test-0600"></a>`PSDS-TEST-0600` At a narrow width and with enlarged text, check that the label remains visible and the following paragraph is readable.
+3. <a id="psds-test-0601"></a>`PSDS-TEST-0601` Read the example with a screen reader. The status precedes the instruction and the clearing box contributes no content.

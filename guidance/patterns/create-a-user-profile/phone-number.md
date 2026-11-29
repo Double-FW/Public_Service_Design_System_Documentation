@@ -1,5 +1,7 @@
 # Phone number
 
+Document ID: `PSDS-DOC-0066`
+
 The phone number pattern allows users to easily enter their phone number and ensures the phone number is properly formatted.
 
 ## About this pattern
@@ -147,5 +149,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Paste a supported number with spaces and an international prefix. The field accepts the configured format without moving focus.
-2. Submit an unsupported number. The service gives an example of a valid format and leaves the original value available for correction.
+1. <a id="psds-test-0546"></a>`PSDS-TEST-0546` Paste a supported number with spaces and an international prefix. The field accepts the configured format without moving focus.
+2. <a id="psds-test-0547"></a>`PSDS-TEST-0547` Submit an unsupported number. The service gives an example of a valid format and leaves the original value available for correction.

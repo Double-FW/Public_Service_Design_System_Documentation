@@ -1,5 +1,7 @@
 # Date picker
 
+Document ID: `PSDS-DOC-0019`
+
 A date picker helps users select a single date.
 
 ### Reference implementation
@@ -82,7 +84,7 @@ The design system tested the date picker component for accessibility. You should
   | `data-max-date`   | .usa-date-picker | The date picker will not allow a date selection after this date. The date should be in the format `YYYY-MM-DD`. Typing in a later date will cause native form validation error. There is no default maximum date.                            |
   | `data-range-date` | .usa-date-picker | The date picker will show a range selection from the range date. The date should be in the format `YYYY-MM-DD`.                                                                                                                              |
 
-- **Initialisation properties.** The following properties update the component during initialization. These properties must be set before the component is initialised in order to have an effect.
+- <a id="psds-req-0006"></a>`PSDS-REQ-0006` **Initialisation properties.** The following properties update the component during initialization. These properties must be set before the component is initialised in order to have an effect.
 
   | Property               | Element          | Description                                                                                                                                    |
   |------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -120,23 +122,23 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Touch target size for all clickable elements meets height and width requirements.** When you select any date picker element to inspect and review component code, you can see the total width of the touch target is at least 24 pixels wide and 24 pixels tall.
+- <a id="psds-test-0149"></a>`PSDS-TEST-0149` <a id="psds-req-0175"></a>`PSDS-REQ-0175` **Touch target size for all clickable elements meets height and width requirements.** When you select any date picker element to inspect and review component code, you can see the total width of the touch target is at least 24 pixels wide and 24 pixels tall.
 
   WCAG [2.5.8 Target Size (WCAG 2.2)](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 
-- **Content doesn’t change before submission.** When you enter a date into the date picker, the date stays the same and content doesn’t change unless you take another action (e.g., you hit the submit button).
+- <a id="psds-test-0150"></a>`PSDS-TEST-0150` <a id="psds-req-0176"></a>`PSDS-REQ-0176` **Content doesn’t change before submission.** When you enter a date into the date picker, the date stays the same and content doesn’t change unless you take another action (e.g., you hit the submit button).
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [3.2.2 On Input](https://www.w3.org/TR/WCAG21/#on-input)
 
-- **Errors are clearly identified.** If you type in a date range in an incorrect format, the error is identified and described to you in the text.
+- <a id="psds-test-0151"></a>`PSDS-TEST-0151` <a id="psds-req-0177"></a>`PSDS-REQ-0177` **Errors are clearly identified.** If you type in a date range in an incorrect format, the error is identified and described to you in the text.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [3.3.1 Error identification](https://www.w3.org/TR/WCAG21/#error-identification)
 
-- **Text instructions for the date picker are clear.** When you view the date picker, you find clear, simple instructions in text for what type of date format is expected.
+- <a id="psds-test-0152"></a>`PSDS-TEST-0152` <a id="psds-req-0178"></a>`PSDS-REQ-0178` **Text instructions for the date picker are clear.** When you view the date picker, you find clear, simple instructions in text for what type of date format is expected.
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)
 
@@ -156,11 +158,11 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Date picker elements are visible and functional when screen is magnified.** When you zoom in to 200%, you can use the date picker components with no loss of information.
+- <a id="psds-test-0153"></a>`PSDS-TEST-0153` <a id="psds-req-0179"></a>`PSDS-REQ-0179` **Date picker elements are visible and functional when screen is magnified.** When you zoom in to 200%, you can use the date picker components with no loss of information.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Using zoom does not obstruct the date picker.** When you zoom to 400%, you can see the date picker and options. It does not overlap with other content and no scrolling is needed.
+- <a id="psds-test-0154"></a>`PSDS-TEST-0154` <a id="psds-req-0180"></a>`PSDS-REQ-0180` **Using zoom does not obstruct the date picker.** When you zoom to 400%, you can see the date picker and options. It does not overlap with other content and no scrolling is needed.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -176,27 +178,27 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Date picker elements are accessible using only keyboard.** When you use a keyboard, you can navigate in and out of all the date picker elements using only the keyboard (e.g., date entry fields, calendar buttons, date picker calendar).
+- <a id="psds-test-0155"></a>`PSDS-TEST-0155` <a id="psds-req-0181"></a>`PSDS-REQ-0181` **Date picker elements are accessible using only keyboard.** When you use a keyboard, you can navigate in and out of all the date picker elements using only the keyboard (e.g., date entry fields, calendar buttons, date picker calendar).
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Date picker does not trap keyboard focus.** When you tab through the date picker with a keyboard, you can easily move in and out of the elements to get to other content.
+- <a id="psds-test-0156"></a>`PSDS-TEST-0156` <a id="psds-req-0182"></a>`PSDS-REQ-0182` **Date picker does not trap keyboard focus.** When you tab through the date picker with a keyboard, you can easily move in and out of the elements to get to other content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus follows logical content order.** When you tab through a date picker with a keyboard, focus on the input field and calendar button stays in logical order in relation to the other content.
+- <a id="psds-test-0157"></a>`PSDS-TEST-0157` <a id="psds-req-0183"></a>`PSDS-REQ-0183` **Focus follows logical content order.** When you tab through a date picker with a keyboard, focus on the input field and calendar button stays in logical order in relation to the other content.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible.** When you use a keyboard to focus on the date picker entry field, button, and/or inside the calendar, you see a visible outline or other clear indication of focus for interactive elements.
+- <a id="psds-test-0158"></a>`PSDS-TEST-0158` <a id="psds-req-0184"></a>`PSDS-REQ-0184` **Focus indicator is clearly visible.** When you use a keyboard to focus on the date picker entry field, button, and/or inside the calendar, you see a visible outline or other clear indication of focus for interactive elements.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Focus indicators have proper size, perimeter, and contrast.** When you use a keyboard to tab into a date picker, the focus indicator has proper size, perimeter and contrast.
+- <a id="psds-test-0159"></a>`PSDS-TEST-0159` <a id="psds-req-0185"></a>`PSDS-REQ-0185` **Focus indicators have proper size, perimeter, and contrast.** When you use a keyboard to tab into a date picker, the focus indicator has proper size, perimeter and contrast.
 
   WCAG [2.4.13 Focus appearance (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html)
 
-- **Tabbing into the date picker doesn’t trigger a change of context.** When using a keyboard to select elements in the date picker, there is no change until you activate the component with the enter key or spacebar.
+- <a id="psds-test-0160"></a>`PSDS-TEST-0160` <a id="psds-req-0186"></a>`PSDS-REQ-0186` **Tabbing into the date picker doesn’t trigger a change of context.** When using a keyboard to select elements in the date picker, there is no change until you activate the component with the enter key or spacebar.
 
   WCAG [3.2.1 On Focus](https://www.w3.org/TR/WCAG21/#on-focus)
 
@@ -215,18 +217,18 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces date picker elements.** When you use a screen reader and navigate through a date picker, you hear you can edit the text input and open the calendar button.
+- <a id="psds-test-0161"></a>`PSDS-TEST-0161` <a id="psds-req-0187"></a>`PSDS-REQ-0187` **Screen reader announces date picker elements.** When you use a screen reader and navigate through a date picker, you hear you can edit the text input and open the calendar button.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces elements to match visual order on screen.** When you use a screen reader to tab into the date picker, elements are announced in the same order that they appear on the page.
+- <a id="psds-test-0162"></a>`PSDS-TEST-0162` <a id="psds-req-0188"></a>`PSDS-REQ-0188` **Screen reader announces elements to match visual order on screen.** When you use a screen reader to tab into the date picker, elements are announced in the same order that they appear on the page.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces date picker fields and their purpose.** When you navigate to the date entry field, you hear that the input expects the day, month and year.
+- <a id="psds-test-0163"></a>`PSDS-TEST-0163` <a id="psds-req-0189"></a>`PSDS-REQ-0189` **Screen reader announces date picker fields and their purpose.** When you navigate to the date entry field, you hear that the input expects the day, month and year.
 
   WCAG [1.3.5 Identify input purpose](https://www.w3.org/TR/WCAG21/#identify-input-purpose)
 
-- **Screen reader announces date picker component and date selection status.** When you use a screen reader with the date picker calendar, you hear the element labels, the role and the state. If there is a date already selected, you hear the selection.
+- <a id="psds-test-0164"></a>`PSDS-TEST-0164` <a id="psds-req-0190"></a>`PSDS-REQ-0190` **Screen reader announces date picker component and date selection status.** When you use a screen reader with the date picker calendar, you hear the element labels, the role and the state. If there is a date already selected, you hear the selection.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)

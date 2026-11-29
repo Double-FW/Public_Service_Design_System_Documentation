@@ -1,5 +1,7 @@
 # Name form
 
+Document ID: `PSDS-DOC-0077`
+
 Collect a full name as separate elements of data.
 
 ### Reference implementation
@@ -143,5 +145,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Test single names, long names and names with apostrophes, hyphens and Unicode. Meaningful stored values survive submission and redisplay.
-2. With a screen reader, verify that field labels and any group legend identify the requested parts of the name.
+1. <a id="psds-test-0588"></a>`PSDS-TEST-0588` Test single names, long names and names with apostrophes, hyphens and Unicode. Meaningful stored values survive submission and redisplay.
+2. <a id="psds-test-0589"></a>`PSDS-TEST-0589` With a screen reader, verify that field labels and any group legend identify the requested parts of the name.

@@ -1,5 +1,7 @@
 # Sign-in form
 
+Document ID: `PSDS-DOC-0079`
+
 Sign a user in to a website or application.
 
 ### Reference implementation
@@ -98,6 +100,6 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Complete sign-in using a password manager and keyboard alone. Username and password support autofill and paste.
-2. If the password visibility control is present, activate it from the keyboard. Its accessible name or state updates and focus stays on the control.
-3. Trigger a failed sign-in using a test account. The message is available to assistive technology and explains the recovery options.
+1. <a id="psds-test-0592"></a>`PSDS-TEST-0592` Complete sign-in using a password manager and keyboard alone. Username and password support autofill and paste.
+2. <a id="psds-test-0593"></a>`PSDS-TEST-0593` If the password visibility control is present, activate it from the keyboard. Its accessible name or state updates and focus stays on the control.
+3. <a id="psds-test-0594"></a>`PSDS-TEST-0594` Trigger a failed sign-in using a test account. The message is available to assistive technology and explains the recovery options.

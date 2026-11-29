@@ -1,5 +1,7 @@
 # Agent instructions
 
+Document ID: `PSDS-DOC-0098`
+
 ## Scope and retrieval
 
 Use guidance/**/*.md as the document set. Use each named Markdown file as the guide for its topic. Where a topic has subguides, a file such as guidance/patterns/create-a-user-profile.md introduces the topic and the matching directory contains its subguides. Treat the current paths as document IDs. Keep the H1 with every section retrieved from the same document. Use principle, component, pattern, template and utility as the document kinds, and use British English (en-GB). Use the README and this file for routing and governance.
@@ -40,8 +42,8 @@ Read the [governance map](guidance/principles/governance-map.json) when importin
 
 ## Stable identifiers
 
-Resolve the six principles guides and the optional reminder pilot through the [identifier register](guidance/principles/identifier-register.json). Record the local adoption decision, imported Git commit, test ID, build and observed outcome. Resolve historical evidence at its recorded revision. Keep external criteria and versions separate.
+Resolve document, requirement and test IDs through the [repository register](guidance/identifier-register.json). It incorporates the [principles pilot register](guidance/principles/identifier-register.json). An expected outcome inherits the applicability and advisory status of its check. Record the local baseline before treating it as mandatory. Record the local adoption decision, imported Git commit, test ID, build and observed outcome. Resolve historical evidence at its recorded revision. Keep external criteria and versions separate.
 
 Keep identifiers through renames and clarifications. For materially different obligations or outcomes allocate a fresh identifier. Retain the retired source entry with a retirement note and successor ID. Requirements from the reminder pilot apply when the service adopts the decision. Ordinary examples remain part of their guide.
 
-Run `node scripts/principle-ids.mjs` from the repository root to regenerate the register. Run it with `--check` to check for drift.
+Run `node scripts/principle-ids.mjs` from the repository root to regenerate the register. Then run `node scripts/repository-ids.mjs` to regenerate the repository register. Run both commands with `--check` to verify the published outputs. Allocate the next unused number for each kind and retain the ID in the source when moving text.

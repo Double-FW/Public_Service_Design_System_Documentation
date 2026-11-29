@@ -1,5 +1,7 @@
 # Preferred language
 
+Document ID: `PSDS-DOC-0070`
+
 This pattern allows users to indicate the languages they prefer to use for either written or spoken communications.
 
 ## About this pattern
@@ -229,5 +231,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Choose a preferred language and return to the service. The selected language is honoured where supported and can be changed or cleared.
-2. Distinguish language preference from the consent and implementation of any separate communication option.
+1. <a id="psds-test-0554"></a>`PSDS-TEST-0554` Choose a preferred language and return to the service. The selected language is honoured where supported and can be changed or cleared.
+2. <a id="psds-test-0555"></a>`PSDS-TEST-0555` Distinguish language preference from the consent and implementation of any separate communication option.

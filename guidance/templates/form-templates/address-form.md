@@ -1,5 +1,7 @@
 # Address form
 
+Document ID: `PSDS-DOC-0076`
+
 Enter a standard this country mailing or shipping address.
 
 ### Reference implementation
@@ -123,5 +125,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Fill the address form with browser autofill and keyboard alone. Match each control to a visible label and appropriate autocomplete purpose.
-2. Try a supported address with optional parts omitted, non-ASCII characters and long text. The form saves it and displays field-specific errors for invalid inputs.
+1. <a id="psds-test-0586"></a>`PSDS-TEST-0586` Fill the address form with browser autofill and keyboard alone. Match each control to a visible label and appropriate autocomplete purpose.
+2. <a id="psds-test-0587"></a>`PSDS-TEST-0587` Try a supported address with optional parts omitted, non-ASCII characters and long text. The form saves it and displays field-specific errors for invalid inputs.

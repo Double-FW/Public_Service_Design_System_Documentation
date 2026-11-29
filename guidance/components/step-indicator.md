@@ -1,5 +1,7 @@
 # Step indicator
 
+Document ID: `PSDS-DOC-0046`
+
 A step indicator updates users on their progress through a multi-step process.
 
 ### Reference implementation
@@ -480,25 +482,25 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to convey information.** When you view the steps of the step indicator, heading text helps you understand what step you are on.
+- <a id="psds-test-0447"></a>`PSDS-TEST-0447` <a id="psds-req-0468"></a>`PSDS-REQ-0468` **Colour is not the only method used to convey information.** When you view the steps of the step indicator, heading text helps you understand what step you are on.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Step indicator text and background meet colour contrast requirements.** When you use a colour contrast checker, contrast between the text and background is at least 4.5:1.
+- <a id="psds-test-0448"></a>`PSDS-TEST-0448` <a id="psds-req-0469"></a>`PSDS-REQ-0469` **Step indicator text and background meet colour contrast requirements.** When you use a colour contrast checker, contrast between the text and background is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Step indicator bars meet colour contrast requirements.** When you use a colour contrast checker to view the step indicator bars, contrast between the bars and background colours is at least 3:1.
+- <a id="psds-test-0449"></a>`PSDS-TEST-0449` <a id="psds-req-0470"></a>`PSDS-REQ-0470` **Step indicator bars meet colour contrast requirements.** When you use a colour contrast checker to view the step indicator bars, contrast between the bars and background colours is at least 3:1.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **All headings are clear and descriptive.** When you view the step indicator, headings that state the current step are clear and concise.
+- <a id="psds-test-0450"></a>`PSDS-TEST-0450` <a id="psds-req-0471"></a>`PSDS-REQ-0471` **All headings are clear and descriptive.** When you view the step indicator, headings that state the current step are clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Step indicator appears in the same location across pages.** When you navigate to different pages of a form, the step indicator is in the same place on each page.
+- <a id="psds-test-0451"></a>`PSDS-TEST-0451` <a id="psds-req-0472"></a>`PSDS-REQ-0472` **Step indicator appears in the same location across pages.** When you navigate to different pages of a form, the step indicator is in the same place on each page.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -520,7 +522,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Step indicator steps are visible at 400%.** When you zoom in at 400%, step indicator steps are still visible. Content does not overlap.
+- <a id="psds-test-0452"></a>`PSDS-TEST-0452` <a id="psds-req-0473"></a>`PSDS-REQ-0473` **Step indicator steps are visible at 400%.** When you zoom in at 400%, step indicator steps are still visible. Content does not overlap.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -539,14 +541,14 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces steps in indicator.** When you use a screen reader, you hear the current value of the step indicator.
+- <a id="psds-test-0453"></a>`PSDS-TEST-0453` <a id="psds-req-0474"></a>`PSDS-REQ-0474` **Screen reader announces steps in indicator.** When you use a screen reader, you hear the current value of the step indicator.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces steps in the same order they appear on the page.** When you navigate through the step indicator with a screen reader and arrow keys, each announced step matches the visual label.
+- <a id="psds-test-0454"></a>`PSDS-TEST-0454` <a id="psds-req-0475"></a>`PSDS-REQ-0475` **Screen reader announces steps in the same order they appear on the page.** When you navigate through the step indicator with a screen reader and arrow keys, each announced step matches the visual label.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces step indicator list and status.** When you navigate through the step indicator list with a screen reader and arrow keys, you hear how many list items are within the indicator. If you navigate to an incomplete step, you will hear an incomplete status.
+- <a id="psds-test-0455"></a>`PSDS-TEST-0455` <a id="psds-req-0476"></a>`PSDS-REQ-0476` **Screen reader announces step indicator list and status.** When you navigate through the step indicator list with a screen reader and arrow keys, you hear how many list items are within the indicator. If you navigate to an incomplete step, you will hear an incomplete status.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)

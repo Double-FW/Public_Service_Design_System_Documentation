@@ -1,5 +1,7 @@
 # Paragraph styles
 
+Document ID: `PSDS-DOC-0093`
+
 Change the appearance of a block of text.
 
 ## CSS properties
@@ -585,5 +587,5 @@ Palettes are predefined groups of values. Add palettes to the `$[utility_family]
 
 These are suggested checks for the integrated design.
 
-1. Apply custom text spacing and enlarge text. Paragraph alignment, spacing and line length remain readable with no lost content.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+1. <a id="psds-test-0646"></a>`PSDS-TEST-0646` Apply custom text spacing and enlarge text. Paragraph alignment, spacing and line length remain readable with no lost content.
+2. <a id="psds-test-0647"></a>`PSDS-TEST-0647` Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.

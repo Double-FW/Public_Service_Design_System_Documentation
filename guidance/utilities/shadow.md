@@ -1,5 +1,7 @@
 # Shadow
 
+Document ID: `PSDS-DOC-0094`
+
 Set size of an item’s drop shadow
 
 ## CSS properties
@@ -172,5 +174,5 @@ There are no custom palettes associated with this utility.
 
 These are suggested checks for the integrated design.
 
-1. Use forced colours and turn off shadows. Interactive boundaries and focus remain identifiable through other visual cues.
-2. Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.
+1. <a id="psds-test-0648"></a>`PSDS-TEST-0648` Use forced colours and turn off shadows. Interactive boundaries and focus remain identifiable through other visual cues.
+2. <a id="psds-test-0649"></a>`PSDS-TEST-0649` Repeat the check after combining this utility with the host’s component styles and responsive rules. Record the viewport or user setting and observed result.

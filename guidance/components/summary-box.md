@@ -1,5 +1,7 @@
 # Summary box
 
+Document ID: `PSDS-DOC-0047`
+
 A summary box highlights key information from a longer page or displays next steps.
 
 ### Reference implementation
@@ -143,29 +145,29 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Summary box headings are in the correct heading structure of the page.** When you navigate to a summary box, you can see (and hear with a screen reader) that headings follow proper heading structure within the page.
+- <a id="psds-test-0456"></a>`PSDS-TEST-0456` <a id="psds-req-0477"></a>`PSDS-REQ-0477` **Summary box headings are in the correct heading structure of the page.** When you navigate to a summary box, you can see (and hear with a screen reader) that headings follow proper heading structure within the page.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Summary box background and text meet contrast requirements.** When you use a colour contrast checker to view the summary box, the text and background within it have at least a 4.5:1 contrast.
+- <a id="psds-test-0457"></a>`PSDS-TEST-0457` <a id="psds-req-0478"></a>`PSDS-REQ-0478` **Summary box background and text meet contrast requirements.** When you use a colour contrast checker to view the summary box, the text and background within it have at least a 4.5:1 contrast.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Links provide direct location description.** When you read the text of any link in the summary box, you can understand where the link will take you.
+- <a id="psds-test-0458"></a>`PSDS-TEST-0458` <a id="psds-req-0479"></a>`PSDS-REQ-0479` **Links provide direct location description.** When you read the text of any link in the summary box, you can understand where the link will take you.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.4 Link purpose (in context)](https://www.w3.org/TR/WCAG21/#link-purpose-in-context)
 
-- **All headings are clear and descriptive.** When you view the summary box, the headings are clear and concise.
+- <a id="psds-test-0459"></a>`PSDS-TEST-0459` <a id="psds-req-0480"></a>`PSDS-REQ-0480` **All headings are clear and descriptive.** When you view the summary box, the headings are clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Summary box content is written in plain language.** When you read the content in the summary box, the information is easy to understand. Content is written at the appropriate level for the audience.
+- <a id="psds-test-0460"></a>`PSDS-TEST-0460` <a id="psds-req-0481"></a>`PSDS-REQ-0481` **Summary box content is written in plain language.** When you read the content in the summary box, the information is easy to understand. Content is written at the appropriate level for the audience.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -187,7 +189,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Summary box content is visible and functional when screen is magnified.** When you zoom in to 200% in a summary box, text is still readable, legible, and properly sized.
+- <a id="psds-test-0461"></a>`PSDS-TEST-0461` <a id="psds-req-0482"></a>`PSDS-REQ-0482` **Summary box content is visible and functional when screen is magnified.** When you zoom in to 200% in a summary box, text is still readable, legible, and properly sized.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -203,7 +205,7 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Keyboard actions can access all summary box functionality.** You can engage with any links provided in a summary box and perform all other functions in the component using only your keyboard.
+- <a id="psds-test-0462"></a>`PSDS-TEST-0462` <a id="psds-req-0483"></a>`PSDS-REQ-0483` **Keyboard actions can access all summary box functionality.** You can engage with any links provided in a summary box and perform all other functions in the component using only your keyboard.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -224,6 +226,6 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces summary box region.** When using a screen reader to access the summary box, you hear “summary box” (or region in JAWS).
+- <a id="psds-test-0463"></a>`PSDS-TEST-0463` <a id="psds-req-0484"></a>`PSDS-REQ-0484` **Screen reader announces summary box region.** When using a screen reader to access the summary box, you hear “summary box” (or region in JAWS).
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)

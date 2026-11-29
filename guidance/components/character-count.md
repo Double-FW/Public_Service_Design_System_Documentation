@@ -1,5 +1,7 @@
 # Character count
 
+Document ID: `PSDS-DOC-0014`
+
 Character count helps users know how much text they can enter when there is a limit on the number of characters.
 
 ### Reference implementation
@@ -123,13 +125,13 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Visible instructions explain the field’s input requirements.** The text field has a visible label above it to indicate its purpose. For example, “Enter your full name.”
+- <a id="psds-test-0099"></a>`PSDS-TEST-0099` <a id="psds-req-0129"></a>`PSDS-REQ-0129` **Visible instructions explain the field’s input requirements.** The text field has a visible label above it to indicate its purpose. For example, “Enter your full name.”
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.5 Identify input purpose](https://www.w3.org/TR/WCAG21/#identify-input-purpose)
 
-- **Users can see information about the number of characters remaining.** Clear, readable information about character count appears below the text field.
+- <a id="psds-test-0100"></a>`PSDS-TEST-0100` <a id="psds-req-0130"></a>`PSDS-REQ-0130` **Users can see information about the number of characters remaining.** Clear, readable information about character count appears below the text field.
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)
 
@@ -149,11 +151,11 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Content remains visible and functional when screen is magnified.** When you zoom in to 200%, text stays in position inside the text field, and the character count keeps its position below the text field.
+- <a id="psds-test-0101"></a>`PSDS-TEST-0101` <a id="psds-req-0131"></a>`PSDS-REQ-0131` **Content remains visible and functional when screen is magnified.** When you zoom in to 200%, text stays in position inside the text field, and the character count keeps its position below the text field.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Formatting remains when screen is magnified.** When you zoom in to 200%, the character count keeps its formatting, and sufficient space remains between the character count and the text field above it.
+- <a id="psds-test-0102"></a>`PSDS-TEST-0102` <a id="psds-req-0132"></a>`PSDS-REQ-0132` **Formatting remains when screen is magnified.** When you zoom in to 200%, the character count keeps its formatting, and sufficient space remains between the character count and the text field above it.
 
   WCAG [1.4.12 Text spacing](https://www.w3.org/TR/WCAG21/#text-spacing)
 
@@ -169,7 +171,7 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Field can be accessed with keyboard navigation.** Using only a keyboard, you are able to tab into and out of the test input field associated with the character count.
+- <a id="psds-test-0103"></a>`PSDS-TEST-0103` <a id="psds-req-0133"></a>`PSDS-REQ-0133` **Field can be accessed with keyboard navigation.** Using only a keyboard, you are able to tab into and out of the test input field associated with the character count.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
@@ -188,18 +190,18 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces remaining character count.** When you use a screen reader and tab to the text field, you hear accurate information about how many characters remain for the user to enter.
+- <a id="psds-test-0104"></a>`PSDS-TEST-0104` <a id="psds-req-0134"></a>`PSDS-REQ-0134` **Screen reader announces remaining character count.** When you use a screen reader and tab to the text field, you hear accurate information about how many characters remain for the user to enter.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces field label and character count.** When you tab into the text field with a screen reader, it announces the purpose of the field and the presence of a character count. For example, “This is a text input with a character count.”
+- <a id="psds-test-0105"></a>`PSDS-TEST-0105` <a id="psds-req-0135"></a>`PSDS-REQ-0135` **Screen reader announces field label and character count.** When you tab into the text field with a screen reader, it announces the purpose of the field and the presence of a character count. For example, “This is a text input with a character count.”
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Screen reader announces violations of character limit.** After you enter one too many characters, the screen reader announces that you have exceeded the character limit.
+- <a id="psds-test-0106"></a>`PSDS-TEST-0106` <a id="psds-req-0136"></a>`PSDS-REQ-0136` **Screen reader announces violations of character limit.** After you enter one too many characters, the screen reader announces that you have exceeded the character limit.
 
   WCAG [3.3.1 Error identification](https://www.w3.org/TR/WCAG21/#error-identification)
 
-- **Users receive feedback about character count errors.** After you enter too many characters, the screen reader states how many characters over the limit you’ve gone. Red letters under the text field also show the how many characters over the limit you have entered. Feedback about how many characters need to be removed can be heard and seen.
+- <a id="psds-test-0107"></a>`PSDS-TEST-0107` <a id="psds-req-0137"></a>`PSDS-REQ-0137` **Users receive feedback about character count errors.** After you enter too many characters, the screen reader states how many characters over the limit you’ve gone. Red letters under the text field also show the how many characters over the limit you have entered. Feedback about how many characters need to be removed can be heard and seen.
 
   WCAG [3.3.3 Error suggestion](https://www.w3.org/TR/WCAG21/#error-suggestion)

@@ -1,5 +1,7 @@
 # Two languages
 
+Document ID: `PSDS-DOC-0073`
+
 This pattern helps users, especially those with limited English proficiency, select their preferred language when visiting a website in two languages, like English and Spanish.
 
 ## About this pattern
@@ -86,5 +88,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Activate the other-language link with keyboard and screen reader. Its own language is identified and the destination is the equivalent translated content.
-2. Switch back and check that the selected state and current page title are accurate in each language.
+1. <a id="psds-test-0560"></a>`PSDS-TEST-0560` Activate the other-language link with keyboard and screen reader. Its own language is identified and the destination is the equivalent translated content.
+2. <a id="psds-test-0561"></a>`PSDS-TEST-0561` Switch back and check that the selected state and current page title are accurate in each language.

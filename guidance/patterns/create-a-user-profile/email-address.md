@@ -1,5 +1,7 @@
 # Email address
 
+Document ID: `PSDS-DOC-0062`
+
 The email address pattern allows users to confidently and accurately enter their email address and ensures that it is properly formatted.
 
 ## About this pattern
@@ -102,5 +104,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Paste a valid test address that includes plus addressing and a subdomain. A valid address can be saved without unnecessary format restrictions.
-2. Enter a malformed address. A visible message describes the expected format and is available from the field to screen reader users.
+1. <a id="psds-test-0532"></a>`PSDS-TEST-0532` Paste a valid test address that includes plus addressing and a subdomain. A valid address can be saved without unnecessary format restrictions.
+2. <a id="psds-test-0533"></a>`PSDS-TEST-0533` Enter a malformed address. A visible message describes the expected format and is available from the field to screen reader users.

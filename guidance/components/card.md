@@ -1,5 +1,7 @@
 # Card
 
+Document ID: `PSDS-DOC-0013`
+
 Cards contain content and actions about a single subject.
 
 ## About the card component
@@ -414,29 +416,29 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to convey meaning.** When you view the elements in a card, you can see and read text, and do not have to rely on colour alone for meaning.
+- <a id="psds-test-0085"></a>`PSDS-TEST-0085` <a id="psds-req-0115"></a>`PSDS-REQ-0115` **Colour is not the only method used to convey meaning.** When you view the elements in a card, you can see and read text, and do not have to rely on colour alone for meaning.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Card content meets colour contrast requirements.** When you look at a card and use a colour contrast analyzer, contrast between the text and background colour is at least 4:5:1.
+- <a id="psds-test-0086"></a>`PSDS-TEST-0086` <a id="psds-req-0116"></a>`PSDS-REQ-0116` **Card content meets colour contrast requirements.** When you look at a card and use a colour contrast analyzer, contrast between the text and background colour is at least 4:5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Links provide direct location description.** You can read the text of any link in a card to understand where the link will take you.
+- <a id="psds-test-0087"></a>`PSDS-TEST-0087` <a id="psds-req-0117"></a>`PSDS-REQ-0117` **Links provide direct location description.** You can read the text of any link in a card to understand where the link will take you.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.4 Link purpose (in context)](https://www.w3.org/TR/WCAG21/#link-purpose-in-context)
 
-- **Headings are clear and descriptive.** When you view a card, the heading is clear and concise.
+- <a id="psds-test-0088"></a>`PSDS-TEST-0088` <a id="psds-req-0118"></a>`PSDS-REQ-0118` **Headings are clear and descriptive.** When you view a card, the heading is clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Touch target size for all clickable elements meets height and width requirements.** When you use the browser inspect tool, the size and spacing of the touch target are at least 24px wide and 24px tall.
+- <a id="psds-test-0089"></a>`PSDS-TEST-0089` <a id="psds-req-0119"></a>`PSDS-REQ-0119` **Touch target size for all clickable elements meets height and width requirements.** When you use the browser inspect tool, the size and spacing of the touch target are at least 24px wide and 24px tall.
 
   WCAG [2.5.8 Target Size (WCAG 2.2)](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 
@@ -456,7 +458,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Using zoom does not obstruct the card elements.** When you zoom in at 400%, you can see the card content and scroll up and down. It does not overlap with other page content and there is no loss of information.
+- <a id="psds-test-0090"></a>`PSDS-TEST-0090` <a id="psds-req-0120"></a>`PSDS-REQ-0120` **Using zoom does not obstruct the card elements.** When you zoom in at 400%, you can see the card content and scroll up and down. It does not overlap with other page content and there is no loss of information.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -472,19 +474,19 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Content is accessible through keyboard alone.** When you use only a keyboard, all links and buttons in the card are accessible.
+- <a id="psds-test-0091"></a>`PSDS-TEST-0091` <a id="psds-req-0121"></a>`PSDS-REQ-0121` **Content is accessible through keyboard alone.** When you use only a keyboard, all links and buttons in the card are accessible.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Keyboard actions will not trap focus.** When you use a keyboard, you can tab into and out of each card, and you can easily move in and out of content.
+- <a id="psds-test-0092"></a>`PSDS-TEST-0092` <a id="psds-req-0122"></a>`PSDS-REQ-0122` **Keyboard actions will not trap focus.** When you use a keyboard, you can tab into and out of each card, and you can easily move in and out of content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus follows a logical content order.** When you navigate through the card with a keyboard, the focus follows a logical order in relation to other card content.
+- <a id="psds-test-0093"></a>`PSDS-TEST-0093` <a id="psds-req-0123"></a>`PSDS-REQ-0123` **Focus follows a logical content order.** When you navigate through the card with a keyboard, the focus follows a logical order in relation to other card content.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible around card interactive elements.** When you use a keyboard to tab into the card’s interactive elements, there is a visible outline or other clear indication of focus.
+- <a id="psds-test-0094"></a>`PSDS-TEST-0094` <a id="psds-req-0124"></a>`PSDS-REQ-0124` **Focus indicator is clearly visible around card interactive elements.** When you use a keyboard to tab into the card’s interactive elements, there is a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -503,22 +505,22 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces groups of cards as an unordered list.** When you use a screen reader to navigate through a card component, you hear each card in a group announced as a list item.
+- <a id="psds-test-0095"></a>`PSDS-TEST-0095` <a id="psds-req-0125"></a>`PSDS-REQ-0125` **Screen reader announces groups of cards as an unordered list.** When you use a screen reader to navigate through a card component, you hear each card in a group announced as a list item.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces card content.** When you use a screen reader to navigate through a card component, you hear the hierarchy of headings and interactive elements as they are presented on the page.
+- <a id="psds-test-0096"></a>`PSDS-TEST-0096` <a id="psds-req-0126"></a>`PSDS-REQ-0126` **Screen reader announces card content.** When you use a screen reader to navigate through a card component, you hear the hierarchy of headings and interactive elements as they are presented on the page.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Card content is announced in the same order it appears on the page.** When you navigate through card content with a screen reader, the announced content matches the visual presentation.
+- <a id="psds-test-0097"></a>`PSDS-TEST-0097` <a id="psds-req-0127"></a>`PSDS-REQ-0127` **Card content is announced in the same order it appears on the page.** When you navigate through card content with a screen reader, the announced content matches the visual presentation.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces roles and states of links.** When you use a screen reader and tab through the card’s interactive elements, you hear each element’s role announced. If there are links, you will hear if the link has been visited or not.
+- <a id="psds-test-0098"></a>`PSDS-TEST-0098` <a id="psds-req-0128"></a>`PSDS-REQ-0128` **Screen reader announces roles and states of links.** When you use a screen reader and tab through the card’s interactive elements, you hear each element’s role announced. If there are links, you will hear if the link has been visited or not.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)

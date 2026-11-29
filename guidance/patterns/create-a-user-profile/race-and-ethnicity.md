@@ -1,5 +1,7 @@
 # Race and ethnicity
 
+Document ID: `PSDS-DOC-0067`
+
 The race and ethnicity pattern allows users to provide race and ethnicity information in the most accurate and respectful manner possible. Race and ethnicity are often integral to an individual’s sense of self, but they are complex topics; there is no generally accepted agreement that race is a real, biological attribute. Race and ethnicity can, however, be helpful information in assessing the civil rights impact of programmes and services, and this data is sometimes a required reporting element.
 
 ## About this pattern
@@ -187,5 +189,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Enter representative synthetic answers, multiple answers where supported, and a declined answer. Options are labelled and optional answers can be left blank.
-2. Review the stated purpose and verify access controls and the use of aggregated or synthetic data in testing.
+1. <a id="psds-test-0548"></a>`PSDS-TEST-0548` Enter representative synthetic answers, multiple answers where supported, and a declined answer. Options are labelled and optional answers can be left blank.
+2. <a id="psds-test-0549"></a>`PSDS-TEST-0549` Review the stated purpose and verify access controls and the use of aggregated or synthetic data in testing.

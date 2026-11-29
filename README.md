@@ -1,6 +1,10 @@
 # Public service design system documentation
 
+Document ID: `PSDS-DOC-0097`
+
 Design guidance and accessibility checks for public-service websites and applications. Each guide has a stable path and a single title. Component test pages are incorporated into the corresponding guides. The examples use synthetic content and British English.
+
+Use the [repository identifier register](guidance/identifier-register.json) to look up a document, requirement or test at a particular revision.
 
 ## Find a guide
 

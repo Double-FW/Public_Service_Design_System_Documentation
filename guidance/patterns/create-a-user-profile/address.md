@@ -1,5 +1,7 @@
 # Address
 
+Document ID: `PSDS-DOC-0059`
+
 The physical and mailing address patterns help users enter their address successfully.
 
 ## About these patterns
@@ -282,5 +284,5 @@ Provide all the fields a user needs to successfully enter a mailing address.
 
 These are suggested checks for the integrated design.
 
-1. Try a long address, an address containing accents and punctuation, and a postal address that differs from the physical location. Each supported address can be entered without truncation.
-2. Operate any same-address checkbox with keyboard and screen reader. Verify which fields appear, what is copied and how to edit the mailing address.
+1. <a id="psds-test-0526"></a>`PSDS-TEST-0526` Try a long address, an address containing accents and punctuation, and a postal address that differs from the physical location. Each supported address can be entered without truncation.
+2. <a id="psds-test-0527"></a>`PSDS-TEST-0527` Operate any same-address checkbox with keyboard and screen reader. Verify which fields appear, what is copied and how to edit the mailing address.

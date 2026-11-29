@@ -1,5 +1,7 @@
 # Accordion
 
+Document ID: `PSDS-DOC-0007`
+
 An accordion is a list of headers that hide or reveal additional content when selected.
 
 ### Reference implementation
@@ -518,23 +520,23 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **No need to scroll horizontally when screen is magnified.** When you zoom to 200%, accordion panels do not require horizontal scrolling.
+- <a id="psds-test-0003"></a>`PSDS-TEST-0003` <a id="psds-req-0033"></a>`PSDS-REQ-0033` **No need to scroll horizontally when screen is magnified.** When you zoom to 200%, accordion panels do not require horizontal scrolling.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Focus indicator is clear when screen is magnified.** When you zoom to 200% and navigate through items with the tab key, each item has a focus highlight that is clear and visible.
+- <a id="psds-test-0004"></a>`PSDS-TEST-0004` <a id="psds-req-0034"></a>`PSDS-REQ-0034` **Focus indicator is clear when screen is magnified.** When you zoom to 200% and navigate through items with the tab key, each item has a focus highlight that is clear and visible.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Content does not get cut off when screen is magnified.** When you zoom to 200%, no content is cut off.
+- <a id="psds-test-0005"></a>`PSDS-TEST-0005` <a id="psds-req-0035"></a>`PSDS-REQ-0035` **Content does not get cut off when screen is magnified.** When you zoom to 200%, no content is cut off.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Content does not overlap when screen is magnified.** When you zoom to 200%, no text or images in the content overlap.
+- <a id="psds-test-0006"></a>`PSDS-TEST-0006` <a id="psds-req-0036"></a>`PSDS-REQ-0036` **Content does not overlap when screen is magnified.** When you zoom to 200%, no text or images in the content overlap.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Content is not obscured by page elements when screen is magnified.** When you zoom to 200%, the accordion panels are not obscured by any other page elements (like pop-ups or images).
+- <a id="psds-test-0007"></a>`PSDS-TEST-0007` <a id="psds-req-0037"></a>`PSDS-REQ-0037` **Content is not obscured by page elements when screen is magnified.** When you zoom to 200%, the accordion panels are not obscured by any other page elements (like pop-ups or images).
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -550,43 +552,43 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Interactive elements work after tabbing.** When you use the `tab` key to navigate into an open accordion panel, each interactive item inside that panel (like a link) is selectable.
+- <a id="psds-test-0008"></a>`PSDS-TEST-0008` <a id="psds-req-0038"></a>`PSDS-REQ-0038` **Interactive elements work after tabbing.** When you use the `tab` key to navigate into an open accordion panel, each interactive item inside that panel (like a link) is selectable.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Accordion panel opens with keyboard interaction.** When you use the `enter` key or the `spacebar` on a closed panel, the panel opens (expands).
+- <a id="psds-test-0009"></a>`PSDS-TEST-0009` <a id="psds-req-0039"></a>`PSDS-REQ-0039` **Accordion panel opens with keyboard interaction.** When you use the `enter` key or the `spacebar` on a closed panel, the panel opens (expands).
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Accordion panel closes with keyboard interaction.** When you use the `enter` key or the `spacebar` on an open panel, the panel closes (collapses).
+- <a id="psds-test-0010"></a>`PSDS-TEST-0010` <a id="psds-req-0040"></a>`PSDS-REQ-0040` **Accordion panel closes with keyboard interaction.** When you use the `enter` key or the `spacebar` on an open panel, the panel closes (collapses).
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Accordion panel does not toggle on hover.** When you hover or focus on any accordion panel, the panel neither opens nor closes.
+- <a id="psds-test-0011"></a>`PSDS-TEST-0011` <a id="psds-req-0041"></a>`PSDS-REQ-0041` **Accordion panel does not toggle on hover.** When you hover or focus on any accordion panel, the panel neither opens nor closes.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Focus moves out of the accordion without closing the panel.** When you navigate out of the accordion, it does not close.
+- <a id="psds-test-0012"></a>`PSDS-TEST-0012` <a id="psds-req-0042"></a>`PSDS-REQ-0042` **Focus moves out of the accordion without closing the panel.** When you navigate out of the accordion, it does not close.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus moves forward with keyboard interaction.** When you navigate through items with the `tab` key, the order in which the visible focus proceeds from item to item is logical. (For example, the focus doesn’t skip a link or accordion heading.)
+- <a id="psds-test-0013"></a>`PSDS-TEST-0013` <a id="psds-req-0043"></a>`PSDS-REQ-0043` **Focus moves forward with keyboard interaction.** When you navigate through items with the `tab` key, the order in which the visible focus proceeds from item to item is logical. (For example, the focus doesn’t skip a link or accordion heading.)
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus moves backwards with keyboard interaction.** When you navigate through items with `shift` + `tab`, the visible focus moves to the previous focusable elements without skipping any items.
+- <a id="psds-test-0014"></a>`PSDS-TEST-0014` <a id="psds-req-0044"></a>`PSDS-REQ-0044` **Focus moves backwards with keyboard interaction.** When you navigate through items with `shift` + `tab`, the visible focus moves to the previous focusable elements without skipping any items.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus stays on the panel header.** When you use the enter key or the `spacebar` on a closed panel, the focus highlight stays on the panel header.
+- <a id="psds-test-0015"></a>`PSDS-TEST-0015` <a id="psds-req-0045"></a>`PSDS-REQ-0045` **Focus stays on the panel header.** When you use the enter key or the `spacebar` on a closed panel, the focus highlight stays on the panel header.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clear on the accordion panel.** When you tab onto an accordion panel, the focus highlight is clear and visible.
+- <a id="psds-test-0016"></a>`PSDS-TEST-0016` <a id="psds-req-0046"></a>`PSDS-REQ-0046` **Focus indicator is clear on the accordion panel.** When you tab onto an accordion panel, the focus highlight is clear and visible.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Focus indicator is clear on interactive items.** When you navigate through interactive content items (like links) with the tab key, each item has a focus highlight that is clear and visible.
+- <a id="psds-test-0017"></a>`PSDS-TEST-0017` <a id="psds-req-0047"></a>`PSDS-REQ-0047` **Focus indicator is clear on interactive items.** When you navigate through interactive content items (like links) with the tab key, each item has a focus highlight that is clear and visible.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -605,38 +607,38 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Focus moves in a logical order when using a screen reader.** When you use a screen reader and navigate between accordion panels, the order in which the focus proceeds from item to item is logical. (For example, the focus doesn’t skip a link or accordion heading.)
+- <a id="psds-test-0018"></a>`PSDS-TEST-0018` <a id="psds-req-0048"></a>`PSDS-REQ-0048` **Focus moves in a logical order when using a screen reader.** When you use a screen reader and navigate between accordion panels, the order in which the focus proceeds from item to item is logical. (For example, the focus doesn’t skip a link or accordion heading.)
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is visible when using a screen reader.** When you use a screen reader and navigate between accordion panels, the virtual cursor (or JAWS focus) moves from one header to the next.
+- <a id="psds-test-0019"></a>`PSDS-TEST-0019` <a id="psds-req-0049"></a>`PSDS-REQ-0049` **Focus indicator is visible when using a screen reader.** When you use a screen reader and navigate between accordion panels, the virtual cursor (or JAWS focus) moves from one header to the next.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Heading levels are logical.** When you use a screen reader and navigate through the accordion panel headings, the heading levels are the correct level for the page outline.
+- <a id="psds-test-0020"></a>`PSDS-TEST-0020` <a id="psds-req-0050"></a>`PSDS-REQ-0050` **Heading levels are logical.** When you use a screen reader and navigate through the accordion panel headings, the heading levels are the correct level for the page outline.
 
   **This can only be tested in the context of your page.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Heading levels are consistent.** When you use a screen reader and navigate through the accordion panel headings, each accordion panel’s heading level is the same. (Typically this is a heading level 2 or 3.)
+- <a id="psds-test-0021"></a>`PSDS-TEST-0021` <a id="psds-req-0051"></a>`PSDS-REQ-0051` **Heading levels are consistent.** When you use a screen reader and navigate through the accordion panel headings, each accordion panel’s heading level is the same. (Typically this is a heading level 2 or 3.)
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Screen reader announces “collapsed” state.** When you use a screen reader and navigate to a closed panel, the screen reader announces that the content is “collapsed.”
+- <a id="psds-test-0022"></a>`PSDS-TEST-0022` <a id="psds-req-0052"></a>`PSDS-REQ-0052` **Screen reader announces “collapsed” state.** When you use a screen reader and navigate to a closed panel, the screen reader announces that the content is “collapsed.”
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces “expanded” state.** When you use a screen reader and navigate to an open panel, the screen reader announces that the content is “expanded.”
+- <a id="psds-test-0023"></a>`PSDS-TEST-0023` <a id="psds-req-0053"></a>`PSDS-REQ-0053` **Screen reader announces “expanded” state.** When you use a screen reader and navigate to an open panel, the screen reader announces that the content is “expanded.”
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Screen reader announces “expanded” state with expected keys.** When you use a screen reader and use the `enter` key or the `spacebar` on a closed panel, the screen reader announces that the content is “expanded.”
+- <a id="psds-test-0024"></a>`PSDS-TEST-0024` <a id="psds-req-0054"></a>`PSDS-REQ-0054` **Screen reader announces “expanded” state with expected keys.** When you use a screen reader and use the `enter` key or the `spacebar` on a closed panel, the screen reader announces that the content is “expanded.”
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Screen reader announces “collapsed” state with expected keys.** When you use a screen reader and use the `enter` key or the `spacebar` on an open panel, the screen reader announces that the content is “collapsed.”
+- <a id="psds-test-0025"></a>`PSDS-TEST-0025` <a id="psds-req-0055"></a>`PSDS-REQ-0055` **Screen reader announces “collapsed” state with expected keys.** When you use a screen reader and use the `enter` key or the `spacebar` on an open panel, the screen reader announces that the content is “collapsed.”
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)

@@ -1,5 +1,7 @@
 # Introducing patterns
 
+Document ID: `PSDS-DOC-0069`
+
 The design system patterns are practical guidelines and best practices for common user interactions
 
 ## What are design patterns?
@@ -16,5 +18,5 @@ Design patterns provide suggested layouts, key considerations, and research-info
 
 These are suggested checks for the integrated design.
 
-1. Use one pattern to implement a journey in the host. Test the expected user outcome, keyboard navigation and recovery states as an integrated flow.
-2. Follow the pattern’s links to supporting components and verify that their requirements remain applicable in the assembled journey.
+1. <a id="psds-test-0552"></a>`PSDS-TEST-0552` Use one pattern to implement a journey in the host. Test the expected user outcome, keyboard navigation and recovery states as an integrated flow.
+2. <a id="psds-test-0553"></a>`PSDS-TEST-0553` Follow the pattern’s links to supporting components and verify that their requirements remain applicable in the assembled journey.

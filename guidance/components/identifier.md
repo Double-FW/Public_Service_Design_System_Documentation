@@ -1,5 +1,7 @@
 # Identifier
 
+Document ID: `PSDS-DOC-0027`
+
 The identifier communicates a site’s parent service provider and displays service provider links required by public service laws and policies.
 
 ## About the identifier component
@@ -1104,33 +1106,33 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour alone is not used to convey information.** When viewing the identifier, you never have to rely on colour alone to understand information.
+- <a id="psds-test-0252"></a>`PSDS-TEST-0252` <a id="psds-req-0275"></a>`PSDS-REQ-0275` **Colour alone is not used to convey information.** When viewing the identifier, you never have to rely on colour alone to understand information.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Identifier text meets colour contrast requirements.** When you use a colour contrast checker to view the identifier, contrast between the text colour and background colour is at least 4.5:1.
+- <a id="psds-test-0253"></a>`PSDS-TEST-0253` <a id="psds-req-0276"></a>`PSDS-REQ-0276` **Identifier text meets colour contrast requirements.** When you use a colour contrast checker to view the identifier, contrast between the text colour and background colour is at least 4.5:1.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Identifier icons meets colour contrast requirements.** When you use a colour contrast checker to view the identifier, contrast between the icon and adjacent colours is at least 3:1.
+- <a id="psds-test-0254"></a>`PSDS-TEST-0254` <a id="psds-req-0277"></a>`PSDS-REQ-0277` **Identifier icons meets colour contrast requirements.** When you use a colour contrast checker to view the identifier, contrast between the icon and adjacent colours is at least 3:1.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Links provide direct location description.** You can read the text of any link in the identifier to understand where the link will take you.
+- <a id="psds-test-0255"></a>`PSDS-TEST-0255` <a id="psds-req-0278"></a>`PSDS-REQ-0278` **Links provide direct location description.** You can read the text of any link in the identifier to understand where the link will take you.
 
   WCAG [2.4.4 Link purpose (in context)](https://www.w3.org/TR/WCAG21/#link-purpose-in-context)
 
-- **Identifier appears consistently.** The identifier appears in the same location on every page of your public service website.
+- <a id="psds-test-0256"></a>`PSDS-TEST-0256` <a id="psds-req-0279"></a>`PSDS-REQ-0279` **Identifier appears consistently.** The identifier appears in the same location on every page of your public service website.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [3.2.3 Consistent navigation](https://www.w3.org/TR/WCAG21/#consistent-navigation)
 
-- **Icon identifies external links.** An external link in the identifier will have an icon next to it that indicates the user will be taken away from the current site.
+- <a id="psds-test-0257"></a>`PSDS-TEST-0257` <a id="psds-req-0280"></a>`PSDS-REQ-0280` **Icon identifies external links.** An external link in the identifier will have an icon next to it that indicates the user will be taken away from the current site.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -1152,11 +1154,11 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Text can be resized without loss of information.** When you zoom in to 200%, text remains readable and visible within the identifier.
+- <a id="psds-test-0258"></a>`PSDS-TEST-0258` <a id="psds-req-0281"></a>`PSDS-REQ-0281` **Text can be resized without loss of information.** When you zoom in to 200%, text remains readable and visible within the identifier.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
-- **Identifier links are visible and functional when screen is magnified.** When you zoom in to 400%, identifier links are stacked and visible. No left-to-right scrolling is required.
+- <a id="psds-test-0259"></a>`PSDS-TEST-0259` <a id="psds-req-0282"></a>`PSDS-REQ-0282` **Identifier links are visible and functional when screen is magnified.** When you zoom in to 400%, identifier links are stacked and visible. No left-to-right scrolling is required.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -1172,27 +1174,27 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Keyboard navigates through links in logical order.** When tabbing through the identifier, you can access the links in a logical reading order.
+- <a id="psds-test-0260"></a>`PSDS-TEST-0260` <a id="psds-req-0283"></a>`PSDS-REQ-0283` **Keyboard navigates through links in logical order.** When tabbing through the identifier, you can access the links in a logical reading order.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Keyboard navigates through all elements in identifier.** When you navigate through the identifer with a keyboard, you can interact with every element inside the identifier.
+- <a id="psds-test-0261"></a>`PSDS-TEST-0261` <a id="psds-req-0284"></a>`PSDS-REQ-0284` **Keyboard navigates through all elements in identifier.** When you navigate through the identifer with a keyboard, you can interact with every element inside the identifier.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Identifier does not trap keyboard focus.** When you navigate with a keyboard, you can easily move into and out of the identifier.
+- <a id="psds-test-0262"></a>`PSDS-TEST-0262` <a id="psds-req-0285"></a>`PSDS-REQ-0285` **Identifier does not trap keyboard focus.** When you navigate with a keyboard, you can easily move into and out of the identifier.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus follows logical content order.** When you tab through the identifier with a keyboard, the focus stays in order of the content as intended.
+- <a id="psds-test-0263"></a>`PSDS-TEST-0263` <a id="psds-req-0286"></a>`PSDS-REQ-0286` **Focus follows logical content order.** When you tab through the identifier with a keyboard, the focus stays in order of the content as intended.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible.** When you use a keyboard to focus on identifier elements, you will see a visible outline or other clear indication of focus.
+- <a id="psds-test-0264"></a>`PSDS-TEST-0264` <a id="psds-req-0287"></a>`PSDS-REQ-0287` **Focus indicator is clearly visible.** When you use a keyboard to focus on identifier elements, you will see a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Tabbing alone does not activate a link or other element.** When you move around in the identifier with a keyboard, you have to take specific action to activate any interactive elements.
+- <a id="psds-test-0265"></a>`PSDS-TEST-0265` <a id="psds-req-0288"></a>`PSDS-REQ-0288` **Tabbing alone does not activate a link or other element.** When you move around in the identifier with a keyboard, you have to take specific action to activate any interactive elements.
 
   WCAG [3.2.1 On Focus](https://www.w3.org/TR/WCAG21/#on-focus)
 
@@ -1211,12 +1213,12 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces descriptive text for logos.** When you use a screen reader on an identifier, the screen reader announces descriptive text for logos present in the identifier.
+- <a id="psds-test-0266"></a>`PSDS-TEST-0266` <a id="psds-req-0289"></a>`PSDS-REQ-0289` **Screen reader announces descriptive text for logos.** When you use a screen reader on an identifier, the screen reader announces descriptive text for logos present in the identifier.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.1.1 Non-text content](https://www.w3.org/TR/WCAG21/#non-text-content)
 
-- **Screen reader announces identifier region.** When using a screen reader, you will hear “Region identifier” or “service provider identifer” when you reach the identifier region on the page.
+- <a id="psds-test-0267"></a>`PSDS-TEST-0267` <a id="psds-req-0290"></a>`PSDS-REQ-0290` **Screen reader announces identifier region.** When using a screen reader, you will hear “Region identifier” or “service provider identifer” when you reach the identifier region on the page.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)

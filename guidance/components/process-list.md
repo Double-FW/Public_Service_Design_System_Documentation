@@ -1,5 +1,7 @@
 # Process list
 
+Document ID: `PSDS-DOC-0038`
+
 A process list displays the steps or stages of important instructions or processes.
 
 ### Reference implementation
@@ -271,23 +273,23 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Headings are structured in a logical order.** When you interact with a process list, you understand headings move in a logical order. For example, headings move from `h2` to `h3`.
+- <a id="psds-test-0362"></a>`PSDS-TEST-0362` <a id="psds-req-0383"></a>`PSDS-REQ-0383` **Headings are structured in a logical order.** When you interact with a process list, you understand headings move in a logical order. For example, headings move from `h2` to `h3`.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Circled numbers, text, and background in the process list meet colour contrast requirements.** When you use a colour contrast checker to view the process list, contrast between text, the number colour and background colour is at least 4.5:1.
+- <a id="psds-test-0363"></a>`PSDS-TEST-0363` <a id="psds-req-0384"></a>`PSDS-REQ-0384` **Circled numbers, text, and background in the process list meet colour contrast requirements.** When you use a colour contrast checker to view the process list, contrast between text, the number colour and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **All headings are clear and descriptive.** When you view the process list, the headings are clear and concise.
+- <a id="psds-test-0364"></a>`PSDS-TEST-0364` <a id="psds-req-0385"></a>`PSDS-REQ-0385` **All headings are clear and descriptive.** When you view the process list, the headings are clear and concise.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Step content is written in plain language.** When you read content and steps in the process list, the information is easy to understand. Steps are written at the appropriate level for the audience.
+- <a id="psds-test-0365"></a>`PSDS-TEST-0365` <a id="psds-req-0386"></a>`PSDS-REQ-0386` **Step content is written in plain language.** When you read content and steps in the process list, the information is easy to understand. Steps are written at the appropriate level for the audience.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -308,11 +310,11 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces list name and nested lists.** When you interact with a process list with a screen reader, you hear the list label, the list item names, and how many list items there are.
+- <a id="psds-test-0366"></a>`PSDS-TEST-0366` <a id="psds-req-0387"></a>`PSDS-REQ-0387` **Screen reader announces list name and nested lists.** When you interact with a process list with a screen reader, you hear the list label, the list item names, and how many list items there are.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces location of process list and order of steps to match visual order on screen.** When you use a screen reader to tab into the process list, the number of list items are announced before the first step in the process is described.
+- <a id="psds-test-0367"></a>`PSDS-TEST-0367` <a id="psds-req-0388"></a>`PSDS-REQ-0388` **Screen reader announces location of process list and order of steps to match visual order on screen.** When you use a screen reader to tab into the process list, the number of list items are announced before the first step in the process is described.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

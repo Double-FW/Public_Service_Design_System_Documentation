@@ -1,5 +1,7 @@
 # Text input
 
+Document ID: `PSDS-DOC-0050`
+
 A text input allows users to enter any combination of letters, numbers, or symbols. Text input boxes can span single or multiple lines.
 
 ### Reference implementation
@@ -57,7 +59,7 @@ The design system tested the text input component for accessibility. You should 
 - **Avoid placeholder text.** Most browsers’ default rendering of placeholder text does not provide a high enough contrast ratio.
 - **Avoid splitting numbers.** Avoid breaking numbers with distinct sections (such as phone numbers, Social Security Numbers, or credit card numbers) into separate input fields. For example, use one input for phone number, not three (one for area code, one for local code, and one for number). Each field needs to be labelled for a screen reader and the labels for fields broken into segments are often not meaningful.
 - **Choose disabled or read-only behaviour deliberately.** A native `disabled` input cannot be edited or reached with the Tab key, and its value is not submitted with the form. A `readonly` text input remains focusable and its value is submitted. Use read-only behaviour when users need to review or copy a value.
-- **Do not rely on `aria-disabled` alone.** `aria-disabled="true"` communicates that a text input is unavailable and applies disabled styles. It does not prevent editing. Your application must enforce the intended behaviour and explain why the field is unavailable.
+- <a id="psds-req-0024"></a>`PSDS-REQ-0024` **Do not rely on `aria-disabled` alone.** `aria-disabled="true"` communicates that a text input is unavailable and applies disabled styles. It does not prevent editing. Your application must enforce the intended behaviour and explain why the field is unavailable.
 
 ### Using the text input component
 
@@ -84,17 +86,17 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Instructions that use visual cues also provide non-visual instruction.** If you use visual cues like shapes or locations to describe controls (e.g., “input below”), also provide extra instructions. This way, users who can’t see shapes or locations can still understand how to use the controls.
+- <a id="psds-test-0479"></a>`PSDS-TEST-0479` <a id="psds-req-0500"></a>`PSDS-REQ-0500` **Instructions that use visual cues also provide non-visual instruction.** If you use visual cues like shapes or locations to describe controls (e.g., “input below”), also provide extra instructions. This way, users who can’t see shapes or locations can still understand how to use the controls.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.3 Sensory characteristics](https://www.w3.org/TR/WCAG21/#sensory-characteristics)
 
-- **Text inputs work on mobile devices.** On mobile devices and tablets, text inputs should work in both portrait and landscape orientation with no loss of functionality.
+- <a id="psds-test-0480"></a>`PSDS-TEST-0480` <a id="psds-req-0501"></a>`PSDS-REQ-0501` **Text inputs work on mobile devices.** On mobile devices and tablets, text inputs should work in both portrait and landscape orientation with no loss of functionality.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Colour is not the only method used to convey meaning.** When you use text input fields, you never have to rely only on colour to understand content.
+- <a id="psds-test-0481"></a>`PSDS-TEST-0481` <a id="psds-req-0502"></a>`PSDS-REQ-0502` **Colour is not the only method used to convey meaning.** When you use text input fields, you never have to rely only on colour to understand content.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
@@ -114,7 +116,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Text inputs remain functional when screen is magnified.** When you zoom to 200%, the text area remains visible and functional.
+- <a id="psds-test-0482"></a>`PSDS-TEST-0482` <a id="psds-req-0503"></a>`PSDS-REQ-0503` **Text inputs remain functional when screen is magnified.** When you zoom to 200%, the text area remains visible and functional.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -130,11 +132,11 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Text field is accesible via keyboard navigation.** Using only a keyboard, you can navigate to the text field, type in it, and navigate away from it.
+- <a id="psds-test-0483"></a>`PSDS-TEST-0483` <a id="psds-req-0504"></a>`PSDS-REQ-0504` **Text field is accesible via keyboard navigation.** Using only a keyboard, you can navigate to the text field, type in it, and navigate away from it.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Focus indicators are clearly visible around text inputs.** When you use a keyboard to tab into a text input, you see an indicator around the input field.
+- <a id="psds-test-0484"></a>`PSDS-TEST-0484` <a id="psds-req-0505"></a>`PSDS-REQ-0505` **Focus indicators are clearly visible around text inputs.** When you use a keyboard to tab into a text input, you see an indicator around the input field.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -153,16 +155,16 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Fields and labels are read in the same order that they appear on the page.** When you use a screen reader and navigate through input fields, you hear each text field and label announced in the same order in which they appear on the page (e.g., left to right and top to bottom for English pages).
+- <a id="psds-test-0485"></a>`PSDS-TEST-0485` <a id="psds-req-0506"></a>`PSDS-REQ-0506` **Fields and labels are read in the same order that they appear on the page.** When you use a screen reader and navigate through input fields, you hear each text field and label announced in the same order in which they appear on the page (e.g., left to right and top to bottom for English pages).
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces field purpose.** When you use a screen reader and navigate to a text input, you hear that the purpose of the input is to type in text. For example, “Edit, blank. Type in text.”
+- <a id="psds-test-0486"></a>`PSDS-TEST-0486` <a id="psds-req-0507"></a>`PSDS-REQ-0507` **Screen reader announces field purpose.** When you use a screen reader and navigate to a text input, you hear that the purpose of the input is to type in text. For example, “Edit, blank. Type in text.”
 
   WCAG [1.3.5 Identify input purpose](https://www.w3.org/TR/WCAG21/#identify-input-purpose)
 
-- **Screen reader announces field labels and instructions.** When you use a screen reader and navigate to a text input, you hear the label or instructions that appear above the text area. (For example, “Enter first name.”)
+- <a id="psds-test-0487"></a>`PSDS-TEST-0487` <a id="psds-req-0508"></a>`PSDS-REQ-0508` **Screen reader announces field labels and instructions.** When you use a screen reader and navigate to a text input, you hear the label or instructions that appear above the text area. (For example, “Enter first name.”)
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)

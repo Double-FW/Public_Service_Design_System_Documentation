@@ -1,5 +1,7 @@
 # Button
 
+Document ID: `PSDS-DOC-0012`
+
 A button draws attention to important actions with a large selectable surface.
 
 ### Reference implementation
@@ -442,7 +444,7 @@ The design system tested the button component for accessibility. You should test
 - **Buttons should display a visible focus state when users tab to them.**
 - **Use standard markup.** Avoid using `<div>` or `<img>` tags to create buttons. Screen readers don’t automatically know either is a usable button.
 - **Screen readers handle buttons and links differently.** When styling links to look like buttons, remember that screen readers handle links slightly differently than they do buttons. Pressing the Space key triggers a button, but pressing the Enter key triggers a link.
-- **Keep unavailable actions understandable.** Explain why an action is unavailable and how to make it available. A native `disabled` button is removed from the tab order. An `aria-disabled="true"` button stays in the tab order, but your application must prevent activation by mouse, keyboard, and other input methods.
+- <a id="psds-req-0004"></a>`PSDS-REQ-0004` **Keep unavailable actions understandable.** Explain why an action is unavailable and how to make it available. A native `disabled` button is removed from the tab order. An `aria-disabled="true"` button stays in the tab order, but your application must prevent activation by mouse, keyboard, and other input methods.
 
 ### Using the button component
 
@@ -485,17 +487,17 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Button text conveys its meaning.** When you view the button on a page and determine the button’s purpose, the text (not colour alone) conveys the button’s meaning.
+- <a id="psds-test-0076"></a>`PSDS-TEST-0076` <a id="psds-req-0106"></a>`PSDS-REQ-0106` **Button text conveys its meaning.** When you view the button on a page and determine the button’s purpose, the text (not colour alone) conveys the button’s meaning.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Buttons meet colour contrast requirements.** When you view the button on a page and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the button background and text is at least 4.5:1.
+- <a id="psds-test-0077"></a>`PSDS-TEST-0077` <a id="psds-req-0107"></a>`PSDS-REQ-0107` **Buttons meet colour contrast requirements.** When you view the button on a page and use ANDI or colour contrast analyzer to look at the hex colours, contrast between the button background and text is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Buttons are at least 44 pixels wide.** When you right click on the button and select “inspect element” to review the button’s computed value, the width of the button is at least 44 px.
+- <a id="psds-test-0078"></a>`PSDS-TEST-0078` <a id="psds-req-0108"></a>`PSDS-REQ-0108` **Buttons are at least 44 pixels wide.** When you right click on the button and select “inspect element” to review the button’s computed value, the width of the button is at least 44 px.
 
   WCAG [2.5.5 Target size](https://www.w3.org/TR/WCAG21/#target-size)
 
@@ -515,7 +517,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Buttons are visible and functional when screen is magnified.** When you zoom the screen to 200%, you can scroll through buttons with no loss of information.
+- <a id="psds-test-0079"></a>`PSDS-TEST-0079` <a id="psds-req-0109"></a>`PSDS-REQ-0109` **Buttons are visible and functional when screen is magnified.** When you zoom the screen to 200%, you can scroll through buttons with no loss of information.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -531,15 +533,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Buttons do not trap focus.** When you use a keyboard to tab into a button and click `tab` again, you don’t get stuck in the button.
+- <a id="psds-test-0080"></a>`PSDS-TEST-0080` <a id="psds-req-0110"></a>`PSDS-REQ-0110` **Buttons do not trap focus.** When you use a keyboard to tab into a button and click `tab` again, you don’t get stuck in the button.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus indicators are clearly visible.** When you use a keyboard to tab into a button, the button has a visible outline or other clear indication of focus.
+- <a id="psds-test-0081"></a>`PSDS-TEST-0081` <a id="psds-req-0111"></a>`PSDS-REQ-0111` **Focus indicators are clearly visible.** When you use a keyboard to tab into a button, the button has a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Focus indicators have proper size, perimeter, and contrast.** When you use a keyboard to tab into a button, the focus indicator has proper size, perimeter and contrast.
+- <a id="psds-test-0082"></a>`PSDS-TEST-0082` <a id="psds-req-0112"></a>`PSDS-REQ-0112` **Focus indicators have proper size, perimeter, and contrast.** When you use a keyboard to tab into a button, the focus indicator has proper size, perimeter and contrast.
 
   WCAG [2.4.13 Focus appearance (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html)
 
@@ -558,12 +560,12 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces buttons in the same order that they appear on the page.** When you use a screen reader and navigate from button to button on a page (using the `B` shortcut key or `tab` key), you hear the buttons announced in the same order that they appear on the page.
+- <a id="psds-test-0083"></a>`PSDS-TEST-0083` <a id="psds-req-0113"></a>`PSDS-REQ-0113` **Screen reader announces buttons in the same order that they appear on the page.** When you use a screen reader and navigate from button to button on a page (using the `B` shortcut key or `tab` key), you hear the buttons announced in the same order that they appear on the page.
 
   **This can only be tested in the context of your page.** Be sure to test this in your project.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces the button role.** When you use a screen reader and navigate from button to button on a page (using the `B` shortcut key or `tab` key), you hear the role “button”.
+- <a id="psds-test-0084"></a>`PSDS-TEST-0084` <a id="psds-req-0114"></a>`PSDS-REQ-0114` **Screen reader announces the button role.** When you use a screen reader and navigate from button to button on a page (using the `B` shortcut key or `tab` key), you hear the role “button”.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)

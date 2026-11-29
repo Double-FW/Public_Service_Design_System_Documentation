@@ -1,5 +1,7 @@
 # Three or more languages
 
+Document ID: `PSDS-DOC-0072`
+
 This pattern helps users, especially those with limited English proficiency, select their preferred language when visiting a website available in three or more languages, like English, Spanish, and Arabic.
 
 ## About this pattern
@@ -114,7 +116,7 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 - If the text will be visually presented as a button but coded as a link, it is recommended to **add ARIA role=”button”** so that screen readers announce it as a button. Additionally, JavaScript will also need to be added so that keyboard users can activate the button using both the Enter and Spacebar keys. See [Understanding Success Criterion 4.1.2 - Understanding WCAG 2.0](https://www.w3.org/TR/UNDERSTANDING-WCAG20/ensure-compat-rsv.html) for more information.
 - **Use the HTML `lang` attributes** to set the language of the page (`<html lang='en'>`, for example). See [H57: Using the language attribute on the HTML element](https://www.w3.org/WAI/WCAG21/Techniques/html/H57.html) for more information.
-- **All logically related items and links** must be presented as an HTML unordered list.
+- <a id="psds-req-0028"></a>`PSDS-REQ-0028` **All logically related items and links** must be presented as an HTML unordered list.
 
 ## Related components, patterns, and templates
 
@@ -128,5 +130,5 @@ These examples show markup, content and states. Map the ds- classes, asset paths
 
 These are suggested checks for the integrated design.
 
-1. Open the language list with keyboard and touch. It exposes each language name, current selection and corresponding destination.
-2. Choose a language and inspect the destination document language and title. Reopen the selector and verify the update.
+1. <a id="psds-test-0558"></a>`PSDS-TEST-0558` Open the language list with keyboard and touch. It exposes each language name, current selection and corresponding destination.
+2. <a id="psds-test-0559"></a>`PSDS-TEST-0559` Choose a language and inspect the destination document language and title. Reopen the selector and verify the update.

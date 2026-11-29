@@ -1,5 +1,7 @@
 # Button group
 
+Document ID: `PSDS-DOC-0011`
+
 A button group collects similar or related actions.
 
 ## Default button group
@@ -398,21 +400,21 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to convey button meaning.** When you view buttons in a group, you can see and read text, and do not have to rely on colour alone for meaning.
+- <a id="psds-test-0063"></a>`PSDS-TEST-0063` <a id="psds-req-0093"></a>`PSDS-REQ-0093` **Colour is not the only method used to convey button meaning.** When you view buttons in a group, you can see and read text, and do not have to rely on colour alone for meaning.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Button group content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on a button in a group, the contrast between the text and background colour is at least 4:5:1.
+- <a id="psds-test-0064"></a>`PSDS-TEST-0064` <a id="psds-req-0094"></a>`PSDS-REQ-0094` **Button group content meets colour contrast requirements.** When you use ANDI colour contrast analyzer on a button in a group, the contrast between the text and background colour is at least 4:5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **The width of each button is at least 44 px.** When you select “inspect element” to review a button’s size, you can see the total width of the button is at least 44 pixels wide.
+- <a id="psds-test-0065"></a>`PSDS-TEST-0065` <a id="psds-req-0095"></a>`PSDS-REQ-0095` **The width of each button is at least 44 px.** When you select “inspect element” to review a button’s size, you can see the total width of the button is at least 44 pixels wide.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.5.5 Target size](https://www.w3.org/TR/WCAG21/#target-size)
 
-- **Content and buttons don’t change until the user takes an action.** When navigating into a button group, the content stays the same on initial interaction. Nothing else happens until you take action to interact.
+- <a id="psds-test-0066"></a>`PSDS-TEST-0066` <a id="psds-req-0096"></a>`PSDS-REQ-0096` **Content and buttons don’t change until the user takes an action.** When navigating into a button group, the content stays the same on initial interaction. Nothing else happens until you take action to interact.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -434,7 +436,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Using zoom does not obstruct the button group.** When you zoom to 400%, you can see the button group and scroll up and down. It does not overlap with other content and there is no loss of information on the page.
+- <a id="psds-test-0067"></a>`PSDS-TEST-0067` <a id="psds-req-0097"></a>`PSDS-REQ-0097` **Using zoom does not obstruct the button group.** When you zoom to 400%, you can see the button group and scroll up and down. It does not overlap with other content and there is no loss of information on the page.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -450,23 +452,23 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Keyboard actions can access all button group functionality.** You can navigate back and forth between buttons in the button group and perform all other functions using only your keyboard.
+- <a id="psds-test-0068"></a>`PSDS-TEST-0068` <a id="psds-req-0098"></a>`PSDS-REQ-0098` **Keyboard actions can access all button group functionality.** You can navigate back and forth between buttons in the button group and perform all other functions using only your keyboard.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Button group does not trap keyboard focus.** When you use your keyboard to tab back and forth in a button group, you can easily move in and out to get to other content.
+- <a id="psds-test-0069"></a>`PSDS-TEST-0069` <a id="psds-req-0099"></a>`PSDS-REQ-0099` **Button group does not trap keyboard focus.** When you use your keyboard to tab back and forth in a button group, you can easily move in and out to get to other content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Button focus follows logical content order.** When you tab through the button group with a keyboard, the focus stays in order of the content as intended.
+- <a id="psds-test-0070"></a>`PSDS-TEST-0070` <a id="psds-req-0100"></a>`PSDS-REQ-0100` **Button focus follows logical content order.** When you tab through the button group with a keyboard, the focus stays in order of the content as intended.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Focus indicator is clearly visible on button group.** When you use a keyboard to tab into the buttons in a group, the selected button has a visible outline or other clear indication of focus.
+- <a id="psds-test-0071"></a>`PSDS-TEST-0071` <a id="psds-req-0101"></a>`PSDS-REQ-0101` **Focus indicator is clearly visible on button group.** When you use a keyboard to tab into the buttons in a group, the selected button has a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Focus indicators have proper size, perimeter, and contrast.** When you use a keyboard to tab into a button group, the focus indicator has proper size, perimeter and contrast.
+- <a id="psds-test-0072"></a>`PSDS-TEST-0072` <a id="psds-req-0102"></a>`PSDS-REQ-0102` **Focus indicators have proper size, perimeter, and contrast.** When you use a keyboard to tab into a button group, the focus indicator has proper size, perimeter and contrast.
 
   WCAG [2.4.13 Focus appearance (WCAG 2.2)](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html)
 
@@ -485,15 +487,15 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces buttons in group.** When you use a screen reader to navigate into a button group, the button labels you hear match the visual labels on the screen.
+- <a id="psds-test-0073"></a>`PSDS-TEST-0073` <a id="psds-req-0103"></a>`PSDS-REQ-0103` **Screen reader announces buttons in group.** When you use a screen reader to navigate into a button group, the button labels you hear match the visual labels on the screen.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Buttons are announced in the same order that they appear on the page.** When you navigate to the first button in a group using a screen reader and tab back and forth between buttons, the announced button labels match the visual presentation.
+- <a id="psds-test-0074"></a>`PSDS-TEST-0074` <a id="psds-req-0104"></a>`PSDS-REQ-0104` **Buttons are announced in the same order that they appear on the page.** When you navigate to the first button in a group using a screen reader and tab back and forth between buttons, the announced button labels match the visual presentation.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces labels and state of each element.** When you use a screen reader and tab through a button group, you hear the element “button” or “link” and that it is part of a group. You will also hear if a link has been visited or not.
+- <a id="psds-test-0075"></a>`PSDS-TEST-0075` <a id="psds-req-0105"></a>`PSDS-REQ-0105` **Screen reader announces labels and state of each element.** When you use a screen reader and tab through a button group, you hear the element “button” or “link” and that it is part of a group. You will also hear if a link has been visited or not.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

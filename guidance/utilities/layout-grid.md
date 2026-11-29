@@ -1,5 +1,7 @@
 # Layout grid
 
+Document ID: `PSDS-DOC-0089`
+
 Use the 12-column layout grid to align sections of a public service page. The grid utilities use flexbox. Start with a single column and introduce more columns where each section has enough room for its content and controls.
 
 - [Plan the source order and page structure](#how-it-works).
@@ -202,7 +204,7 @@ See [shared utility configuration](../utilities.md#configure-utility-output) for
 
 | Check | Procedure | Expected result |
 |---|---|---|
-| Breakpoints and reflow | Check the review page just below and at 640 CSS pixels, then at 320 CSS pixels or equivalent zoom for horizontally written content. Repeat with longer translated labels. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | The sections stack below the breakpoint and appear side by side from it upwards. Text and controls remain available without horizontal page scrolling. |
-| Reading and focus order | Read the stacked and side-by-side layouts with a screen reader. Tab forward and backwards through the review links. [WCAG 2.2 Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) | Application details and their link precede application help and its link. Each link reaches its heading and focus stays visible. |
-| Sizing to content | Narrow the status row, enlarge text and replace the explanation with a longer one. | The explanation takes the remaining space where it fits and wraps below the label when needed. Text stays readable. |
-| Gutters and offsets | In the host layout, test its largest gutter and any nested rows, then inspect any offset at narrow widths. Repeat in right-to-left content where supported. | Columns remain within the page. Gutters preserve separation and focus visibility, and offsets leave space at the intended edge. |
+| <a id="psds-test-0629"></a>`PSDS-TEST-0629` Breakpoints and reflow | Check the review page just below and at 640 CSS pixels, then at 320 CSS pixels or equivalent zoom for horizontally written content. Repeat with longer translated labels. [WCAG 2.2 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) | <a id="psds-req-0569"></a>`PSDS-REQ-0569` The sections stack below the breakpoint and appear side by side from it upwards. Text and controls remain available without horizontal page scrolling. |
+| <a id="psds-test-0630"></a>`PSDS-TEST-0630` Reading and focus order | Read the stacked and side-by-side layouts with a screen reader. Tab forward and backwards through the review links. [WCAG 2.2 Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) | <a id="psds-req-0570"></a>`PSDS-REQ-0570` Application details and their link precede application help and its link. Each link reaches its heading and focus stays visible. |
+| <a id="psds-test-0631"></a>`PSDS-TEST-0631` Sizing to content | Narrow the status row, enlarge text and replace the explanation with a longer one. | <a id="psds-req-0571"></a>`PSDS-REQ-0571` The explanation takes the remaining space where it fits and wraps below the label when needed. Text stays readable. |
+| <a id="psds-test-0632"></a>`PSDS-TEST-0632` Gutters and offsets | In the host layout, test its largest gutter and any nested rows, then inspect any offset at narrow widths. Repeat in right-to-left content where supported. | <a id="psds-req-0572"></a>`PSDS-REQ-0572` Columns remain within the page. Gutters preserve separation and focus visibility, and offsets leave space at the intended edge. |

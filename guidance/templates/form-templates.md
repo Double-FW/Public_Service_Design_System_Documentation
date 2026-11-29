@@ -1,5 +1,7 @@
 # Form templates
 
+Document ID: `PSDS-DOC-0080`
+
 Patterns for some of the most commonly used forms
 
 ## Accessibility guidance
@@ -31,7 +33,7 @@ Patterns for some of the most commonly used forms
 - **Show whether a field is required or optional.** Mark required fields as required by using a red asterisk (\*).
 - **Use text descriptions.** Combine red asterisks (\*) with a text description at the top of the form instructing the user of its meaning.
   *Example:* “A red asterisk (\*) indicates a required field.”
-- **Use the `required` attribute.** Add the `required` attribute to your form elements to indicate that a field must be filled out before submitting the form.
+- <a id="psds-req-0030"></a>`PSDS-REQ-0030` **Use the `required` attribute.** Add the `required` attribute to your form elements to indicate that a field must be filled out before submitting the form.
 - **Mark optional fields as "optional."** Label optional fields with the word “optional” placed in parentheses.
   *Example:* (optional)
 - **Let users know if there is an error.** Use a message or [alert](../components/alert.md) to notify the user if a field that is required was not completed, and indicate which field was not completed. Additionally, include an error notification in the page title (`title` element) for screen readers.
@@ -41,5 +43,5 @@ Patterns for some of the most commonly used forms
 
 These are suggested checks for the integrated design.
 
-1. Complete representative forms with keyboard and a screen reader. Instructions, labels, groups, errors and required states remain clear.
-2. Submit invalid fields and return to the page. Verify visible correction instructions and preservation of valid input.
+1. <a id="psds-test-0595"></a>`PSDS-TEST-0595` Complete representative forms with keyboard and a screen reader. Instructions, labels, groups, errors and required states remain clear.
+2. <a id="psds-test-0596"></a>`PSDS-TEST-0596` Submit invalid fields and return to the page. Verify visible correction instructions and preservation of valid input.

@@ -1,5 +1,7 @@
 # Outline
 
+Document ID: `PSDS-DOC-0092`
+
 Use an outline to draw attention to the edge of an element. An outline does not reserve layout space, so allow room for it around the box. Use a visible focus indicator on keyboard-operable controls and keep it distinguishable from any outline already present for status or decoration.
 
 - [Make keyboard focus visible](#make-keyboard-focus-visible).
@@ -151,8 +153,8 @@ The available colour groups include `palette-color-default`, `palette-color-them
 
 | Check | Procedure | Expected result |
 |---|---|---|
-| Visible keyboard focus | Tab and Shift+Tab through controls on light and dark surfaces. Repeat with each control hovered or selected where applicable. | The focused control has a clear indicator for as long as it holds keyboard focus. Status and selection cues remain distinguishable. |
-| Contrast | Measure a custom focus outline against the actual colours adjacent to it in each supported theme, including the surface inside any offset. | The focus indicator is discernible and meets the applicable 3:1 non-text contrast requirement. |
-| Forced colours | Repeat keyboard navigation with forced colours enabled on a supported browser and operating system. Include a page that uses shadows for elevation or decoration. | The control with keyboard focus can still be identified through its outline or another visible treatment. |
-| Clipping and overlap | Tab through a narrow layout and at zoom. Check scroll containers, edge controls and sticky or fixed layers. | The focused component stays reachable and is not completely hidden by author-created content. Its focus indicator remains visible. |
-| Persistent emphasis | Read the outlined notice with CSS disabled and with a screen reader. Check keyboard navigation past it. | The heading communicates the status. The notice adds no tab stop and the next action keeps a visible focus indicator. |
+| <a id="psds-test-0641"></a>`PSDS-TEST-0641` Visible keyboard focus | Tab and Shift+Tab through controls on light and dark surfaces. Repeat with each control hovered or selected where applicable. | <a id="psds-req-0578"></a>`PSDS-REQ-0578` The focused control has a clear indicator for as long as it holds keyboard focus. Status and selection cues remain distinguishable. |
+| <a id="psds-test-0642"></a>`PSDS-TEST-0642` Contrast | Measure a custom focus outline against the actual colours adjacent to it in each supported theme, including the surface inside any offset. | <a id="psds-req-0579"></a>`PSDS-REQ-0579` The focus indicator is discernible and meets the applicable 3:1 non-text contrast requirement. |
+| <a id="psds-test-0643"></a>`PSDS-TEST-0643` Forced colours | Repeat keyboard navigation with forced colours enabled on a supported browser and operating system. Include a page that uses shadows for elevation or decoration. | <a id="psds-req-0580"></a>`PSDS-REQ-0580` The control with keyboard focus can still be identified through its outline or another visible treatment. |
+| <a id="psds-test-0644"></a>`PSDS-TEST-0644` Clipping and overlap | Tab through a narrow layout and at zoom. Check scroll containers, edge controls and sticky or fixed layers. | <a id="psds-req-0581"></a>`PSDS-REQ-0581` The focused component stays reachable and is not completely hidden by author-created content. Its focus indicator remains visible. |
+| <a id="psds-test-0645"></a>`PSDS-TEST-0645` Persistent emphasis | Read the outlined notice with CSS disabled and with a screen reader. Check keyboard navigation past it. | <a id="psds-req-0582"></a>`PSDS-REQ-0582` The heading communicates the status. The notice adds no tab stop and the next action keeps a visible focus indicator. |

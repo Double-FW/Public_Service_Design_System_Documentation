@@ -1,5 +1,7 @@
 # Text styles
 
+Document ID: `PSDS-DOC-0095`
+
 Use text styles to make service content easier to read, compare and act on. Choose the HTML that conveys the meaning first. Use the utility classes to change its presentation.
 
 - [Style instructions, labels and links](#style-instructions-labels-and-links).
@@ -52,7 +54,7 @@ Paste the example into an HTML page. The instruction uses semantic emphasis. The
 
 ## Format numbers and line breaks
 
-Use tabular numerals where lining up digits helps people compare values in a column. The font must support the feature or already provide suitable numeral widths. Align comparable values within the column and keep their precision and units consistent. A table’s caption and headers explain the data. Whitespace and aligned digits help sighted comparison. See [CSS numeric font variants](https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop).
+<a id="psds-req-0031"></a>`PSDS-REQ-0031` Use tabular numerals where lining up digits helps people compare values in a column. The font must support the feature or already provide suitable numeral widths. Align comparable values within the column and keep their precision and units consistent. A table’s caption and headers explain the data. Whitespace and aligned digits help sighted comparison. See [CSS numeric font variants](https://www.w3.org/TR/css-fonts-4/#font-variant-numeric-prop).
 
 Preserve line breaks where they matter, such as a postal address, and allow long lines to wrap. Keep `nowrap` for short content that can remain visible at narrow widths. For long references or code, test wrapping or provide a usable scrolling region when preserving a line is essential. See [Display and overflow](display.md#overflow-and-scrolling).
 
@@ -242,9 +244,9 @@ Check meaningful character differences, script coverage and fallback behaviour a
 
 | Check | Procedure | Expected result |
 |---|---|---|
-| Meaning and hierarchy | Read the instructions with CSS disabled and inspect headings and links with a screen reader. For styled statuses or changes in the host, read the displayed text and markup. | The words and HTML preserve the intended meaning. Important states and changes are understandable without a decoration or colour difference. |
-| Link and focus states | Find the link in the instructions by sight and then by keyboard. Check its default, hover, visited and focus states where applicable. | The link is visibly identifiable in running text, its text remains readable, and keyboard focus is clear. |
-| Numerals and table headers | Compare the charges with the core and fallback fonts. Read each value with a screen reader and compare its charge and column headers. | Amounts are readable and comparable. Their meaning remains clear from the text and headers if the digits do not have equal widths. |
-| Reflow and whitespace | Check both examples at 320 CSS pixels or equivalent zoom for horizontally written content. Use a longer label, reference and amount in the host. | Wrapping preserves content and operation. Required text is not cut off by whitespace rules. |
-| Text-spacing overrides | Apply line height of 1.5 times font size, paragraph spacing of twice font size, letter spacing of 0.12 times font size and word spacing of 0.16 times font size where those properties apply to the writing system. [WCAG 2.2 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) | Text and controls remain readable and usable. Spacing changes do not hide text or targets. |
-| Localised case and glyphs | Test supported languages, scripts and fallback fonts, including content whose meaning depends on case or character distinction. | Necessary distinctions, labels and digits stay readable. Any deliberate case transformation follows the intended language. |
+| <a id="psds-test-0650"></a>`PSDS-TEST-0650` Meaning and hierarchy | Read the instructions with CSS disabled and inspect headings and links with a screen reader. For styled statuses or changes in the host, read the displayed text and markup. | <a id="psds-req-0583"></a>`PSDS-REQ-0583` The words and HTML preserve the intended meaning. Important states and changes are understandable without a decoration or colour difference. |
+| <a id="psds-test-0651"></a>`PSDS-TEST-0651` Link and focus states | Find the link in the instructions by sight and then by keyboard. Check its default, hover, visited and focus states where applicable. | <a id="psds-req-0584"></a>`PSDS-REQ-0584` The link is visibly identifiable in running text, its text remains readable, and keyboard focus is clear. |
+| <a id="psds-test-0652"></a>`PSDS-TEST-0652` Numerals and table headers | Compare the charges with the core and fallback fonts. Read each value with a screen reader and compare its charge and column headers. | <a id="psds-req-0585"></a>`PSDS-REQ-0585` Amounts are readable and comparable. Their meaning remains clear from the text and headers if the digits do not have equal widths. |
+| <a id="psds-test-0653"></a>`PSDS-TEST-0653` Reflow and whitespace | Check both examples at 320 CSS pixels or equivalent zoom for horizontally written content. Use a longer label, reference and amount in the host. | <a id="psds-req-0586"></a>`PSDS-REQ-0586` Wrapping preserves content and operation. Required text is not cut off by whitespace rules. |
+| <a id="psds-test-0654"></a>`PSDS-TEST-0654` Text-spacing overrides | Apply line height of 1.5 times font size, paragraph spacing of twice font size, letter spacing of 0.12 times font size and word spacing of 0.16 times font size where those properties apply to the writing system. [WCAG 2.2 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) | <a id="psds-req-0587"></a>`PSDS-REQ-0587` Text and controls remain readable and usable. Spacing changes do not hide text or targets. |
+| <a id="psds-test-0655"></a>`PSDS-TEST-0655` Localised case and glyphs | Test supported languages, scripts and fallback fonts, including content whose meaning depends on case or character distinction. | <a id="psds-req-0588"></a>`PSDS-REQ-0588` Necessary distinctions, labels and digits stay readable. Any deliberate case transformation follows the intended language. |

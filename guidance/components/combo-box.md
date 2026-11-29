@@ -1,5 +1,7 @@
 # Combo box
 
+Document ID: `PSDS-DOC-0017`
+
 A combo box helps users select an item from a large list of options.
 
 ### Reference implementation
@@ -194,7 +196,7 @@ The design system tested the combo box component for accessibility. You should t
   |---------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
   | `data-filter` | .usa-combo-box | The combo box will use this regular expression to filter the combo box options. You are declaring a case insensitive match over the entire option text, which means `^` and `$` are added automatically. You can specify the inputted query with `{{query}}`. You can also declare a custom query filter as a data property as well, which can be used in the custom filter (`data-number-filter="[0-9]"` and then using `data-filter="{{numberFilter}}.*"`). The default filter is `.*{{query}}.*`, which is a simple “find anywhere within the option” text. |
 
-- **Initialisation properties.** The following properties update the component during initialization. These properties must be set before the component is initialised in order to have an effect.
+- <a id="psds-req-0005"></a>`PSDS-REQ-0005` **Initialisation properties.** The following properties update the component during initialization. These properties must be set before the component is initialised in order to have an effect.
 
   | Property             | Element        | Description                                                                                                                                         |
   |----------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -229,27 +231,27 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Combo box works on mobile devices.** On mobile devices and tablets, combo box should work in both portrait and landscape orientation with no loss of functionality.
+- <a id="psds-test-0129"></a>`PSDS-TEST-0129` <a id="psds-req-0159"></a>`PSDS-REQ-0159` **Combo box works on mobile devices.** On mobile devices and tablets, combo box should work in both portrait and landscape orientation with no loss of functionality.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Colour is not the only method used to convey meaning.** When viewing a combo box, you never have to rely only on colour to understand content.
+- <a id="psds-test-0130"></a>`PSDS-TEST-0130` <a id="psds-req-0160"></a>`PSDS-REQ-0160` **Colour is not the only method used to convey meaning.** When viewing a combo box, you never have to rely only on colour to understand content.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Text content inside the combo box has proper contrast.** When viewing the combo box, the text content within it has 4.5:1 contrast for both selected and deselected states.
+- <a id="psds-test-0131"></a>`PSDS-TEST-0131` <a id="psds-req-0161"></a>`PSDS-REQ-0161` **Text content inside the combo box has proper contrast.** When viewing the combo box, the text content within it has 4.5:1 contrast for both selected and deselected states.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Combo box icon elements have proper contrast.** When you use a colour contrast analyzer, the contrast between the clear content “x” button and dropdown arrow is at least 3:1 from their respective surrounding backgrounds.
+- <a id="psds-test-0132"></a>`PSDS-TEST-0132` <a id="psds-req-0162"></a>`PSDS-REQ-0162` **Combo box icon elements have proper contrast.** When you use a colour contrast analyzer, the contrast between the clear content “x” button and dropdown arrow is at least 3:1 from their respective surrounding backgrounds.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Combo box has appropriate labels and instructions.** When you view or interact with the combo box component on your page, it is accompanied by a descriptive label.
+- <a id="psds-test-0133"></a>`PSDS-TEST-0133` <a id="psds-req-0163"></a>`PSDS-REQ-0163` **Combo box has appropriate labels and instructions.** When you view or interact with the combo box component on your page, it is accompanied by a descriptive label.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Page context does not change before form submission.** Unless notified beforehand, page content stays the same until you submit the form. If selection results are opened within a new window, an advanced warning should be given alongside combo box instructions.
+- <a id="psds-test-0134"></a>`PSDS-TEST-0134` <a id="psds-req-0164"></a>`PSDS-REQ-0164` **Page context does not change before form submission.** Unless notified beforehand, page content stays the same until you submit the form. If selection results are opened within a new window, an advanced warning should be given alongside combo box instructions.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -271,7 +273,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Using zoom does not obstruct the combo box.** When you zoom to 400%, you can see the combo box input and initial dropdown options. It does not overlap with other content and no scrolling is needed to see the dropdown has opened.
+- <a id="psds-test-0135"></a>`PSDS-TEST-0135` <a id="psds-req-0165"></a>`PSDS-REQ-0165` **Using zoom does not obstruct the combo box.** When you zoom to 400%, you can see the combo box input and initial dropdown options. It does not overlap with other content and no scrolling is needed to see the dropdown has opened.
 
   WCAG [1.4.10 Reflow](https://www.w3.org/TR/WCAG21/#reflow)
 
@@ -287,15 +289,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Focus indicator is clearly visible around combo box.** When you tab into a combo box, a visible outline or other clear indication of focus appears around the combo box and options within.
+- <a id="psds-test-0136"></a>`PSDS-TEST-0136` <a id="psds-req-0166"></a>`PSDS-REQ-0166` **Focus indicator is clearly visible around combo box.** When you tab into a combo box, a visible outline or other clear indication of focus appears around the combo box and options within.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Tabbing into the combo box doesn’t trigger a change of context.** When using a keyboard to access the combo box, there is no change until you activate with enter key or spacebar.
+- <a id="psds-test-0137"></a>`PSDS-TEST-0137` <a id="psds-req-0167"></a>`PSDS-REQ-0167` **Tabbing into the combo box doesn’t trigger a change of context.** When using a keyboard to access the combo box, there is no change until you activate with enter key or spacebar.
 
   WCAG [3.2.1 On Focus](https://www.w3.org/TR/WCAG21/#on-focus)
 
-- **Keyboard actions can access all combo box functionality.** You can type, select, clear input and perform all other functions in a combo box element using only your keyboard.
+- <a id="psds-test-0138"></a>`PSDS-TEST-0138` <a id="psds-req-0168"></a>`PSDS-REQ-0168` **Keyboard actions can access all combo box functionality.** You can type, select, clear input and perform all other functions in a combo box element using only your keyboard.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
@@ -314,29 +316,29 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces type and number of options.** When interacting with the combo box with a screen reader, you hear the component’s label, the option names, and how many options there are.
+- <a id="psds-test-0139"></a>`PSDS-TEST-0139` <a id="psds-req-0169"></a>`PSDS-REQ-0169` **Screen reader announces type and number of options.** When interacting with the combo box with a screen reader, you hear the component’s label, the option names, and how many options there are.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Screen reader announces “combo box” upon initial interaction.** When you tab onto a combo box with a screen reader, you hear “combo box” along with instructions needed to complete the combo box.
+- <a id="psds-test-0140"></a>`PSDS-TEST-0140` <a id="psds-req-0170"></a>`PSDS-REQ-0170` **Screen reader announces “combo box” upon initial interaction.** When you tab onto a combo box with a screen reader, you hear “combo box” along with instructions needed to complete the combo box.
 
   WCAG [1.3.5 Identify input purpose](https://www.w3.org/TR/WCAG21/#identify-input-purpose)
 
-- **Screen readers identify combo boxes the same way when more than one is on a page.** When you tab to a combo box on a page that has other combo boxes, you will hear “combo box” every time you tab to a new combo box.
+- <a id="psds-test-0141"></a>`PSDS-TEST-0141` <a id="psds-req-0171"></a>`PSDS-REQ-0171` **Screen readers identify combo boxes the same way when more than one is on a page.** When you tab to a combo box on a page that has other combo boxes, you will hear “combo box” every time you tab to a new combo box.
 
   WCAG [3.2.4 Consistent identification](https://www.w3.org/TR/WCAG21/#consistent-identification)
 
-- **Combo box offers visual and auditory instructions.** When you use the combo box component, you hear details about the purpose of the input with a screen reader and see them on the page. The instructions are specific to the form’s intent (e.g., “Select a state”, “Select a fruit”).
+- <a id="psds-test-0142"></a>`PSDS-TEST-0142` <a id="psds-req-0172"></a>`PSDS-REQ-0172` **Combo box offers visual and auditory instructions.** When you use the combo box component, you hear details about the purpose of the input with a screen reader and see them on the page. The instructions are specific to the form’s intent (e.g., “Select a state”, “Select a fruit”).
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)
 
-- **Screen reader announces label, role, value, and state for combo box.** When you tab to a combo box, you hear its label, that it is a combo box, its expanded or collapsed state, and the current value if the field has one. For example, “Select a fruit, combo box, collapsed.” If a value is present, you also hear that value (for example, “Blackberry”).
+- <a id="psds-test-0143"></a>`PSDS-TEST-0143` <a id="psds-req-0173"></a>`PSDS-REQ-0173` **Screen reader announces label, role, value, and state for combo box.** When you tab to a combo box, you hear its label, that it is a combo box, its expanded or collapsed state, and the current value if the field has one. For example, “Select a fruit, combo box, collapsed.” If a value is present, you also hear that value (for example, “Blackberry”).
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
 
-- **Screen reader announces a default selection without opening the list.** Test a combo box that already has a value (`data-default-value` or an equivalent preset). When you tab to it while collapsed, you hear the current value. You should not have to expand the list to learn what is selected.
+- <a id="psds-test-0144"></a>`PSDS-TEST-0144` <a id="psds-req-0174"></a>`PSDS-REQ-0174` **Screen reader announces a default selection without opening the list.** Test a combo box that already has a value (`data-default-value` or an equivalent preset). When you tab to it while collapsed, you hear the current value. You should not have to expand the list to learn what is selected.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

@@ -1,5 +1,7 @@
 # Checkbox
 
+Document ID: `PSDS-DOC-0015`
+
 Checkboxes allow users to select one or more options from a list.
 
 ## About the checkbox component
@@ -243,11 +245,11 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Visible instructions explain checkbox requirements.** The checkbox has a visible label above it to indicate its purpose. For example, “Select your state.”
+- <a id="psds-test-0108"></a>`PSDS-TEST-0108` <a id="psds-req-0138"></a>`PSDS-REQ-0138` **Visible instructions explain checkbox requirements.** The checkbox has a visible label above it to indicate its purpose. For example, “Select your state.”
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)
 
-- **Checkbox labels are descriptive, brief and clear.** When you view or interact with the checkbox component on your page, all labels have short descriptions that are easy to understand and act on.
+- <a id="psds-test-0109"></a>`PSDS-TEST-0109` <a id="psds-req-0139"></a>`PSDS-REQ-0139` **Checkbox labels are descriptive, brief and clear.** When you view or interact with the checkbox component on your page, all labels have short descriptions that are easy to understand and act on.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
@@ -263,15 +265,15 @@ Run these checks on a representative page using the component. Include each supp
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Focus indicator on checkbox is clearly visible.** When you use a keyboard to focus on a checkbox group, you will see a visible outline or other clear indication of focus.
+- <a id="psds-test-0110"></a>`PSDS-TEST-0110` <a id="psds-req-0140"></a>`PSDS-REQ-0140` **Focus indicator on checkbox is clearly visible.** When you use a keyboard to focus on a checkbox group, you will see a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **Checkbox focus follows logical content order.** When you tab through the checkbox with a keyboard, the focus stays in order of the content as intended.
+- <a id="psds-test-0111"></a>`PSDS-TEST-0111` <a id="psds-req-0141"></a>`PSDS-REQ-0141` **Checkbox focus follows logical content order.** When you tab through the checkbox with a keyboard, the focus stays in order of the content as intended.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Users can access and select checkbox items using only a keyboard.** When you use a keyboard to navigate to the checkbox, you are able to move focus using `tab` and can select options with `spacebar`.
+- <a id="psds-test-0112"></a>`PSDS-TEST-0112` <a id="psds-req-0142"></a>`PSDS-REQ-0142` **Users can access and select checkbox items using only a keyboard.** When you use a keyboard to navigate to the checkbox, you are able to move focus using `tab` and can select options with `spacebar`.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
@@ -290,15 +292,15 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces the checkbox group label and then announces each checkbox.** When listening to the checkbox button using a screen reader, you hear the question related to the checkbox read first. Then you will hear the checkbox group and labels within the checkbox and their checked state.
+- <a id="psds-test-0113"></a>`PSDS-TEST-0113` <a id="psds-req-0143"></a>`PSDS-REQ-0143` **Screen reader announces the checkbox group label and then announces each checkbox.** When listening to the checkbox button using a screen reader, you hear the question related to the checkbox read first. Then you will hear the checkbox group and labels within the checkbox and their checked state.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
 
-- **Screen reader values for checkbox buttons match screen display.** When using a screen reader, you can hear the same value for the checkbox button that is shown on the screen.
+- <a id="psds-test-0114"></a>`PSDS-TEST-0114` <a id="psds-req-0144"></a>`PSDS-REQ-0144` **Screen reader values for checkbox buttons match screen display.** When using a screen reader, you can hear the same value for the checkbox button that is shown on the screen.
 
   WCAG [2.5.3 Label in name](https://www.w3.org/TR/WCAG21/#label-in-name)
 
-- **Screen reader announces all labels.** When you use a screen reader and navigate to a checkbox you hear every label or title associated with that check box.
+- <a id="psds-test-0115"></a>`PSDS-TEST-0115` <a id="psds-req-0145"></a>`PSDS-REQ-0145` **Screen reader announces all labels.** When you use a screen reader and navigate to a checkbox you hear every label or title associated with that check box.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 

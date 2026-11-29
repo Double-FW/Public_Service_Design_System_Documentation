@@ -1,5 +1,7 @@
 # Radio buttons
 
+Document ID: `PSDS-DOC-0040`
+
 Radio buttons allow users to select exactly one choice from a group.
 
 ## About the radio buttons component
@@ -239,15 +241,15 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Radio button labels are descriptive, brief and clear.** When you view radio buttons, all labels have short descriptions that are easy to understand and act on.
+- <a id="psds-test-0372"></a>`PSDS-TEST-0372` <a id="psds-req-0393"></a>`PSDS-REQ-0393` **Radio button labels are descriptive, brief and clear.** When you view radio buttons, all labels have short descriptions that are easy to understand and act on.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Touch target size for all clickable elements meets height and width requirements.** The size and spacing of the touch target are at least 24px wide and 24px tall.
+- <a id="psds-test-0373"></a>`PSDS-TEST-0373` <a id="psds-req-0394"></a>`PSDS-REQ-0394` **Touch target size for all clickable elements meets height and width requirements.** The size and spacing of the touch target are at least 24px wide and 24px tall.
 
   WCAG [2.5.8 Target Size (WCAG 2.2)](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 
-- **Visible instructions explain radio button requirements.** Each radio button group has a visible label above it to indicate its purpose. For example, “Select your state.”
+- <a id="psds-test-0374"></a>`PSDS-TEST-0374` <a id="psds-req-0395"></a>`PSDS-REQ-0395` **Visible instructions explain radio button requirements.** Each radio button group has a visible label above it to indicate its purpose. For example, “Select your state.”
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)
 
@@ -263,19 +265,19 @@ Run these checks on a representative page using the component. Include each supp
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Radio button focus can be moved and selection can be selected or deselected.** When you use the spacebar and arrow keys on a keyboard, you can toggle between selections and clearly see when the choice is selected or not.
+- <a id="psds-test-0375"></a>`PSDS-TEST-0375` <a id="psds-req-0396"></a>`PSDS-REQ-0396` **Radio button focus can be moved and selection can be selected or deselected.** When you use the spacebar and arrow keys on a keyboard, you can toggle between selections and clearly see when the choice is selected or not.
 
   WCAG [3.2.1 On Focus](https://www.w3.org/TR/WCAG21/#on-focus)
 
-- **Radio button focus follows logical content order.** When you tab through the radio button group with a keyboard, the focus stays in order of the content as intended.
+- <a id="psds-test-0376"></a>`PSDS-TEST-0376` <a id="psds-req-0397"></a>`PSDS-REQ-0397` **Radio button focus follows logical content order.** When you tab through the radio button group with a keyboard, the focus stays in order of the content as intended.
 
   WCAG [2.4.3 Focus order](https://www.w3.org/TR/WCAG21/#focus-order)
 
-- **Radio buttons are still fully functional using only keystrokes.** When you use a keyboard to navigate to the radio button option, you are able to move focus, check and uncheck buttons, and move focus into and out of the radio group. If none of the radio buttons are checked, focus is set on the first radio button in the group.
+- <a id="psds-test-0377"></a>`PSDS-TEST-0377` <a id="psds-req-0398"></a>`PSDS-REQ-0398` **Radio buttons are still fully functional using only keystrokes.** When you use a keyboard to navigate to the radio button option, you are able to move focus, check and uncheck buttons, and move focus into and out of the radio group. If none of the radio buttons are checked, focus is set on the first radio button in the group.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Focus indicator on radio button is clearly visible.** When you use a keyboard to focus on a radio button group, you will see a visible outline or other clear indication of focus.
+- <a id="psds-test-0378"></a>`PSDS-TEST-0378` <a id="psds-req-0399"></a>`PSDS-REQ-0399` **Focus indicator on radio button is clearly visible.** When you use a keyboard to focus on a radio button group, you will see a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -294,14 +296,14 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces question before any radio button and then related elements.** When listening to the radio button using a screen reader, you hear the question related to the radio button read first. Then you will hear the radio button and label and its checked state.
+- <a id="psds-test-0379"></a>`PSDS-TEST-0379` <a id="psds-req-0400"></a>`PSDS-REQ-0400` **Screen reader announces question before any radio button and then related elements.** When listening to the radio button using a screen reader, you hear the question related to the radio button read first. Then you will hear the radio button and label and its checked state.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
 
-- **Screen reader values for radio buttons match screen display.** When using a screen reader, you can hear the same value for the radio button that is shown on the screen.
+- <a id="psds-test-0380"></a>`PSDS-TEST-0380` <a id="psds-req-0401"></a>`PSDS-REQ-0401` **Screen reader values for radio buttons match screen display.** When using a screen reader, you can hear the same value for the radio button that is shown on the screen.
 
   WCAG [2.5.3 Label in name](https://www.w3.org/TR/WCAG21/#label-in-name)
 
-- **Screen reader announces number and focus position inside radio button group.** When you use a screen reader and navigate to a radio button group, you hear focus position, and how many other button options there are within that group.
+- <a id="psds-test-0381"></a>`PSDS-TEST-0381` <a id="psds-req-0402"></a>`PSDS-REQ-0402` **Screen reader announces number and focus position inside radio button group.** When you use a screen reader and navigate to a radio button group, you hear focus position, and how many other button options there are within that group.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)

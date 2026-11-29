@@ -1,5 +1,7 @@
 # File input
 
+Document ID: `PSDS-DOC-0021`
+
 File input allows users to attach one or multiple files.
 
 ### Reference implementation
@@ -184,27 +186,27 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **File input works on mobile devices.** When you use a mobile device or tablets, file inputs should work in both portrait and landscape views with no loss of functionality.
+- <a id="psds-test-0181"></a>`PSDS-TEST-0181` <a id="psds-req-0207"></a>`PSDS-REQ-0207` **File input works on mobile devices.** When you use a mobile device or tablets, file inputs should work in both portrait and landscape views with no loss of functionality.
 
   WCAG [1.3.4 Orientation](https://www.w3.org/TR/WCAG21/#orientation)
 
-- **Colour is not the only method used to convey meaning.** When you view the file input component, focus indicators, text labels, field descriptions and messaging all help establish meaning.
+- <a id="psds-test-0182"></a>`PSDS-TEST-0182` <a id="psds-req-0208"></a>`PSDS-REQ-0208` **Colour is not the only method used to convey meaning.** When you view the file input component, focus indicators, text labels, field descriptions and messaging all help establish meaning.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **File input text meets colour contrast requirements.** When you use a colour contrast checker to view the file input, contrast between the text colour and background colour is at least 4.5:1.
+- <a id="psds-test-0183"></a>`PSDS-TEST-0183` <a id="psds-req-0209"></a>`PSDS-REQ-0209` **File input text meets colour contrast requirements.** When you use a colour contrast checker to view the file input, contrast between the text colour and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **File input elements have proper contrast.** When you use a colour contrast analyzer, the contrast between the file input and all of its elements is at least 3:1 from their respective surrounding backgrounds.
+- <a id="psds-test-0184"></a>`PSDS-TEST-0184` <a id="psds-req-0210"></a>`PSDS-REQ-0210` **File input elements have proper contrast.** When you use a colour contrast analyzer, the contrast between the file input and all of its elements is at least 3:1 from their respective surrounding backgrounds.
 
   WCAG [1.4.11 Non-text contrast](https://www.w3.org/TR/WCAG21/#non-text-contrast)
 
-- **Error text indicates an incorrect file type.** When you drag an incorrect file type into the file upload box, text appears describing the error.
+- <a id="psds-test-0185"></a>`PSDS-TEST-0185` <a id="psds-req-0211"></a>`PSDS-REQ-0211` **Error text indicates an incorrect file type.** When you drag an incorrect file type into the file upload box, text appears describing the error.
 
   WCAG [3.3.1 Error identification](https://www.w3.org/TR/WCAG21/#error-identification)
 
-- **Instructions for file type and use are present.** When you view a file input box, you see clear, brief instructions for selecting and uploading the correct file type.
+- <a id="psds-test-0186"></a>`PSDS-TEST-0186` <a id="psds-req-0212"></a>`PSDS-REQ-0212` **Instructions for file type and use are present.** When you view a file input box, you see clear, brief instructions for selecting and uploading the correct file type.
 
   WCAG [3.3.2 Labels or instructions](https://www.w3.org/TR/WCAG21/#labels-or-instructions)
 
@@ -224,7 +226,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **File input box is visible and functional when screen is magnified.** When you zoom in to 200%, the file input box and content remain visible and retain functionality.
+- <a id="psds-test-0187"></a>`PSDS-TEST-0187` <a id="psds-req-0213"></a>`PSDS-REQ-0213` **File input box is visible and functional when screen is magnified.** When you zoom in to 200%, the file input box and content remain visible and retain functionality.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -240,15 +242,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **Focus indicator is clearly visible.** When you use a keyboard to focus on a file input box you will see a visible outline or other clear indication of focus.
+- <a id="psds-test-0188"></a>`PSDS-TEST-0188` <a id="psds-req-0214"></a>`PSDS-REQ-0214` **Focus indicator is clearly visible.** When you use a keyboard to focus on a file input box you will see a visible outline or other clear indication of focus.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
-- **File can be input with only a keyboard.** You can successfully upload a file using only a keyboard. No mouse or dragging action is required.
+- <a id="psds-test-0189"></a>`PSDS-TEST-0189` <a id="psds-req-0215"></a>`PSDS-REQ-0215` **File can be input with only a keyboard.** You can successfully upload a file using only a keyboard. No mouse or dragging action is required.
 
   WCAG [2.5.7 Dragging movements (WCAG 2.2)](https://www.w3.org/TR/WCAG22/#dragging-movements)
 
-- **Content doesn’t change until the user takes an action to change it.** When you access the file input with a keyboard, content stays the same until you use keys to make changes.
+- <a id="psds-test-0190"></a>`PSDS-TEST-0190` <a id="psds-req-0216"></a>`PSDS-REQ-0216` **Content doesn’t change until the user takes an action to change it.** When you access the file input with a keyboard, content stays the same until you use keys to make changes.
 
   WCAG [3.2.2 On Input](https://www.w3.org/TR/WCAG21/#on-input)
 
@@ -267,22 +269,22 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces file input.** Screen reader announces file input. When you navigate with arrow keys and the tab key while using a screen reader, you hear the prompt to “drag file here or choose from folder” and you hear any related hints, instructions, or errors.
+- <a id="psds-test-0191"></a>`PSDS-TEST-0191` <a id="psds-req-0217"></a>`PSDS-REQ-0217` **Screen reader announces file input.** Screen reader announces file input. When you navigate with arrow keys and the tab key while using a screen reader, you hear the prompt to “drag file here or choose from folder” and you hear any related hints, instructions, or errors.
 
   WCAG [1.3.1 Info and relationships](https://www.w3.org/TR/WCAG21/#info-and-relationships)
 
-- **Fields and labels are read in the same order that they appear on the page.** When you use a screen reader and navigate through file input labels and fields, you hear each text label and field announced in the same order in which they appear on the page.
+- <a id="psds-test-0192"></a>`PSDS-TEST-0192` <a id="psds-req-0218"></a>`PSDS-REQ-0218` **Fields and labels are read in the same order that they appear on the page.** When you use a screen reader and navigate through file input labels and fields, you hear each text label and field announced in the same order in which they appear on the page.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **File input field announces purpose.** When you tab into the file input using a screen reader, you hear messaging that helps you identify where you need to input the file for upload.
+- <a id="psds-test-0193"></a>`PSDS-TEST-0193` <a id="psds-req-0219"></a>`PSDS-REQ-0219` **File input field announces purpose.** When you tab into the file input using a screen reader, you hear messaging that helps you identify where you need to input the file for upload.
 
   WCAG [1.3.5 Identify input purpose](https://www.w3.org/TR/WCAG21/#identify-input-purpose)
 
-- **Screen reader announces all labels.** When you use a screen reader and navigate to a file input using arrow and tab keys, you hear labels and status messaging for selection state.
+- <a id="psds-test-0194"></a>`PSDS-TEST-0194` <a id="psds-req-0220"></a>`PSDS-REQ-0220` **Screen reader announces all labels.** When you use a screen reader and navigate to a file input using arrow and tab keys, you hear labels and status messaging for selection state.
 
   WCAG [2.4.6 Headings and labels](https://www.w3.org/TR/WCAG21/#headings-and-labels)
 
-- **Screen readers identify file input boxes the same way when more than one is on a page.** When you tab to a file input on a page that has other file inputs, you will hear “file input” every time you tab into a new one.
+- <a id="psds-test-0195"></a>`PSDS-TEST-0195` <a id="psds-req-0221"></a>`PSDS-REQ-0221` **Screen readers identify file input boxes the same way when more than one is on a page.** When you tab to a file input on a page that has other file inputs, you will hear “file input” every time you tab into a new one.
 
   WCAG [3.2.4 Consistent identification](https://www.w3.org/TR/WCAG21/#consistent-identification)

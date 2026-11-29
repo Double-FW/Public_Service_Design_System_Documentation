@@ -1,5 +1,7 @@
 # Pagination
 
+Document ID: `PSDS-DOC-0037`
+
 Pagination is navigation for paginated content.
 
 ## About the pagination component
@@ -623,21 +625,21 @@ Run these checks on a representative page using the component. Include each supp
 
 ### General tests
 
-- **Colour is not the only method used to convey pagination link states.** When navigating through the pagination links, you can read the numbers to understand what page you are on. There may also be underlining missing to indicate you are on the current page.
+- <a id="psds-test-0352"></a>`PSDS-TEST-0352` <a id="psds-req-0373"></a>`PSDS-REQ-0373` **Colour is not the only method used to convey pagination link states.** When navigating through the pagination links, you can read the numbers to understand what page you are on. There may also be underlining missing to indicate you are on the current page.
 
   WCAG [1.4.1 Use of colour](https://www.w3.org/TR/WCAG21/#use-of-color)
 
-- **Numbers and background in in pagination links meet colour contrast requirements.** When you use a colour contrast checker to view the pagination, contrast between the number colour and background colour is at least 4.5:1.
+- <a id="psds-test-0353"></a>`PSDS-TEST-0353` <a id="psds-req-0374"></a>`PSDS-REQ-0374` **Numbers and background in in pagination links meet colour contrast requirements.** When you use a colour contrast checker to view the pagination, contrast between the number colour and background colour is at least 4.5:1.
 
   WCAG [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG21/#contrast-minimum)
 
-- **Pagination clearly indicates location on the website.** When viewing the paginated content, the numbers have distinct styling that give clear visual indication of where you are in the site and how to navigate back and forth.
+- <a id="psds-test-0354"></a>`PSDS-TEST-0354` <a id="psds-req-0375"></a>`PSDS-REQ-0375` **Pagination clearly indicates location on the website.** When viewing the paginated content, the numbers have distinct styling that give clear visual indication of where you are in the site and how to navigate back and forth.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
   WCAG [2.4.8 Location](https://www.w3.org/TR/WCAG21/#location)
 
-- **When in use, pagination links appear in the same location on every page of the website.** When you navigate to different pages on the website, the pagination is always in the same place, when it is present.
+- <a id="psds-test-0355"></a>`PSDS-TEST-0355` <a id="psds-req-0376"></a>`PSDS-REQ-0376` **When in use, pagination links appear in the same location on every page of the website.** When you navigate to different pages on the website, the pagination is always in the same place, when it is present.
 
   **This can only be tested in your implementation of the component.** Be sure to test this in your project.
 
@@ -659,7 +661,7 @@ Use one of the following methods to control screen magnification in your browser
 2.  **Mac OS**: Click `command` + `+` until you see "200%" appear in the top right of your screen. (To reset the zoom to the original value, click `command` + `0`.)
 3.  **Browser settings**: Customise your browser settings to display pages at 200%.
 
-- **Pagination content is visible and functional when screen is magnified.** When you zoom in to 200%, paginated content is legible and properly sized.
+- <a id="psds-test-0356"></a>`PSDS-TEST-0356` <a id="psds-req-0377"></a>`PSDS-REQ-0377` **Pagination content is visible and functional when screen is magnified.** When you zoom in to 200%, paginated content is legible and properly sized.
 
   WCAG [1.4.4 Resize text](https://www.w3.org/TR/WCAG21/#resize-text)
 
@@ -675,15 +677,15 @@ Use one of the following methods to control screen magnification in your browser
 
 For instruction for using keyboard navigation, use this resource from WebAIM.
 
-- **A mouse is not required to perform actions in the paginated content.** When you navigate into the paginated links, you can use your keyboard to access the links.
+- <a id="psds-test-0357"></a>`PSDS-TEST-0357` <a id="psds-req-0378"></a>`PSDS-REQ-0378` **A mouse is not required to perform actions in the paginated content.** When you navigate into the paginated links, you can use your keyboard to access the links.
 
   WCAG [2.1.1 Keyboard](https://www.w3.org/TR/WCAG21/#keyboard)
 
-- **Pagination does not trap keyboard focus.** When you navigate through pagination links with a keyboard, you can easily move into and out to get to other content.
+- <a id="psds-test-0358"></a>`PSDS-TEST-0358` <a id="psds-req-0379"></a>`PSDS-REQ-0379` **Pagination does not trap keyboard focus.** When you navigate through pagination links with a keyboard, you can easily move into and out to get to other content.
 
   WCAG [2.1.2 No keyboard trap](https://www.w3.org/TR/WCAG21/#no-keyboard-trap)
 
-- **Focus indicator is clearly visible.** When you use a keyboard to navigate through the paginated content, there will be a visible outline or other clear indication around each number where the focus is.
+- <a id="psds-test-0359"></a>`PSDS-TEST-0359` <a id="psds-req-0380"></a>`PSDS-REQ-0380` **Focus indicator is clearly visible.** When you use a keyboard to navigate through the paginated content, there will be a visible outline or other clear indication around each number where the focus is.
 
   WCAG [2.4.7 Focus visible](https://www.w3.org/TR/WCAG21/#focus-visible)
 
@@ -702,10 +704,10 @@ Instructions for setting up the screen reader on your operating system:
 1.  Voiceover for Mac: Getting started guide
 2.  Narrator for Windows: Complete guide to Narrator
 
-- **Screen reader announces paginated links in logical order.** When you use a screen reader and reach paginated links, they will be announced in the order they appear visually and will follow numerical order.
+- <a id="psds-test-0360"></a>`PSDS-TEST-0360` <a id="psds-req-0381"></a>`PSDS-REQ-0381` **Screen reader announces paginated links in logical order.** When you use a screen reader and reach paginated links, they will be announced in the order they appear visually and will follow numerical order.
 
   WCAG [1.3.2 Meaningful sequence](https://www.w3.org/TR/WCAG21/#meaningful-sequence)
 
-- **Screen reader announces role values.** When you use a screen reader and access a link in the pagination, you hear the value of the role. For example, “ten”, “current”.
+- <a id="psds-test-0361"></a>`PSDS-TEST-0361` <a id="psds-req-0382"></a>`PSDS-REQ-0382` **Screen reader announces role values.** When you use a screen reader and access a link in the pagination, you hear the value of the role. For example, “ten”, “current”.
 
   WCAG [4.1.2 Name, role, value](https://www.w3.org/TR/WCAG21/#name-role-value)
