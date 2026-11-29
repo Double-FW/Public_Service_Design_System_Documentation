@@ -118,6 +118,12 @@ The following are practical actions you can take:
 - **Be responsive.** Fix accessibility issues when you discover them.
 - **Contract for accessibility.** Use the Accessibility Requirements Tool (ART) to incorporate accessibility requirements into your contracts.
 
+### A designed experience for everyone
+
+Before implementation, describe how people will find information, take action and understand the result. Make language, reading order, control names, keyboard focus and feedback part of the design. Use research to identify the access needs and contexts to consider. Specify how people can get the same essential information, complete the same task and recover from problems across the relevant ways of interacting with the service.
+
+When someone saves a draft application, show a clear confirmation and make it available to assistive technology. Explain what was saved and how to return. Test whether people using the service visually or with screen-reader speech or refreshable Braille can tell that saving succeeded and find the confirmation or return instructions again. [Progress easily](../patterns/complete-a-complex-form/progress-easily.md#guidance)
+
 ## Promote continuity
 
 **Minimise disruption, and provide a consistent experience throughout services; over time; and across service provider, platforms, and devices.** Consistency is not necessarily conformity. service provider, sites, and services may have different audiences, missions, and goals — and the way we implement our solutions may differ — but we promote continuity by starting from shared solutions and values. These design principles are one set of shared values, and the design language of the design system is another. Strive to build user-centered solutions that address the whole experience — not just a user’s specific task, but the context of their journey.
