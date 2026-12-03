@@ -10,7 +10,7 @@ The [U.S. Web Design System (USWDS)](https://designsystem.digital.gov/) provided
 
 Thank you to the people at 18F and the U.S. Digital Service who created USWDS, and to the maintainers at the U.S. General Services Administration and the wider open-source community who have built, tested and documented it over the years. You can read more about the [project’s history](https://designsystem.digital.gov/about/) and the [USWDS community](https://designsystem.digital.gov/about/community/).
 
-Double FW maintains this independent adaptation. We have adapted the examples for a wider public-service context and added accessibility testing and guidance for design, implementation and assurance.
+Double FW maintains this independent adaptation. We have adapted the examples for a wider public-service context and added accessibility testing and guidance for design, implementation and vendor assurance.
 
 ## Start here for agents
 
