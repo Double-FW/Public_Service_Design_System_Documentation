@@ -685,7 +685,7 @@ Implementing the in-page navigation component requires a few additions and adjus
 
 ## Design and governance extensions
 
-- Specify equivalent cues, actions and state across modalities. Use structural semantics and test the supported input and output paths. [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX)
+- Specify equivalent cues, actions and state across modalities. Use structural semantics and test the supported input and output paths. [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md)
 
 ## Component semantics contract
 
