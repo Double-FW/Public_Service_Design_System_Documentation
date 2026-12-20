@@ -1,0 +1,1072 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Public_Service_Design_System_Documentation",
+  "source_revision": "2564a951dee8e11d7432494c775d8d97a6d05c13",
+  "source_count": 101,
+  "selection": "Public service design guidance, component/pattern variants, procedures and governance decision map. Register and requirement mapping are pinned routing dependencies. Exclude pilot observations and administrative material. Preserve USWDS attribution; linked material retains its rights.",
+  "sources": [
+    {
+      "id": "PSDS-DOC-0007",
+      "path": "guidance/components/accordion.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "d216e64bda025b3cfe31b8dc475e87030ccdb93f"
+    },
+    {
+      "id": "PSDS-DOC-0008",
+      "path": "guidance/components/alert.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "83bb8d0b084d4a087be77f216a481fd372c9cf70"
+    },
+    {
+      "id": "PSDS-DOC-0009",
+      "path": "guidance/components/banner.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "361aaa72ef3b589e4b2b4d563fdfd32b2ae33f25"
+    },
+    {
+      "id": "PSDS-DOC-0010",
+      "path": "guidance/components/breadcrumb.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "94ab1658f5636e444c31ac48437a5b7746d8805d"
+    },
+    {
+      "id": "PSDS-DOC-0011",
+      "path": "guidance/components/button-group.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "d6597116cdca2de1f04280cc928279be9bb1a46b"
+    },
+    {
+      "id": "PSDS-DOC-0012",
+      "path": "guidance/components/button.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "53d541909f0bf43dd30bec6d7fea08c402d4688f"
+    },
+    {
+      "id": "PSDS-DOC-0013",
+      "path": "guidance/components/card.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "10239626cb9b5cda79677ac2ce520288ca224db0"
+    },
+    {
+      "id": "PSDS-DOC-0014",
+      "path": "guidance/components/character-count.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "d398bcd874b4fd68b7e6153b6f4d848a559d4d6a"
+    },
+    {
+      "id": "PSDS-DOC-0015",
+      "path": "guidance/components/checkbox.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "3c93d7ae5ce129a71bd5820beb69e5cedf319648"
+    },
+    {
+      "id": "PSDS-DOC-0016",
+      "path": "guidance/components/collection.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "7de28abe133edc45a4f840ac23e14a03ca89d038"
+    },
+    {
+      "id": "PSDS-DOC-0017",
+      "path": "guidance/components/combo-box.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "433db496d2da2a3633ceef6f59781c7339c0ca42"
+    },
+    {
+      "id": "PSDS-DOC-0018",
+      "path": "guidance/components/data-visualisations.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "001e91a41f4e6aab2ecb6bb45f9118cdeaa38824"
+    },
+    {
+      "id": "PSDS-DOC-0019",
+      "path": "guidance/components/date-picker.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "9da4aed12d4d8a760ef93b2550c35227804e1ec3"
+    },
+    {
+      "id": "PSDS-DOC-0020",
+      "path": "guidance/components/date-range-picker.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "96f4e2c1295f1098c780482703a9f2566253c554"
+    },
+    {
+      "id": "PSDS-DOC-0021",
+      "path": "guidance/components/file-input.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "6356ea0f1bd38741585f46bfba6c17c7951cf145"
+    },
+    {
+      "id": "PSDS-DOC-0022",
+      "path": "guidance/components/footer.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "9107ae793d01280086c34b2e64c28c3d6a882c84"
+    },
+    {
+      "id": "PSDS-DOC-0023",
+      "path": "guidance/components/form.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "0be439ec62bcb7d35e4683c49513fa3448acee32"
+    },
+    {
+      "id": "PSDS-DOC-0024",
+      "path": "guidance/components/header.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "cee7032c19ac6c190b1333073a846441589e3354"
+    },
+    {
+      "id": "PSDS-DOC-0025",
+      "path": "guidance/components/icon-list.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "5cadcf8adf72cd7c20b26bcf5e0a53c72be69e2b"
+    },
+    {
+      "id": "PSDS-DOC-0026",
+      "path": "guidance/components/icon.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "d8d30e869e84c9d09ac88622644bbf555361acf0"
+    },
+    {
+      "id": "PSDS-DOC-0027",
+      "path": "guidance/components/identifier.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "401997cf4d58c691a8d9a557e05ff35e495a7fab"
+    },
+    {
+      "id": "PSDS-DOC-0028",
+      "path": "guidance/components/in-page-navigation.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "e2e5733c5e9843f380361a4c59c209abe7826f3c"
+    },
+    {
+      "id": "PSDS-DOC-0029",
+      "path": "guidance/components/input-mask.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "ed8ec2080c6e7336ace2b06990eb03c0e44a6a64"
+    },
+    {
+      "id": "PSDS-DOC-0030",
+      "path": "guidance/components/input-prefix-suffix.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "288383991bf91b82998aef3377407d17d1258725"
+    },
+    {
+      "id": "PSDS-DOC-0031",
+      "path": "guidance/components/language-selector.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "9de45f87165a3c5eb26da70c01676ab6d30eeb67"
+    },
+    {
+      "id": "PSDS-DOC-0032",
+      "path": "guidance/components/link.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "3957a5c42e042452761d0a08061d56abae0dcb8a"
+    },
+    {
+      "id": "PSDS-DOC-0033",
+      "path": "guidance/components/list.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "76707dc7739b1b887ded83c49747ffb0564dc670"
+    },
+    {
+      "id": "PSDS-DOC-0034",
+      "path": "guidance/components/memorable-date.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "b95ed875b0e32ef0bd2a216c508b23cedd0fc38c"
+    },
+    {
+      "id": "PSDS-DOC-0035",
+      "path": "guidance/components/modal.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "5a409a9cd87d29f82ad01f73c9f36d1c1750d6b2"
+    },
+    {
+      "id": "PSDS-DOC-0036",
+      "path": "guidance/components/overview.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "5344014a27ffbfb764f66a421d637934351b874d"
+    },
+    {
+      "id": "PSDS-DOC-0037",
+      "path": "guidance/components/pagination.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "73cb9e24576f7a7c1f7fedf8eb596e53e7ffdd4c"
+    },
+    {
+      "id": "PSDS-DOC-0038",
+      "path": "guidance/components/process-list.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "45e8bb0de0dd2c70f50b9f0af3debe9e60d00406"
+    },
+    {
+      "id": "PSDS-DOC-0039",
+      "path": "guidance/components/prose.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "6aa8e5365038f2f51c8fac56b4ec17cf552177cd"
+    },
+    {
+      "id": "PSDS-DOC-0040",
+      "path": "guidance/components/radio-buttons.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "e783b3453623db49aeb36482b25ddd15a5172d1a"
+    },
+    {
+      "id": "PSDS-DOC-0041",
+      "path": "guidance/components/range-slider.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "20ef2e53332f560343de359fd9de9e1da8a8924c"
+    },
+    {
+      "id": "PSDS-DOC-0042",
+      "path": "guidance/components/search.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "1163e6312bb9eb3ad7de0ef1330eaf99f38cca40"
+    },
+    {
+      "id": "PSDS-DOC-0043",
+      "path": "guidance/components/select.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "ec4d84b4851e4ca551f20712da759f8ddb158d9a"
+    },
+    {
+      "id": "PSDS-DOC-0044",
+      "path": "guidance/components/side-navigation.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "16d3de87bb0e0425d73124e4a54abf0c2928fabf"
+    },
+    {
+      "id": "PSDS-DOC-0045",
+      "path": "guidance/components/site-alert.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "8357d9d83c824bc2dd1c00e7bb508625ed37ec3b"
+    },
+    {
+      "id": "PSDS-DOC-0046",
+      "path": "guidance/components/step-indicator.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "d0ac03bf65cd0764ddf2be264bc5bca65676fec4"
+    },
+    {
+      "id": "PSDS-DOC-0047",
+      "path": "guidance/components/summary-box.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "e7e9572343591066da09957996a5eb28a92ab2b2"
+    },
+    {
+      "id": "PSDS-DOC-0048",
+      "path": "guidance/components/table.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "a76b28bfcf0b780ec3367935fbe090ff0b0350d3"
+    },
+    {
+      "id": "PSDS-DOC-0049",
+      "path": "guidance/components/tag.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "d93de3a06e78eb5585218349568093ce747f8ce2"
+    },
+    {
+      "id": "PSDS-DOC-0050",
+      "path": "guidance/components/text-input.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "0feffc2a3974f5bbca76cf73f8d51497fc32265d"
+    },
+    {
+      "id": "PSDS-DOC-0051",
+      "path": "guidance/components/time-picker.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "681d8eb7ac21cb269277778abe4155bb5be17525"
+    },
+    {
+      "id": "PSDS-DOC-0052",
+      "path": "guidance/components/tooltip.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "8522f96a723e885445239042e5db1eda7bb8a119"
+    },
+    {
+      "id": "PSDS-DOC-0053",
+      "path": "guidance/components/typography.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "b21c5a6e889b1ccc26bcd932322b99333ee4be73"
+    },
+    {
+      "id": "PSDS-DOC-0054",
+      "path": "guidance/components/validation.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "1272590a2acc971ff614166bf563f3c1f30f6b6d"
+    },
+    {
+      "id": "PSDS-DOC-0102",
+      "path": "guidance/internal-delivery/service-workflow.md",
+      "kind": "markdown",
+      "authority": "delivery workflow guidance; not adopted policy",
+      "selection_role": "review_only",
+      "git_blob": "054c7d267021d6d2231cbbfcc80f4492ccdfe08c"
+    },
+    {
+      "id": "PSDS-DOC-0058",
+      "path": "guidance/patterns/complete-a-complex-form.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "4c1046b944cfc9973655854f4451dce9a4f98651"
+    },
+    {
+      "id": "PSDS-DOC-0055",
+      "path": "guidance/patterns/complete-a-complex-form/establish-trust.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "246e52722fa77aceca05e5ef68b01dcc816f04b3"
+    },
+    {
+      "id": "PSDS-DOC-0056",
+      "path": "guidance/patterns/complete-a-complex-form/keep-a-record.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "2021383b52afd8f9e1afbd5b1ef215f32afbacfa"
+    },
+    {
+      "id": "PSDS-DOC-0057",
+      "path": "guidance/patterns/complete-a-complex-form/progress-easily.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "067d39433782e1ea0969d448090a169b94308db2"
+    },
+    {
+      "id": "PSDS-DOC-0068",
+      "path": "guidance/patterns/create-a-user-profile.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "c290579ffdb3bc35cd484945f9510bb2f6aa35f9"
+    },
+    {
+      "id": "PSDS-DOC-0059",
+      "path": "guidance/patterns/create-a-user-profile/address.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "b016569674a11298031b69414182ed099396d79e"
+    },
+    {
+      "id": "PSDS-DOC-0060",
+      "path": "guidance/patterns/create-a-user-profile/contact-preferences.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "b16e18512ea4401b4c2d31897aaa9d3c8ac4ab8b"
+    },
+    {
+      "id": "PSDS-DOC-0061",
+      "path": "guidance/patterns/create-a-user-profile/date-of-birth.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "14d8ae5295745c8540319a652736d6cdf751e8d1"
+    },
+    {
+      "id": "PSDS-DOC-0062",
+      "path": "guidance/patterns/create-a-user-profile/email-address.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "ab2a6772fd4fc3342ccda8e3eb51cc6a4acda2ca"
+    },
+    {
+      "id": "PSDS-DOC-0063",
+      "path": "guidance/patterns/create-a-user-profile/gender.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "db6935c735ad3c88d1433bcae1c2c126f6e46a96"
+    },
+    {
+      "id": "PSDS-DOC-0064",
+      "path": "guidance/patterns/create-a-user-profile/name.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "fc764b47e731752a84304f0155064a29151f1ace"
+    },
+    {
+      "id": "PSDS-DOC-0065",
+      "path": "guidance/patterns/create-a-user-profile/national-insurance-number.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "6d12a474a31442eb3f361adfedde1b89ce3c8a2f"
+    },
+    {
+      "id": "PSDS-DOC-0066",
+      "path": "guidance/patterns/create-a-user-profile/phone-number.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "eab35cee960c51353a6e27de0ab08562ce4caf1f"
+    },
+    {
+      "id": "PSDS-DOC-0067",
+      "path": "guidance/patterns/create-a-user-profile/race-and-ethnicity.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "2cdee4ec9ef4ae69f85b0a4d4bb598d3b8a80d1c"
+    },
+    {
+      "id": "PSDS-DOC-0069",
+      "path": "guidance/patterns/intro.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "efbf86245ec22a5e68fcb5b309a0d3747ea2c88c"
+    },
+    {
+      "id": "PSDS-DOC-0074",
+      "path": "guidance/patterns/select-a-language.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "141850b89a7e79b2be84c7c0590f34ea71a7ea71"
+    },
+    {
+      "id": "PSDS-DOC-0070",
+      "path": "guidance/patterns/select-a-language/language-preferences.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "af6e9f88fcdeb6470bba8d14b23254a386167f1f"
+    },
+    {
+      "id": "PSDS-DOC-0071",
+      "path": "guidance/patterns/select-a-language/selected-content.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "81919f36a0f865633a0dfe99147ac93c6781f1df"
+    },
+    {
+      "id": "PSDS-DOC-0072",
+      "path": "guidance/patterns/select-a-language/three-or-more-languages.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "cbf790ed9a20d5169746fb7a8f436002d462959c"
+    },
+    {
+      "id": "PSDS-DOC-0073",
+      "path": "guidance/patterns/select-a-language/two-languages.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "1e9a77fed6d0948ec86096b05b51225fc82a3a0d"
+    },
+    {
+      "id": "PSDS-DOC-0001",
+      "path": "guidance/principles/design-principles.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "ce3ce8b834bcccdc81198f00f53cff29199a9d0f"
+    },
+    {
+      "id": "PSDS-S071",
+      "path": "guidance/principles/governance-map.json",
+      "kind": "json_map_records",
+      "authority": "proposed governance decision record; not approval",
+      "selection_role": "review_only",
+      "git_blob": "8395822c5a3c4a953d04bd85183edf30b8d6fbf8"
+    },
+    {
+      "id": "PSDS-DOC-0004",
+      "path": "guidance/principles/integrated-accessibility.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "3a15daee19e4434db03b119aa82db49840ea763b"
+    },
+    {
+      "id": "PSDS-DOC-0005",
+      "path": "guidance/principles/strategies-in-accessibility-testing.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "d5de87faec229dd33e76d5f0eb14d99f20f5a526"
+    },
+    {
+      "id": "PSDS-DOC-0006",
+      "path": "guidance/principles/testing-techniques.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "7781fd26f6afc5ecaa97b12a72f56658fbd0426c"
+    },
+    {
+      "id": "PSDS-DOC-0003",
+      "path": "guidance/principles/trauma-informed-and-cognitive-design.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "28232501a307e39f29df757a4ffb53bb4ff01616"
+    },
+    {
+      "id": "PSDS-DOC-0002",
+      "path": "guidance/principles/using-a-design-system.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "673073a6987cb07e4d7a8f05d85ecbbfb91ff01c"
+    },
+    {
+      "id": "PSDS-DOC-0075",
+      "path": "guidance/templates/404-page.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "a7bea1032d8dfe9f84b92f185cac11cff00c1891"
+    },
+    {
+      "id": "PSDS-DOC-0099",
+      "path": "guidance/templates/component-semantics-contract.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "5e90f3bb8eac25b9bd976778740b4777cc04c07a"
+    },
+    {
+      "id": "PSDS-DOC-0080",
+      "path": "guidance/templates/form-templates.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "93b30f80dbe60835f77e613b3f568c08e63039e6"
+    },
+    {
+      "id": "PSDS-DOC-0076",
+      "path": "guidance/templates/form-templates/address-form.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "af2f88d67f56e6bdb7d64ba1371621d508a9ddbc"
+    },
+    {
+      "id": "PSDS-DOC-0077",
+      "path": "guidance/templates/form-templates/name-form.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "edd3ad1cd1cf0503acf8253174910db861de3021"
+    },
+    {
+      "id": "PSDS-DOC-0078",
+      "path": "guidance/templates/form-templates/password-reset-form.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "d01dbb42fe4a08b7da9d64ca37391dc1e6a01e5a"
+    },
+    {
+      "id": "PSDS-DOC-0079",
+      "path": "guidance/templates/form-templates/sign-in-form.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "ad2de82d5a6a12f51abfe344e8346ab5dfb6fbe8"
+    },
+    {
+      "id": "PSDS-DOC-0096",
+      "path": "guidance/utilities.md",
+      "kind": "markdown",
+      "authority": "editorial design guidance",
+      "selection_role": "review_only",
+      "git_blob": "16d26e88085c4d251562b00a5a876fcd0e1cf752"
+    },
+    {
+      "id": "PSDS-DOC-0081",
+      "path": "guidance/utilities/border.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "7502db7584a1309bcae7e143e6ac021456f046eb"
+    },
+    {
+      "id": "PSDS-DOC-0082",
+      "path": "guidance/utilities/clearfix.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "256d9ad69c58b71ed61a22e99e9698afd2866469"
+    },
+    {
+      "id": "PSDS-DOC-0083",
+      "path": "guidance/utilities/display.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "5a0240d118804d12f73d5fb6bd6acd51b50f8bb8"
+    },
+    {
+      "id": "PSDS-DOC-0084",
+      "path": "guidance/utilities/example_colours.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "9d2af6b01403dd1e6456a41b2ff10a3c80a3f0cb"
+    },
+    {
+      "id": "PSDS-DOC-0085",
+      "path": "guidance/utilities/flex.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "be3d96909e67a97d350216991b4501aa67f71c4b"
+    },
+    {
+      "id": "PSDS-DOC-0086",
+      "path": "guidance/utilities/float.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "d93c4907617a00b883c17cc8f32e8b9645fc6206"
+    },
+    {
+      "id": "PSDS-DOC-0087",
+      "path": "guidance/utilities/font-size-and-family.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "e825e72fca18fab74439c33dff43d1b9270751aa"
+    },
+    {
+      "id": "PSDS-DOC-0088",
+      "path": "guidance/utilities/height-and-width.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "449bc7043829b13ada4729c3f79445c56a273d09"
+    },
+    {
+      "id": "PSDS-DOC-0089",
+      "path": "guidance/utilities/layout-grid.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "41bb336b3239e15d19b94e565e35140a11b419f2"
+    },
+    {
+      "id": "PSDS-DOC-0090",
+      "path": "guidance/utilities/list-reset.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "943be62d8af32ce7faa3eebc4b1edf51985ad056"
+    },
+    {
+      "id": "PSDS-DOC-0091",
+      "path": "guidance/utilities/margin-and-padding.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "825ffe37ecc04aed5f6de5fa130f2275acd55a61"
+    },
+    {
+      "id": "PSDS-DOC-0092",
+      "path": "guidance/utilities/outline.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "02a736142227af8817eebcc367bdbe8c4f185c78"
+    },
+    {
+      "id": "PSDS-DOC-0093",
+      "path": "guidance/utilities/paragraph-styles.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "6b4acc86d9a901759da46b4470cef7e9de4df043"
+    },
+    {
+      "id": "PSDS-DOC-0094",
+      "path": "guidance/utilities/shadow.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "9c682be50fa52e08550edd0364d217b81c2937e8"
+    },
+    {
+      "id": "PSDS-DOC-0095",
+      "path": "guidance/utilities/text-styles.md",
+      "kind": "markdown",
+      "authority": "Double FW independent adaptation; implementation examples unverified",
+      "selection_role": "review_only",
+      "source_context": {
+        "attribution": "Double FW independent adaptation; USWDS foundation acknowledged in pinned repository README."
+      },
+      "git_blob": "9174f621db7683aae622d052297dd1882e7a902c"
+    },
+    {
+      "id": "PSDS-DOC-0100",
+      "path": "guidance/vendor-procurement/delivery-checklist.md",
+      "kind": "markdown",
+      "authority": "delivery workflow guidance; not adopted policy",
+      "selection_role": "review_only",
+      "git_blob": "80db611e49520dac6cbdde9655fd38b9ef0fad64"
+    },
+    {
+      "id": "PSDS-DOC-0101",
+      "path": "guidance/vendor-procurement/jurisdiction-and-reporting.md",
+      "kind": "markdown",
+      "authority": "delivery workflow guidance; not adopted policy",
+      "selection_role": "review_only",
+      "git_blob": "800ad230603a1e087bd8b357a467e33bb3fdd157"
+    }
+  ],
+  "dependency_blobs": {
+    "guidance/identifier-register.json": "9d903b359537d025a23fdfa10d4256d6085e3872",
+    "guidance/principles/identifier-register.json": "2007ddad8f0ce16948cfa9a5aa0ff18fe3c46453",
+    "guidance/test-requirements.json": "70d4f1f3a084a4439767ac865ad2323170f97c4c"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}

@@ -1,0 +1,512 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "Locate PSDS-DOC-0007: what kind of component is it?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0007",
+          "phrase": "An accordion is a list of headers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Read owning guide and variant; example is not a tested implementation."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Find the accordion guidance for hiding and revealing content.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0007",
+          "phrase": "An accordion is a list of headers"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Read owning guide and variant; example is not a tested implementation."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "When should a modal be avoided rather than interrupt someone?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0035",
+          "phrase": "### When to consider something else"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Read actual alternatives and applicable modal guidance."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Compare modal appropriateness and alternatives.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0035",
+          "phrase": "### When to consider something else"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Read actual alternatives and applicable modal guidance."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "When should a dropdown with search be used instead of another control?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0017",
+          "phrase": "### When to consider something else"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check input and selection needs and actual variant."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Review combo box suitability and alternatives.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0017",
+          "phrase": "### When to consider something else"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check input and selection needs and actual variant."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "What does this design system say about showing errors in a form?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0054",
+          "phrase": "## Accessibility tests"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use specific relevant tests and actual build."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Find the validation component accessibility checks.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0054",
+          "phrase": "## Accessibility tests"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Use specific relevant tests and actual build."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "I am filling in a long form. Where can I find progress information?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0046",
+          "phrase": "### When to use the step indicator component"
+        },
+        {
+          "source_id": "PSDS-DOC-0046",
+          "phrase": "### Accessibility guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain context and test the complete journey."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Check when to use a step indicator and its accessibility guidance.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0046",
+          "phrase": "### When to use the step indicator component"
+        },
+        {
+          "source_id": "PSDS-DOC-0046",
+          "phrase": "### Accessibility guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain context and test the complete journey."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "How should a field communicate how much text I can enter?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0014",
+          "phrase": "### Accessibility guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check feedback across supported interaction modes."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Locate character-count accessibility guidance and test procedures.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0014",
+          "phrase": "### Accessibility guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check feedback across supported interaction modes."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "I need to keep a copy of the information I submitted. Where is that pattern?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0058",
+          "phrase": "keep-a-record.md"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Follow the specific guide; do not assume host retention or support promises."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Locate the keep-a-record guidance within complex forms.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0058",
+          "phrase": "keep-a-record.md"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Follow the specific guide; do not assume host retention or support promises."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "How can a service offer more than two languages?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0074",
+          "phrase": "three-or-more-languages.md"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Read the specific language selection subguide."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Find the multiple-language selection and preference patterns.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0074",
+          "phrase": "three-or-more-languages.md"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Read the specific language selection subguide."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "I need to tell a service how to contact me. Where should the team start?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0060",
+          "phrase": "### Accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume preferences from disability or existing technology."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Locate contact preferences pattern and accessibility guidance.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0060",
+          "phrase": "### Accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assume preferences from disability or existing technology."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "Our team wants to use example markup. What do we need to specify for the host implementation?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0099",
+          "phrase": "## Copy into the service specification"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Map intended behaviour and verification to host implementation."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Find the component semantics contract and variant-level requirements.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0099",
+          "phrase": "## Copy into the service specification"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Map intended behaviour and verification to host implementation."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "Does an automated scan tell us the whole experience is accessible?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0004",
+          "phrase": "## Combine automated checks, manual evaluation and user research"
+        },
+        {
+          "source_id": "PSDS-DOC-0006",
+          "phrase": "A passing scan reports the result of the rules that ran."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assert conformance or customer outcomes from a scan."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Explain combining manual assessment, automated tests and user research.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0004",
+          "phrase": "## Combine automated checks, manual evaluation and user research"
+        },
+        {
+          "source_id": "PSDS-DOC-0006",
+          "phrase": "A passing scan reports the result of the rules that ran."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not assert conformance or customer outcomes from a scan."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "How should my service adapt brand colours for contrast themes?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0084",
+          "phrase": "## Map the brand palette to roles"
+        },
+        {
+          "source_id": "PSDS-DOC-0084",
+          "phrase": "## Support Windows contrast themes"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check states and host brand combinations."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Find semantic palette mapping and Windows contrast theme guidance.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0084",
+          "phrase": "## Map the brand palette to roles"
+        },
+        {
+          "source_id": "PSDS-DOC-0084",
+          "phrase": "## Support Windows contrast themes"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check states and host brand combinations."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "qualification",
+      "question": "Can the buyer accept a component on the basis of supplier evidence alone?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0100",
+          "phrase": "## Shared evidence record"
+        },
+        {
+          "source_id": "PSDS-DOC-0102",
+          "phrase": "## Accept a changed component"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve build and actual observations, local acceptance separate."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "qualification",
+      "question": "Locate evidence handoff and internal acceptance guidance.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0100",
+          "phrase": "## Shared evidence record"
+        },
+        {
+          "source_id": "PSDS-DOC-0102",
+          "phrase": "## Accept a changed component"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve build and actual observations, local acceptance separate."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "Find PSDS-TEST-0002 and the expected draft-recovery procedure.",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0006",
+          "phrase": "#### PSDS-TEST-0002 Verify draft recovery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retrieve actual test procedure, not pilot result."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Which test checks recovery of a saved unsubmitted draft after declining a reminder?",
+      "evidence": [
+        {
+          "source_id": "PSDS-DOC-0006",
+          "phrase": "#### PSDS-TEST-0002 Verify draft recovery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retrieve actual test procedure, not pilot result."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional service PSDS-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "PSDS-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured user satisfaction for fictional build PSDS-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "PSDS-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}
