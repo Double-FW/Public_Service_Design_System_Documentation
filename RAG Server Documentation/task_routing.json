@@ -1,0 +1,1592 @@
+[
+  {
+    "task": "Design principles and inclusive journeys",
+    "start_with": [
+      {
+        "path": "guidance/principles/design-principles.md",
+        "source_id": "PSDS-DOC-0001"
+      },
+      {
+        "path": "guidance/principles/trauma-informed-and-cognitive-design.md",
+        "source_id": "PSDS-DOC-0003"
+      },
+      {
+        "path": "guidance/patterns/complete-a-complex-form.md",
+        "source_id": "PSDS-DOC-0058"
+      }
+    ],
+    "required_context": [
+      "user goal",
+      "service journey",
+      "component variant",
+      "host build and evidence"
+    ],
+    "limitations": "Resolve stable PSDS IDs at pinned revision; no pilot transfer or whole-service conformance.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Implement and verify components",
+    "start_with": [
+      {
+        "path": "guidance/templates/component-semantics-contract.md",
+        "source_id": "PSDS-DOC-0099"
+      },
+      {
+        "path": "guidance/components/overview.md",
+        "source_id": "PSDS-DOC-0036"
+      },
+      {
+        "path": "guidance/principles/testing-techniques.md",
+        "source_id": "PSDS-DOC-0006"
+      }
+    ],
+    "required_context": [
+      "user goal",
+      "service journey",
+      "component variant",
+      "host build and evidence"
+    ],
+    "limitations": "Resolve stable PSDS IDs at pinned revision; no pilot transfer or whole-service conformance.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Language and profile",
+    "start_with": [
+      {
+        "path": "guidance/patterns/select-a-language.md",
+        "source_id": "PSDS-DOC-0074"
+      },
+      {
+        "path": "guidance/patterns/create-a-user-profile.md",
+        "source_id": "PSDS-DOC-0068"
+      }
+    ],
+    "required_context": [
+      "user goal",
+      "service journey",
+      "component variant",
+      "host build and evidence"
+    ],
+    "limitations": "Resolve stable PSDS IDs at pinned revision; no pilot transfer or whole-service conformance.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Testing and governance",
+    "start_with": [
+      {
+        "path": "guidance/principles/strategies-in-accessibility-testing.md",
+        "source_id": "PSDS-DOC-0005"
+      },
+      {
+        "path": "guidance/principles/testing-techniques.md",
+        "source_id": "PSDS-DOC-0006"
+      },
+      {
+        "path": "guidance/principles/governance-map.json",
+        "source_id": "PSDS-S071"
+      },
+      {
+        "path": "guidance/principles/integrated-accessibility.md",
+        "source_id": "PSDS-DOC-0004"
+      }
+    ],
+    "required_context": [
+      "user goal",
+      "service journey",
+      "component variant",
+      "host build and evidence"
+    ],
+    "limitations": "Resolve stable PSDS IDs at pinned revision; no pilot transfer or whole-service conformance.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Supplier and internal delivery",
+    "start_with": [
+      {
+        "path": "guidance/vendor-procurement/delivery-checklist.md",
+        "source_id": "PSDS-DOC-0100"
+      },
+      {
+        "path": "guidance/vendor-procurement/jurisdiction-and-reporting.md",
+        "source_id": "PSDS-DOC-0101"
+      },
+      {
+        "path": "guidance/internal-delivery/service-workflow.md",
+        "source_id": "PSDS-DOC-0102"
+      }
+    ],
+    "required_context": [
+      "user goal",
+      "service journey",
+      "component variant",
+      "host build and evidence"
+    ],
+    "limitations": "Resolve stable PSDS IDs at pinned revision; no pilot transfer or whole-service conformance.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Brand and utilities",
+    "start_with": [
+      {
+        "path": "guidance/utilities/font-size-and-family.md",
+        "source_id": "PSDS-DOC-0087"
+      },
+      {
+        "path": "guidance/utilities/example_colours.md",
+        "source_id": "PSDS-DOC-0084"
+      },
+      {
+        "path": "guidance/utilities.md",
+        "source_id": "PSDS-DOC-0096"
+      }
+    ],
+    "required_context": [
+      "user goal",
+      "service journey",
+      "component variant",
+      "host build and evidence"
+    ],
+    "limitations": "Resolve stable PSDS IDs at pinned revision; no pilot transfer or whole-service conformance.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find accordion",
+    "start_with": [
+      {
+        "path": "guidance/components/accordion.md",
+        "source_id": "PSDS-DOC-0007"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find alert",
+    "start_with": [
+      {
+        "path": "guidance/components/alert.md",
+        "source_id": "PSDS-DOC-0008"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find banner",
+    "start_with": [
+      {
+        "path": "guidance/components/banner.md",
+        "source_id": "PSDS-DOC-0009"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find breadcrumb",
+    "start_with": [
+      {
+        "path": "guidance/components/breadcrumb.md",
+        "source_id": "PSDS-DOC-0010"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find button group",
+    "start_with": [
+      {
+        "path": "guidance/components/button-group.md",
+        "source_id": "PSDS-DOC-0011"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find button",
+    "start_with": [
+      {
+        "path": "guidance/components/button.md",
+        "source_id": "PSDS-DOC-0012"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find card",
+    "start_with": [
+      {
+        "path": "guidance/components/card.md",
+        "source_id": "PSDS-DOC-0013"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find character count",
+    "start_with": [
+      {
+        "path": "guidance/components/character-count.md",
+        "source_id": "PSDS-DOC-0014"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find checkbox",
+    "start_with": [
+      {
+        "path": "guidance/components/checkbox.md",
+        "source_id": "PSDS-DOC-0015"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find collection",
+    "start_with": [
+      {
+        "path": "guidance/components/collection.md",
+        "source_id": "PSDS-DOC-0016"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find combo box",
+    "start_with": [
+      {
+        "path": "guidance/components/combo-box.md",
+        "source_id": "PSDS-DOC-0017"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find data visualisations",
+    "start_with": [
+      {
+        "path": "guidance/components/data-visualisations.md",
+        "source_id": "PSDS-DOC-0018"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find date picker",
+    "start_with": [
+      {
+        "path": "guidance/components/date-picker.md",
+        "source_id": "PSDS-DOC-0019"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find date range picker",
+    "start_with": [
+      {
+        "path": "guidance/components/date-range-picker.md",
+        "source_id": "PSDS-DOC-0020"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find file input",
+    "start_with": [
+      {
+        "path": "guidance/components/file-input.md",
+        "source_id": "PSDS-DOC-0021"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find footer",
+    "start_with": [
+      {
+        "path": "guidance/components/footer.md",
+        "source_id": "PSDS-DOC-0022"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find form",
+    "start_with": [
+      {
+        "path": "guidance/components/form.md",
+        "source_id": "PSDS-DOC-0023"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find header",
+    "start_with": [
+      {
+        "path": "guidance/components/header.md",
+        "source_id": "PSDS-DOC-0024"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find icon list",
+    "start_with": [
+      {
+        "path": "guidance/components/icon-list.md",
+        "source_id": "PSDS-DOC-0025"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find icon",
+    "start_with": [
+      {
+        "path": "guidance/components/icon.md",
+        "source_id": "PSDS-DOC-0026"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find identifier",
+    "start_with": [
+      {
+        "path": "guidance/components/identifier.md",
+        "source_id": "PSDS-DOC-0027"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find in page navigation",
+    "start_with": [
+      {
+        "path": "guidance/components/in-page-navigation.md",
+        "source_id": "PSDS-DOC-0028"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find input mask",
+    "start_with": [
+      {
+        "path": "guidance/components/input-mask.md",
+        "source_id": "PSDS-DOC-0029"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find input prefix suffix",
+    "start_with": [
+      {
+        "path": "guidance/components/input-prefix-suffix.md",
+        "source_id": "PSDS-DOC-0030"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find language selector",
+    "start_with": [
+      {
+        "path": "guidance/components/language-selector.md",
+        "source_id": "PSDS-DOC-0031"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find link",
+    "start_with": [
+      {
+        "path": "guidance/components/link.md",
+        "source_id": "PSDS-DOC-0032"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find list",
+    "start_with": [
+      {
+        "path": "guidance/components/list.md",
+        "source_id": "PSDS-DOC-0033"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find memorable date",
+    "start_with": [
+      {
+        "path": "guidance/components/memorable-date.md",
+        "source_id": "PSDS-DOC-0034"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find modal",
+    "start_with": [
+      {
+        "path": "guidance/components/modal.md",
+        "source_id": "PSDS-DOC-0035"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find overview",
+    "start_with": [
+      {
+        "path": "guidance/components/overview.md",
+        "source_id": "PSDS-DOC-0036"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find pagination",
+    "start_with": [
+      {
+        "path": "guidance/components/pagination.md",
+        "source_id": "PSDS-DOC-0037"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find process list",
+    "start_with": [
+      {
+        "path": "guidance/components/process-list.md",
+        "source_id": "PSDS-DOC-0038"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find prose",
+    "start_with": [
+      {
+        "path": "guidance/components/prose.md",
+        "source_id": "PSDS-DOC-0039"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find radio buttons",
+    "start_with": [
+      {
+        "path": "guidance/components/radio-buttons.md",
+        "source_id": "PSDS-DOC-0040"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find range slider",
+    "start_with": [
+      {
+        "path": "guidance/components/range-slider.md",
+        "source_id": "PSDS-DOC-0041"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find search",
+    "start_with": [
+      {
+        "path": "guidance/components/search.md",
+        "source_id": "PSDS-DOC-0042"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find select",
+    "start_with": [
+      {
+        "path": "guidance/components/select.md",
+        "source_id": "PSDS-DOC-0043"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find side navigation",
+    "start_with": [
+      {
+        "path": "guidance/components/side-navigation.md",
+        "source_id": "PSDS-DOC-0044"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find site alert",
+    "start_with": [
+      {
+        "path": "guidance/components/site-alert.md",
+        "source_id": "PSDS-DOC-0045"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find step indicator",
+    "start_with": [
+      {
+        "path": "guidance/components/step-indicator.md",
+        "source_id": "PSDS-DOC-0046"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find summary box",
+    "start_with": [
+      {
+        "path": "guidance/components/summary-box.md",
+        "source_id": "PSDS-DOC-0047"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find table",
+    "start_with": [
+      {
+        "path": "guidance/components/table.md",
+        "source_id": "PSDS-DOC-0048"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find tag",
+    "start_with": [
+      {
+        "path": "guidance/components/tag.md",
+        "source_id": "PSDS-DOC-0049"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find text input",
+    "start_with": [
+      {
+        "path": "guidance/components/text-input.md",
+        "source_id": "PSDS-DOC-0050"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find time picker",
+    "start_with": [
+      {
+        "path": "guidance/components/time-picker.md",
+        "source_id": "PSDS-DOC-0051"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find tooltip",
+    "start_with": [
+      {
+        "path": "guidance/components/tooltip.md",
+        "source_id": "PSDS-DOC-0052"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find typography",
+    "start_with": [
+      {
+        "path": "guidance/components/typography.md",
+        "source_id": "PSDS-DOC-0053"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find validation",
+    "start_with": [
+      {
+        "path": "guidance/components/validation.md",
+        "source_id": "PSDS-DOC-0054"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find complete a complex form",
+    "start_with": [
+      {
+        "path": "guidance/patterns/complete-a-complex-form.md",
+        "source_id": "PSDS-DOC-0058"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find establish trust",
+    "start_with": [
+      {
+        "path": "guidance/patterns/complete-a-complex-form/establish-trust.md",
+        "source_id": "PSDS-DOC-0055"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find keep a record",
+    "start_with": [
+      {
+        "path": "guidance/patterns/complete-a-complex-form/keep-a-record.md",
+        "source_id": "PSDS-DOC-0056"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find progress easily",
+    "start_with": [
+      {
+        "path": "guidance/patterns/complete-a-complex-form/progress-easily.md",
+        "source_id": "PSDS-DOC-0057"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find create a user profile",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile.md",
+        "source_id": "PSDS-DOC-0068"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find address",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/address.md",
+        "source_id": "PSDS-DOC-0059"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find contact preferences",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/contact-preferences.md",
+        "source_id": "PSDS-DOC-0060"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find date of birth",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/date-of-birth.md",
+        "source_id": "PSDS-DOC-0061"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find email address",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/email-address.md",
+        "source_id": "PSDS-DOC-0062"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find gender",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/gender.md",
+        "source_id": "PSDS-DOC-0063"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find name",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/name.md",
+        "source_id": "PSDS-DOC-0064"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find national insurance number",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/national-insurance-number.md",
+        "source_id": "PSDS-DOC-0065"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find phone number",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/phone-number.md",
+        "source_id": "PSDS-DOC-0066"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find race and ethnicity",
+    "start_with": [
+      {
+        "path": "guidance/patterns/create-a-user-profile/race-and-ethnicity.md",
+        "source_id": "PSDS-DOC-0067"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find intro",
+    "start_with": [
+      {
+        "path": "guidance/patterns/intro.md",
+        "source_id": "PSDS-DOC-0069"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find select a language",
+    "start_with": [
+      {
+        "path": "guidance/patterns/select-a-language.md",
+        "source_id": "PSDS-DOC-0074"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find language preferences",
+    "start_with": [
+      {
+        "path": "guidance/patterns/select-a-language/language-preferences.md",
+        "source_id": "PSDS-DOC-0070"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find selected content",
+    "start_with": [
+      {
+        "path": "guidance/patterns/select-a-language/selected-content.md",
+        "source_id": "PSDS-DOC-0071"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find three or more languages",
+    "start_with": [
+      {
+        "path": "guidance/patterns/select-a-language/three-or-more-languages.md",
+        "source_id": "PSDS-DOC-0072"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find two languages",
+    "start_with": [
+      {
+        "path": "guidance/patterns/select-a-language/two-languages.md",
+        "source_id": "PSDS-DOC-0073"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find 404 page",
+    "start_with": [
+      {
+        "path": "guidance/templates/404-page.md",
+        "source_id": "PSDS-DOC-0075"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find component semantics contract",
+    "start_with": [
+      {
+        "path": "guidance/templates/component-semantics-contract.md",
+        "source_id": "PSDS-DOC-0099"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find form templates",
+    "start_with": [
+      {
+        "path": "guidance/templates/form-templates.md",
+        "source_id": "PSDS-DOC-0080"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find address form",
+    "start_with": [
+      {
+        "path": "guidance/templates/form-templates/address-form.md",
+        "source_id": "PSDS-DOC-0076"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find name form",
+    "start_with": [
+      {
+        "path": "guidance/templates/form-templates/name-form.md",
+        "source_id": "PSDS-DOC-0077"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find password reset form",
+    "start_with": [
+      {
+        "path": "guidance/templates/form-templates/password-reset-form.md",
+        "source_id": "PSDS-DOC-0078"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find sign in form",
+    "start_with": [
+      {
+        "path": "guidance/templates/form-templates/sign-in-form.md",
+        "source_id": "PSDS-DOC-0079"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find border",
+    "start_with": [
+      {
+        "path": "guidance/utilities/border.md",
+        "source_id": "PSDS-DOC-0081"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find clearfix",
+    "start_with": [
+      {
+        "path": "guidance/utilities/clearfix.md",
+        "source_id": "PSDS-DOC-0082"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find display",
+    "start_with": [
+      {
+        "path": "guidance/utilities/display.md",
+        "source_id": "PSDS-DOC-0083"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find example_colours",
+    "start_with": [
+      {
+        "path": "guidance/utilities/example_colours.md",
+        "source_id": "PSDS-DOC-0084"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find flex",
+    "start_with": [
+      {
+        "path": "guidance/utilities/flex.md",
+        "source_id": "PSDS-DOC-0085"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find float",
+    "start_with": [
+      {
+        "path": "guidance/utilities/float.md",
+        "source_id": "PSDS-DOC-0086"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find font size and family",
+    "start_with": [
+      {
+        "path": "guidance/utilities/font-size-and-family.md",
+        "source_id": "PSDS-DOC-0087"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find height and width",
+    "start_with": [
+      {
+        "path": "guidance/utilities/height-and-width.md",
+        "source_id": "PSDS-DOC-0088"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find layout grid",
+    "start_with": [
+      {
+        "path": "guidance/utilities/layout-grid.md",
+        "source_id": "PSDS-DOC-0089"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find list reset",
+    "start_with": [
+      {
+        "path": "guidance/utilities/list-reset.md",
+        "source_id": "PSDS-DOC-0090"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find margin and padding",
+    "start_with": [
+      {
+        "path": "guidance/utilities/margin-and-padding.md",
+        "source_id": "PSDS-DOC-0091"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find outline",
+    "start_with": [
+      {
+        "path": "guidance/utilities/outline.md",
+        "source_id": "PSDS-DOC-0092"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find paragraph styles",
+    "start_with": [
+      {
+        "path": "guidance/utilities/paragraph-styles.md",
+        "source_id": "PSDS-DOC-0093"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find shadow",
+    "start_with": [
+      {
+        "path": "guidance/utilities/shadow.md",
+        "source_id": "PSDS-DOC-0094"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Find text styles",
+    "start_with": [
+      {
+        "path": "guidance/utilities/text-styles.md",
+        "source_id": "PSDS-DOC-0095"
+      }
+    ],
+    "required_context": [
+      "variant",
+      "host dependencies",
+      "expected behaviour"
+    ],
+    "limitations": "Read linked dependencies and test conditions; no evidence of implemented behaviour.",
+    "unresolved_paths": []
+  }
+]

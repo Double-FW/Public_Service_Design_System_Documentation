@@ -108,3 +108,7 @@ If the change affects a published ID or relationship, also run the [CI check aga
 ## Retrieve from Hugging Face
 
 Use a pinned [dataset revision](https://huggingface.co/datasets/GarethFW/Public_Service_Design_System) and read its `provenance.json` for the GitHub `source_commit`. Search `knowledge_chunks` using `document_id` and the heading path. Follow the source link at that commit or read the complete guide from `documents` when applicability, a dependency or a surrounding test procedure matters. Treat full-document and section records as overlapping representations of the same source. Resolve evidence and linked files outside the export, including pilot observations, in GitHub at the recorded commit. GitHub is the authoring source. The [sync setup](huggingface/SETUP.md) documents publication.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for a pinned, reproducible source selection, chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Use the original committed source and applicable IDs for citations, keep guidance and evidence separate, and follow the existing instructions above. The package does not deploy a server or certify a service.

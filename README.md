@@ -76,3 +76,7 @@ The examples depend on the host for routes, assets, tokens and interaction code 
 ## Licence
 
 See [LICENSE](LICENSE) for the MIT licence covering Double FW’s original contributions. Material adapted from the U.S. Web Design System documentation retains its [CC0 1.0 Universal public-domain dedication](https://github.com/uswds/uswds-site/blob/main/LICENSE.md).
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for a pinned, reproducible source selection, chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Use the original committed source and applicable IDs for citations, keep guidance and evidence separate, and follow the existing instructions above. The package does not deploy a server or certify a service.

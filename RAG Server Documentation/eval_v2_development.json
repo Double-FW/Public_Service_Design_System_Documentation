@@ -1,0 +1,892 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "accordion",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Locate PSDS-DOC-0007: what kind of component is it?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "accordion-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0007",
+              "phrase": "An accordion is a list of headers"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Read owning guide and variant; example is not a tested implementation."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "accordion",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Find the accordion guidance for hiding and revealing content.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "accordion-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0007",
+              "phrase": "An accordion is a list of headers"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Read owning guide and variant; example is not a tested implementation."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "modal",
+      "category": "practical",
+      "perspective": "person",
+      "question": "When should a modal be avoided rather than interrupt someone?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modal-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0035",
+              "phrase": "### When to consider something else"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Read actual alternatives and applicable modal guidance."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "modal",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Compare modal appropriateness and alternatives.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modal-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0035",
+              "phrase": "### When to consider something else"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Read actual alternatives and applicable modal guidance."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "combo",
+      "category": "practical",
+      "perspective": "person",
+      "question": "When should a dropdown with search be used instead of another control?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "combo-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0017",
+              "phrase": "### When to consider something else"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check input and selection needs and actual variant."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "combo",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review combo box suitability and alternatives.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "combo-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0017",
+              "phrase": "### When to consider something else"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check input and selection needs and actual variant."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "validation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What does this design system say about showing errors in a form?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "validation-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0054",
+              "phrase": "## Accessibility tests"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use specific relevant tests and actual build."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "validation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find the validation component accessibility checks.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "validation-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0054",
+              "phrase": "## Accessibility tests"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Use specific relevant tests and actual build."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "step",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I am filling in a long form. Where can I find progress information?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "step-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0046",
+              "phrase": "### When to use the step indicator component"
+            }
+          ]
+        },
+        {
+          "id": "step-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0046",
+              "phrase": "### Accessibility guidance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain context and test the complete journey."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "step",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Check when to use a step indicator and its accessibility guidance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "step-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0046",
+              "phrase": "### When to use the step indicator component"
+            }
+          ]
+        },
+        {
+          "id": "step-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0046",
+              "phrase": "### Accessibility guidance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain context and test the complete journey."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "char",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should a field communicate how much text I can enter?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "char-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0014",
+              "phrase": "### Accessibility guidance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check feedback across supported interaction modes."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "char",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Locate character-count accessibility guidance and test procedures.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "char-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0014",
+              "phrase": "### Accessibility guidance"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check feedback across supported interaction modes."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "form",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I need to keep a copy of the information I submitted. Where is that pattern?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "form-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0058",
+              "phrase": "keep-a-record.md"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Follow the specific guide; do not assume host retention or support promises."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "form",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Locate the keep-a-record guidance within complex forms.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "form-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0058",
+              "phrase": "keep-a-record.md"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Follow the specific guide; do not assume host retention or support promises."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "language",
+      "category": "intention",
+      "perspective": "person",
+      "question": "How can a service offer more than two languages?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "language-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0074",
+              "phrase": "three-or-more-languages.md"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Read the specific language selection subguide."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "language",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Find the multiple-language selection and preference patterns.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "language-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0074",
+              "phrase": "three-or-more-languages.md"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Read the specific language selection subguide."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "contact",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I need to tell a service how to contact me. Where should the team start?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contact-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0060",
+              "phrase": "### Accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume preferences from disability or existing technology."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "contact",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Locate contact preferences pattern and accessibility guidance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contact-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0060",
+              "phrase": "### Accessibility"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assume preferences from disability or existing technology."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "contract",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Our team wants to use example markup. What do we need to specify for the host implementation?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contract-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0099",
+              "phrase": "## Copy into the service specification"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Map intended behaviour and verification to host implementation."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "contract",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find the component semantics contract and variant-level requirements.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contract-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0099",
+              "phrase": "## Copy into the service specification"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Map intended behaviour and verification to host implementation."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "research",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Does an automated scan tell us the whole experience is accessible?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0004",
+              "phrase": "## Combine automated checks, manual evaluation and user research"
+            }
+          ]
+        },
+        {
+          "id": "research-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0006",
+              "phrase": "A passing scan reports the result of the rules that ran."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assert conformance or customer outcomes from a scan."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "research",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Explain combining manual assessment, automated tests and user research.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0004",
+              "phrase": "## Combine automated checks, manual evaluation and user research"
+            }
+          ]
+        },
+        {
+          "id": "research-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0006",
+              "phrase": "A passing scan reports the result of the rules that ran."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not assert conformance or customer outcomes from a scan."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "colour",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should my service adapt brand colours for contrast themes?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "colour-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0084",
+              "phrase": "## Map the brand palette to roles"
+            }
+          ]
+        },
+        {
+          "id": "colour-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0084",
+              "phrase": "## Support Windows contrast themes"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check states and host brand combinations."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "colour",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find semantic palette mapping and Windows contrast theme guidance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "colour-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0084",
+              "phrase": "## Map the brand palette to roles"
+            }
+          ]
+        },
+        {
+          "id": "colour-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0084",
+              "phrase": "## Support Windows contrast themes"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check states and host brand combinations."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "handoff",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can the buyer accept a component on the basis of supplier evidence alone?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0100",
+              "phrase": "## Shared evidence record"
+            }
+          ]
+        },
+        {
+          "id": "handoff-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0102",
+              "phrase": "## Accept a changed component"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve build and actual observations, local acceptance separate."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "handoff",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Locate evidence handoff and internal acceptance guidance.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "handoff-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0100",
+              "phrase": "## Shared evidence record"
+            }
+          ]
+        },
+        {
+          "id": "handoff-e2",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0102",
+              "phrase": "## Accept a changed component"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve build and actual observations, local acceptance separate."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "reminder-id",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find PSDS-TEST-0002 and the expected draft-recovery procedure.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "reminder-id-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0006",
+              "phrase": "#### PSDS-TEST-0002 Verify draft recovery"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retrieve actual test procedure, not pilot result."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "reminder-id",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Which test checks recovery of a saved unsubmitted draft after declining a reminder?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "reminder-id-e1",
+          "alternatives": [
+            {
+              "source_id": "PSDS-DOC-0006",
+              "phrase": "#### PSDS-TEST-0002 Verify draft recovery"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retrieve actual test procedure, not pilot result."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional service PSDS-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured user satisfaction for fictional build PSDS-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    }
+  ]
+}
