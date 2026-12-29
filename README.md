@@ -1,5 +1,7 @@
 # Public service design system documentation
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue/README.md) to select owning guides and verification routes. It is a generated navigation aid, not independent evidence, and is excluded from RAG ingestion and dataset export. Follow the canonical sources at the same revision.
+
 Document ID: `PSDS-DOC-0097`
 
 Design guidance and accessibility checks for public-service websites and applications. Each guide has a stable document ID. Resolve its path at the revision you are using. Component test pages are incorporated into the corresponding guides. The examples use synthetic content and British English.

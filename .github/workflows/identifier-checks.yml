@@ -19,3 +19,6 @@ jobs:
         run: |
           git show "$BASE_SHA:guidance/identifier-register.json" > "$RUNNER_TEMP/base-register.json"
           node scripts/repository-ids.mjs --check "$RUNNER_TEMP/base-register.json"
+
+      - name: Check human-readable catalogue drift
+        run: python3 "RAG Server Documentation/build_human_catalogue.py" --check
