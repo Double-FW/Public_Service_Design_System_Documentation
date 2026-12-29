@@ -1,5 +1,7 @@
 # Agent instructions
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue/README.md) to select owning guides and verification routes. It is a generated navigation aid, not independent evidence, and is excluded from RAG ingestion and dataset export. Follow the canonical sources at the same revision.
+
 Document ID: `PSDS-DOC-0098`
 
 ## Start here
