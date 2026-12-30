@@ -5,20 +5,20 @@ GitHub is the authoring source. The weekly one-way sync exports reviewed Markdow
 - [GitHub source](https://github.com/Double-FW/Public_Service_Design_System_Documentation)
 - [Hugging Face destination](https://huggingface.co/datasets/GarethFW/Public_Service_Design_System)
 
-## 1. Merge the sync files into GitHub
+## 1. Confirm the sync files are on GitHub
 
-Open the [sync pull request search](https://github.com/Double-FW/Public_Service_Design_System_Documentation/pulls?q=is%3Apr+head%3Ahuggingface-public-service-design-system). Select **Prepare the Public Service Design System Hugging Face sync**. Review **Files changed**, then select **Merge pull request** and **Confirm merge**.
+The sync implementation is already installed in the repository. Use the maintained workflow rather than creating another copy.
 
 | File on GitHub | Purpose |
 |---|---|
-| [huggingface/export-config.json](export-config.json) | Names the exact destination and lists the Markdown paths approved for export. |
+| [huggingface/export-config.json](export-config.json) | Names the exact destination and lists the approved export paths. |
 | [huggingface/requirements.txt](requirements.txt) | Declares the Python dependency for publishing. |
-| [huggingface/WORKFLOW_TO_COPY.txt](WORKFLOW_TO_COPY.txt) | Contains the workflow to copy in step 5. |
+| [GitHub Actions workflow](../.github/workflows/huggingface-sync.yml) | The owning workflow used by GitHub Actions. |
 | [huggingface/SETUP.md](SETUP.md) | Contains this setup. |
 | [scripts/sync_huggingface.py](../scripts/sync_huggingface.py) | Builds, checks and publishes the dataset. |
 | [tests/test_sync_huggingface.py](../tests/test_sync_huggingface.py) | Checks the export and publishing safeguards. |
 
-**Expected outcome:** All six files are on [GitHub main](https://github.com/Double-FW/Public_Service_Design_System_Documentation/tree/main). No manual folder uploads are needed when using the pull request.
+**Expected outcome:** The files are on [GitHub main](https://github.com/Double-FW/Public_Service_Design_System_Documentation/tree/main). No manual folder uploads or duplicate workflow template are needed.
 
 ## 2. Create a dataset-scoped Hugging Face token
 
@@ -45,13 +45,11 @@ Open the [sync pull request search](https://github.com/Double-FW/Public_Service_
 
 **Expected outcome:** `HF_DATASET_ID` shows the dataset ID exactly as above, with no URL prefix or trailing slash. The exporter checks it against the fixed destination.
 
-## 5. Install the workflow on main
+## 5. Confirm the installed workflow
 
-1. Open the [raw workflow template](https://raw.githubusercontent.com/Double-FW/Public_Service_Design_System_Documentation/main/huggingface/WORKFLOW_TO_COPY.txt) and copy the entire file.
-2. Open [Create a file on GitHub main](https://github.com/Double-FW/Public_Service_Design_System_Documentation/new/main). In **Name your file**, enter `.github/workflows/huggingface-sync.yml`, including the initial dot and both slashes.
-3. Paste the template into the editor. Select **Commit changes**, use `Enable weekly Hugging Face dataset sync` for the commit message and confirm. If GitHub offers only a new branch, choose that option, open the pull request and merge it into `main`.
+Open [huggingface-sync.yml](../.github/workflows/huggingface-sync.yml) and confirm that the **Sync Public Service Design System dataset** workflow appears in [GitHub Actions](https://github.com/Double-FW/Public_Service_Design_System_Documentation/actions). If the file is unexpectedly absent, investigate repository history and restore the reviewed workflow through a pull request rather than creating a second template.
 
-**Expected outcome:** [huggingface-sync.yml](https://github.com/Double-FW/Public_Service_Design_System_Documentation/blob/main/.github/workflows/huggingface-sync.yml) exists on `main`. The **Sync Public Service Design System dataset** workflow appears in [GitHub Actions](https://github.com/Double-FW/Public_Service_Design_System_Documentation/actions).
+The former copy is preserved in the [pre-rationalisation revision](https://github.com/Double-FW/Public_Service_Design_System_Documentation/blob/57b5915b985cb6ee5da8fcb3bd4a83160dfe876d/huggingface/WORKFLOW_TO_COPY.txt). It was byte-identical to the installed workflow at that revision.
 
 ## 6. Run the first sync from main
 
